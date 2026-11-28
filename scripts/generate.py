@@ -329,6 +329,10 @@ def main():
                 cand = call_claude(build_prompt(dom, row, posts))
             except Exception as e:
                 print(f"  APIエラー: {e}"); continue
+            # slug が長すぎる・大文字や記号が混じるだけで記事ごと捨てないよう、先に整える（40文字以内、ハイフン区切りで切る）
+            sl = re.sub(r"-{2,}", "-", re.sub(r"[^a-z0-9-]", "-", str(cand.get("slug", "")).lower())).strip("-")
+            if len(sl) > 40: sl = sl[:41].rsplit("-", 1)[0].strip("-") if "-" in sl[:41] else sl[:40]
+            cand["slug"] = sl
             problems = check(cand, dom, row, posts)
             if not problems:
                 article = cand; break
