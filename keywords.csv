@@ -107,7 +107,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 1,area,遺品整理 横浜市 緑区,地域,緑区,done,ihin-seiri-yokohama-midori-ku-guide,area
 3,area,遺品整理 横浜市 神奈川区,地域,神奈川区,hold,,area
 3,area,遺品整理 横浜市 鶴見区,地域,鶴見区,hold,,area
-1,area,遺品整理 川崎市 宮前区,地域,宮前区,todo,,area
+1,area,遺品整理 川崎市 宮前区,地域,宮前区,draft,ihin-seiri-kawasaki-miyamae-ku-guide,area
 1,area,遺品整理 川崎市 麻生区,地域,麻生区,todo,,area
 3,area,遺品整理 大和市,地域,大和市,todo,,area
 3,area,遺品整理 厚木市,地域,厚木市,todo,,area
