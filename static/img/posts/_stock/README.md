@@ -79,3 +79,22 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 178MV0yTSlMCPdiRFBZSPr2CD-HzQ-5xf は ihin-seiri-yokohama-midori-ku-guide/kagu-konpo.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1rgp1YaTPUr0fl9NrKeyKLLiy24FwBtG7 は ihin-seiri-yokohama-midori-ku-guide/ekisho-tv.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 12tmuYvRJqwMPRoFy7vezk0B4xlewI-hl は ihin-seiri-mitsumori-kaitori-sashihiki/kabin-shikki.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-11-30 取り込み）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| udedokei-oris.jpg | 台に立てたオリスの腕時計（買取品）。奥に時計の箱 | 時計の買取、買取で整理費用を差し引く、貴重品の探し方 | 1ou3l72SyiwNvCYBWbo9rHmKmR5a5fanc |
+| udedokei-seiko-chrono.jpg | 台に立てたセイコーのクロノグラフ腕時計（買取品） | 時計の買取、買取で整理費用を差し引く | 1rGuQjJ3PaEZYqdKW-vspi-_auN33N1l0 |
+| suzu-chatsubo.jpg | 机に並べた錫の茶壺3点（買取品。左端の紙は切り抜き済み） | 骨董・茶道具の買取、買取で整理費用を差し引く | 1lhKqd6F0wYrCXkqUEdy8eDu-hlRw9604 |
+| tetsubin-2ten.jpg | 机に並べた鉄瓶2点と鍋敷き（買取品） | 骨董・茶道具の買取、買取で整理費用を差し引く、台所の整理 | 1LT8ZvMIIAa5a4zrONjykJehv-crRS0Cq |
+| youshokki-set.jpg | 洋食器のセット（カップ・皿・大皿。背景の壁は切り抜き済み） | 食器の買取・処分、買取で整理費用を差し引く、食器棚の整理 | 1ScFI9cstnrxvxQ7AAy9QC2-NKdhOfC2E |
+| accessory-fukuro.jpg | 小袋に分けたネックレスなどのアクセサリー類 | 貴金属・アクセサリーの買取、貴重品の探し方、仕分け | 17nuVF7D4v4LSmV9MDzwHM5N8yX14ge92 |
+| kaitorihin-shiwake.jpg | 机の上で仕分け中の買取品（革のバッグ、腕時計の箱、フィルムカメラ。人物は切り抜き、管理ラベルはぼかし済み。900×568pxと小さめ） | 買取で整理費用を差し引く、買取品の仕分け、時計・カメラの買取 | 1n1qg9x92sVUUL2zV1woJqRJuIuNBlfBR |
+| mansion-genkan-mae.jpg | マンションの外廊下に面した玄関まわり（インターホン、給湯器、メーターボックス。部屋番号の札は切り抜き済み） | マンションの搬出・共用部、管理規約、立ち会い | 1Fi3UVsPj6XWYgMNLQbmMDr4wdhC-vqTk |
+| mansion-uchirouka-staff.jpg | マンションの石張りの内廊下を進むスタッフの後ろ姿（掲示板は切り抜き、服の文字と扉の表示はぼかし済み） | マンションの共用部・搬出経路の下見、管理規約 | 1NzQZTxxozOhgb8tI6zJD1Deow2aNr3E8 |
+| tv-konpo.jpg | 部屋の隅で緩衝材に包んだテレビと配線、小型の金庫 | 家電の搬出・梱包、マンションの搬出、家電の処分 | 1QCXqp-a_odDzYft-yp0VUG79BnRYKxEu |
+
+使わなかった写真（2026-11-30）：Drive「クラシックギター_ハードケース付き_買取品」1dgF_st9FfyExaPPP70emS-T-IvaCVsef は、背景の壁一面にキャラクターの絵柄が大きく写っていて切り抜けないため取り込まない（Drive には残してある）。
+使わなかった写真（2026-11-30）：Drive「バーバリーの黒革ショルダーバッグ」1TrZv84GJE96mJ6BTBUvPQwh6FXQrkCQC は、暗く緑の色かぶりがあり、何の写真か分かりにくいため取り込まない（Drive には残してある）。
+使わなかった写真（2026-11-30）：Drive「ビルのエントランスへ向かうスタッフの後ろ姿_要ぼかし」1T6i61wyVzvq8GK9Clox0D1buF9p99sY- は、ガラスに人の映り込みが複数あり、壁の装飾や警備会社の表示で建物が分かるため取り込まない（Drive には残してある）。
