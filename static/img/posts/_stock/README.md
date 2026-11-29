@@ -9,7 +9,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| kagu-konpo.jpg | 気泡緩衝材で包み「ガラス」と書いた家具 | 搬出・梱包、形見分けの配送、作業の流れ | 178MV0yTSlMCPdiRFBZSPr2CD-HzQ-5xf |
 | oshiire-futon.jpg | 押し入れに残った布団と枕 | 布団の処分、押し入れの整理、ごみの分別 | 1nRxOPng84WCSTo_3dMDq4ZWm2EYCPffi |
 | kitchen-akiya.jpg | 空き家のキッチン全景。吊り戸棚が開き、流しに少し物が残る（明るさを補正） | 空き家の片付け、キッチンの整理、実家じまい | 1EWtD7GCoH0gDSXl3hHcUV5T909j4-0CQ |
 
@@ -64,11 +63,9 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| kabin-shikki.jpg | 床に並べた花瓶・壺・漆器の椀と大皿 | 買取で整理費用を差し引く、骨董・食器の買取、仕分け | 12tmuYvRJqwMPRoFy7vezk0B4xlewI-hl |
 | kinko-taka-okimono.jpg | 和室の隅の金庫と、その上の鷹の置物。壁に掛け軸と書の額 | 金庫・貴重品の探し方、骨董の買取、買取で整理費用を差し引く | 11J4bec4q7mQjcBwRcpNJupFrqj8BrOWl |
 | stereo-speaker.jpg | 古いカセットデッキと大型スピーカー2台、上に漆器の箱（スピーカーの上の書類はぼかし済み） | オーディオの買取、買取で整理費用を差し引く、大型の家電の搬出 | 146jmtLeIhM8TtVUI848rtXs80qZ_CQuZ |
 | record-player.jpg | 木製キャビネットに収まったステレオのレコードプレーヤー（上の操作パネルと手前は切り抜き済み） | オーディオ・レコードの買取、買取で整理費用を差し引く | 1f8rNhSot-MDqoTGa1MUGl6GsvSo-yuyj |
-| ekisho-tv.jpg | トラックの荷台に載せた液晶テレビ | 家電リサイクル、搬出・積み込み、家電の買取 | 1rgp1YaTPUr0fl9NrKeyKLLiy24FwBtG7 |
 | desk-dark-brown.jpg | リビングに置かれたダークブラウンのデスク。奥にダイニングセット | マンションの家具の搬出、住み替え、家具の買取 | 1F7X99zGCxwRiswBhavyBVDFLv4K7j6C4 |
 
 使わなかった写真（2026-11-27）：Drive「古い百科事典と洋書の本棚」1hkeZkQUcBkRgyrVPsWJaTy--ED7Hir7O は、全体が暗く、右端に人の手も写っているため取り込まない（Drive には残してある）。
@@ -79,3 +76,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 1xHw7QCUs1or93-MA0PvkYnQ-ZVFrRUjm は bunjo-mansion-jikka-jimai-nagare/kawa-sofa-3nin.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1aBxO9lOskkn7bU-4r9SwEwT1vV_pxIV0 は bunjo-mansion-jikka-jimai-nagare/closet-futon.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1l_z4vVsWWHyIpemq9xrFYcU0C3iPnhw9 は ihin-seiri-yokohama-kanazawa-ku-guide/washitsu-futon.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 178MV0yTSlMCPdiRFBZSPr2CD-HzQ-5xf は ihin-seiri-yokohama-midori-ku-guide/kagu-konpo.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1rgp1YaTPUr0fl9NrKeyKLLiy24FwBtG7 は ihin-seiri-yokohama-midori-ku-guide/ekisho-tv.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 12tmuYvRJqwMPRoFy7vezk0B4xlewI-hl は ihin-seiri-mitsumori-kaitori-sashihiki/kabin-shikki.jpg として使用。
