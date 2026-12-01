@@ -99,3 +99,13 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 11J4bec4q7mQjcBwRcpNJupFrqj8BrOWl は jikka-baikyaku-zanchibutsu-nokosu-karani/kinko-taka-okimono.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1F7X99zGCxwRiswBhavyBVDFLv4K7j6C4 は mansion-sodai-gomi-okiba-ihin-seiri/desk-dark-brown.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1ScFI9cstnrxvxQ7AAy9QC2-NKdhOfC2E は yokohama-nishi-ku-ihin-seiri-guide/youshokki-set.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-12-02 取り込み）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| gas-konro-yakan.jpg | ステンレスの台に置かれた黒いガスコンロと、使い込んだやかん | 台所の整理、ガス機器の処分、賃貸の退去 | 1T4d10U8wv6eazDzkDMnuUjSnvJ_kuTES |
+| monohoshi-rack.jpg | 和室の壁ぎわに置かれた室内用の物干しラックと物干し竿 | 粗大ごみの出し方、長い物の搬出、生前整理 | 1tnfSw3V_tlPRwUN8-_95u8fLKrgdrwVL |
+| jimu-isu.jpg | フローリングの部屋に置かれた紺色の事務椅子（左のテーブルの絵柄は切り抜き済み） | 事務用品・椅子の処分、粗大ごみ、住み替え | 15DOW42XA6Nk_e02KwwaghyLSWa-LZF-2 |
+
+使わなかった写真（2026-12-02）：Drive「炊飯器2台」1rVFeRQ0ZwVBT7-zhE5y0LqHqWjo2MB9p は、写真が横倒しで正しい向きが確かめられず、床に袋や紙も写っているため取り込まない（Drive には残してある）。
