@@ -82,7 +82,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 |---|---|---|---|
 | udedokei-oris.jpg | 台に立てたオリスの腕時計（買取品）。奥に時計の箱 | 時計の買取、買取で整理費用を差し引く、貴重品の探し方 | 1ou3l72SyiwNvCYBWbo9rHmKmR5a5fanc |
 | suzu-chatsubo.jpg | 机に並べた錫の茶壺3点（買取品。左端の紙は切り抜き済み） | 骨董・茶道具の買取、買取で整理費用を差し引く | 1lhKqd6F0wYrCXkqUEdy8eDu-hlRw9604 |
-| tetsubin-2ten.jpg | 机に並べた鉄瓶2点と鍋敷き（買取品） | 骨董・茶道具の買取、買取で整理費用を差し引く、台所の整理 | 1LT8ZvMIIAa5a4zrONjykJehv-crRS0Cq |
 
 使わなかった写真（2026-11-30）：Drive「クラシックギター_ハードケース付き_買取品」1dgF_st9FfyExaPPP70emS-T-IvaCVsef は、背景の壁一面にキャラクターの絵柄が大きく写っていて切り抜けないため取り込まない（Drive には残してある）。
 使わなかった写真（2026-11-30）：Drive「バーバリーの黒革ショルダーバッグ」1TrZv84GJE96mJ6BTBUvPQwh6FXQrkCQC は、暗く緑の色かぶりがあり、何の写真か分かりにくいため取り込まない（Drive には残してある）。
@@ -105,7 +104,9 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | gas-konro-yakan.jpg | ステンレスの台に置かれた黒いガスコンロと、使い込んだやかん | 台所の整理、ガス機器の処分、賃貸の退去 | 1T4d10U8wv6eazDzkDMnuUjSnvJ_kuTES |
-| monohoshi-rack.jpg | 和室の壁ぎわに置かれた室内用の物干しラックと物干し竿 | 粗大ごみの出し方、長い物の搬出、生前整理 | 1tnfSw3V_tlPRwUN8-_95u8fLKrgdrwVL |
 | jimu-isu.jpg | フローリングの部屋に置かれた紺色の事務椅子（左のテーブルの絵柄は切り抜き済み） | 事務用品・椅子の処分、粗大ごみ、住み替え | 15DOW42XA6Nk_e02KwwaghyLSWa-LZF-2 |
 
 使わなかった写真（2026-12-02）：Drive「炊飯器2台」1rVFeRQ0ZwVBT7-zhE5y0LqHqWjo2MB9p は、写真が横倒しで正しい向きが確かめられず、床に袋や紙も写っているため取り込まない（Drive には残してある）。
+
+記事に使用済み（再取り込みしない）：Drive の fileId 1tnfSw3V_tlPRwUN8-_95u8fLKrgdrwVL は mansion-ihin-seiri-hiyou-kodate-chigai/monohoshi-rack.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1LT8ZvMIIAa5a4zrONjykJehv-crRS0Cq は yokohama-naka-ku-ihin-seiri-guide/tetsubin-2ten.jpg として使用。
