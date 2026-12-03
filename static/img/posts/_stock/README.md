@@ -80,8 +80,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| udedokei-oris.jpg | 台に立てたオリスの腕時計（買取品）。奥に時計の箱 | 時計の買取、買取で整理費用を差し引く、貴重品の探し方 | 1ou3l72SyiwNvCYBWbo9rHmKmR5a5fanc |
-| suzu-chatsubo.jpg | 机に並べた錫の茶壺3点（買取品。左端の紙は切り抜き済み） | 骨董・茶道具の買取、買取で整理費用を差し引く | 1lhKqd6F0wYrCXkqUEdy8eDu-hlRw9604 |
 
 使わなかった写真（2026-11-30）：Drive「クラシックギター_ハードケース付き_買取品」1dgF_st9FfyExaPPP70emS-T-IvaCVsef は、背景の壁一面にキャラクターの絵柄が大きく写っていて切り抜けないため取り込まない（Drive には残してある）。
 使わなかった写真（2026-11-30）：Drive「バーバリーの黒革ショルダーバッグ」1TrZv84GJE96mJ6BTBUvPQwh6FXQrkCQC は、暗く緑の色かぶりがあり、何の写真か分かりにくいため取り込まない（Drive には残してある）。
@@ -98,6 +96,8 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 11J4bec4q7mQjcBwRcpNJupFrqj8BrOWl は jikka-baikyaku-zanchibutsu-nokosu-karani/kinko-taka-okimono.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1F7X99zGCxwRiswBhavyBVDFLv4K7j6C4 は mansion-sodai-gomi-okiba-ihin-seiri/desk-dark-brown.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1ScFI9cstnrxvxQ7AAy9QC2-NKdhOfC2E は yokohama-nishi-ku-ihin-seiri-guide/youshokki-set.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1ou3l72SyiwNvCYBWbo9rHmKmR5a5fanc は ihin-seiri-hiyou-haraenai-taisaku/udedokei-oris.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1lhKqd6F0wYrCXkqUEdy8eDu-hlRw9604 は yokohama-minami-ku-ihin-seiri-guide/suzu-chatsubo.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-12-02 取り込み）
 
@@ -110,3 +110,13 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1tnfSw3V_tlPRwUN8-_95u8fLKrgdrwVL は mansion-ihin-seiri-hiyou-kodate-chigai/monohoshi-rack.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1LT8ZvMIIAa5a4zrONjykJehv-crRS0Cq は yokohama-naka-ku-ihin-seiri-guide/tetsubin-2ten.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-12-04 取り込み）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| golf-club-kyatatsu.jpg | 家具の隙間に立てかけたゴルフクラブのセットと脚立、モップ | ゴルフ用品の買取、買取で整理費用を差し引く、納戸・隙間の片付け | 1RO52csOD2_J5mvhqplDG5eTDTcKjDD6_ |
+
+取り込み済みと同じ写真だったもの（取り込まない）：Drive「ガラス戸付き木製サイドボード」1_MEfVJ_1vbV05A9mCNf8G6yQUfcM0gaS は ihin-seiri-yokohama-asahi-ku-guide/sideboard-glass.jpg と同じ。
+取り込み済みと同じ写真だったもの（取り込まない）：Drive「デスクの袖引き出しとプリンター箱」100PmFMH5sYtwyP1Cc6IxNgPAUhTThp3i は在庫の desk-wagon.jpg と同じ家具（プリンターの箱の型番も写っている）。
+使わなかった写真（2026-12-04）：Drive「押入れの布団とマットレス」1_slylzfFBLnWfwpHc7ykw1vyTURtHcWb は、寝具のキャラクター柄が大きく写り、手前に説明書の紙と袋も写っているため取り込まない（Drive には残してある）。
