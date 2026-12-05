@@ -62,7 +62,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | stereo-speaker.jpg | 古いカセットデッキと大型スピーカー2台、上に漆器の箱（スピーカーの上の書類はぼかし済み） | オーディオの買取、買取で整理費用を差し引く、大型の家電の搬出 | 146jmtLeIhM8TtVUI848rtXs80qZ_CQuZ |
-| record-player.jpg | 木製キャビネットに収まったステレオのレコードプレーヤー（上の操作パネルと手前は切り抜き済み） | オーディオ・レコードの買取、買取で整理費用を差し引く | 1f8rNhSot-MDqoTGa1MUGl6GsvSo-yuyj |
 
 使わなかった写真（2026-11-27）：Drive「古い百科事典と洋書の本棚」1hkeZkQUcBkRgyrVPsWJaTy--ED7Hir7O は、全体が暗く、右端に人の手も写っているため取り込まない（Drive には残してある）。
 使わなかった写真（2026-11-27）：Drive「通路を歩くスタッフの後ろ姿」1L-3g0KXGotK47786K7IBen9nX9qJ2M1D は、手ぶれがあり、人物の後ろ姿が主役のため取り込まない（Drive には残してある）。
@@ -75,6 +74,7 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 178MV0yTSlMCPdiRFBZSPr2CD-HzQ-5xf は ihin-seiri-yokohama-midori-ku-guide/kagu-konpo.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1rgp1YaTPUr0fl9NrKeyKLLiy24FwBtG7 は ihin-seiri-yokohama-midori-ku-guide/ekisho-tv.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 12tmuYvRJqwMPRoFy7vezk0B4xlewI-hl は ihin-seiri-mitsumori-kaitori-sashihiki/kabin-shikki.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1f8rNhSot-MDqoTGa1MUGl6GsvSo-yuyj は ihin-seiri-kaitori-issho-merit/record-player.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-11-30 取り込み）
 
@@ -126,7 +126,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| eakon-kabekake.jpg | 壁の高い位置に付いた白い壁掛けエアコン（メーカー名と貼り物はぼかし済み、下の窓は切り抜き済み） | エアコンの取り外し・処分、賃貸の退去、家電リサイクル | 1rVSgTwGVRW01DPzQ7JNOuuYT72qkW-Ep |
 | senmendai-shita-senzai.jpg | 洗面台と、扉を開けた下の収納に残った洗剤類 | 洗面所・水回りの整理、洗剤など中身の残った物の処分、賃貸の退去 | 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW |
 | oshiire-helmet-oritatami-isu.jpg | 押入れの隅に残った自転車用ヘルメット2個・ピンクのラケットケース・折りたたみ椅子 | 押入れの整理、趣味の道具の処分、生前整理 | 1KUYbMh6Zakf2-N5Km5kW3nqS0LXHWCbU |
 | side-table-kuro.jpg | 部屋の隅に置かれた黒い正方形のサイドテーブル（上に卓上ミラー） | 小型家具の処分・買取、住み替えで荷物を減らす、マンションの粗大ごみ | 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q |
@@ -134,9 +133,11 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
 | beranda-kyutouki-shitsugaiki.jpg | ベランダの壁掛け給湯器とエアコンの室外機、上に置かれた鉢植え（銘板・電話番号・メーカー名はぼかし済み） | マンションのベランダの片付け、エアコンの取り外し、残置物と設備の区別 | 111YdsZ6OAw-iokn1QdjGuGmPFytsTQeL |
 
-上の7枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
+上の表の写真と、記事に使った eakon-kabekake.jpg（取り込みは計7枚）は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
 
 使わなかった写真（2026-12-05）：Drive「花柄の一人掛けソファ」1xUTk3UjYnQPfjJFbwfffO5AAALbzlmj3 は、roujin-home-nyukyo-mae-katazuke/sofa-hanagara.jpg と同じ部屋の同じソファセットで、ほぼ同じ場面のため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-05）：Drive「和室の白いロッカー2台」1Xy3Jy6XvJdaurmiTw7apfWVqlL9eARTx は、ihin-seiri-irui-shobun-teburi/washitsu-locker.jpg と同じ部屋の同じロッカーで、ほぼ同じ場面のため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-05）：Drive「シンク下収納の鍋類」1SpVsv4-2m8DCUL4TmDdmi6b_HBADs1Ww は、全体が暗くて中の物が分かりにくく、使用済みの ihin-seiri-cost-saving-methods/sink-shita.jpg と題材も重なるため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-05）：Drive「部屋の隅にまとめた寝具」1tFMavNfFMYRJ7i_fQwObTx4bxxnI8Vws は、キャラクター柄のクッションが中央に大きく写り、ぼかすと不自然になるため取り込まない（Drive には残してある）。
+
+記事に使用済み（再取り込みしない）：Drive の fileId 1rVSgTwGVRW01DPzQ7JNOuuYT72qkW-Ep は yokohama-isogo-ku-ihin-seiri-guide/eakon-kabekake.jpg として使用。

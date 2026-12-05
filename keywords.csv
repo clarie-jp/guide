@@ -139,7 +139,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 2,area,横浜 保土ケ谷区 生前整理,地域で探す,横浜市保土ケ谷区の60代以降の始め方・区の高齢者支援や終活相談窓口の探し方・大型家具の処分方法・買取に出せる品。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 2,area,横浜 保土ケ谷区 実家 片付け,地域で探す,横浜市保土ケ谷区の遠方からの進め方・区の処分ルール・売却や賃貸に出す前の原状・業者の選び方。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 3,area,横浜 保土ケ谷区 出張買取,地域で探す,横浜市保土ケ谷区の出張買取で持ち込みより高くなる理由・区で多い住宅タイプと出やすい品・査定の流れと注意点。区・市固有の情報は自治体サイトで確認を促す,todo,,area
-1,area,横浜 磯子区 遺品整理,地域で探す,横浜市磯子区の遺品整理の費用相場・区の粗大ごみと家電リサイクルの出し方・管理会社や賃貸退去の注意点・買取で費用を抑えた実例。区・市固有の情報は自治体サイトで確認を促す,draft,yokohama-isogo-ku-ihin-seiri-guide,area
+1,area,横浜 磯子区 遺品整理,地域で探す,横浜市磯子区の遺品整理の費用相場・区の粗大ごみと家電リサイクルの出し方・管理会社や賃貸退去の注意点・買取で費用を抑えた実例。区・市固有の情報は自治体サイトで確認を促す,done,yokohama-isogo-ku-ihin-seiri-guide,area
 2,area,横浜 磯子区 生前整理,地域で探す,横浜市磯子区の60代以降の始め方・区の高齢者支援や終活相談窓口の探し方・大型家具の処分方法・買取に出せる品。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 2,area,横浜 磯子区 実家 片付け,地域で探す,横浜市磯子区の遠方からの進め方・区の処分ルール・売却や賃貸に出す前の原状・業者の選び方。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 3,area,横浜 磯子区 出張買取,地域で探す,横浜市磯子区の出張買取で持ち込みより高くなる理由・区で多い住宅タイプと出やすい品・査定の流れと注意点。区・市固有の情報は自治体サイトで確認を促す,todo,,area
@@ -458,7 +458,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 0,jikka,分譲マンション 実家じまい 流れ,手順,片付け→残置物→査定→売却の順番。管理費・修繕積立金の扱い,done,bunjo-mansion-jikka-jimai-nagare,basic
 0,ihin,マンション 遺品整理 費用 戸建てとの違い,比較検討,搬出距離・駐車・養生で金額が変わる理由。見積りで確認する点,done,mansion-ihin-seiri-hiyou-kodate-chigai,basic
 0,seizen,マンション 生前整理 住み替え 前,手順,高齢者施設・小さな住まいへの住み替え前に、何を残し何を手放すか,todo,,basic
-0,hiyou,遺品整理 買取 一緒に 頼む メリット,比較検討,整理と買取を同じ業者に頼むと費用から差し引ける。別々だと起きること,draft,ihin-seiri-kaitori-issho-merit,basic
+0,hiyou,遺品整理 買取 一緒に 頼む メリット,比較検討,整理と買取を同じ業者に頼むと費用から差し引ける。別々だと起きること,done,ihin-seiri-kaitori-issho-merit,basic
 0,hiyou,遺品整理 見積書 買取 差し引き 見方,比較検討,買取額と整理費用が分けて書かれているか。差し引き後の請求額の確かめ方,done,ihin-seiri-mitsumori-kaitori-sashihiki,basic
 0,kaitori,遺品整理 貴金属 出てきた どうする,手順,片付け中に金・プラチナ・時計が出たときの扱い。相続人への共有と査定,done,ihin-seiri-gold-watch-appraisal,basic
 0,hiyou,遺品整理 費用 払えない,節約,買取で相殺、分割の相談、相続財産からの支払い。慌てて安い業者を選ばない,done,ihin-seiri-hiyou-haraenai-taisaku,basic
