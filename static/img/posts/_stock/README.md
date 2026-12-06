@@ -61,7 +61,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| stereo-speaker.jpg | 古いカセットデッキと大型スピーカー2台、上に漆器の箱（スピーカーの上の書類はぼかし済み） | オーディオの買取、買取で整理費用を差し引く、大型の家電の搬出 | 146jmtLeIhM8TtVUI848rtXs80qZ_CQuZ |
 
 使わなかった写真（2026-11-27）：Drive「古い百科事典と洋書の本棚」1hkeZkQUcBkRgyrVPsWJaTy--ED7Hir7O は、全体が暗く、右端に人の手も写っているため取り込まない（Drive には残してある）。
 使わなかった写真（2026-11-27）：Drive「通路を歩くスタッフの後ろ姿」1L-3g0KXGotK47786K7IBen9nX9qJ2M1D は、手ぶれがあり、人物の後ろ姿が主役のため取り込まない（Drive には残してある）。
@@ -75,6 +74,7 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 記事に使用済み（再取り込みしない）：Drive の fileId 1rgp1YaTPUr0fl9NrKeyKLLiy24FwBtG7 は ihin-seiri-yokohama-midori-ku-guide/ekisho-tv.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 12tmuYvRJqwMPRoFy7vezk0B4xlewI-hl は ihin-seiri-mitsumori-kaitori-sashihiki/kabin-shikki.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1f8rNhSot-MDqoTGa1MUGl6GsvSo-yuyj は ihin-seiri-kaitori-issho-merit/record-player.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 146jmtLeIhM8TtVUI848rtXs80qZ_CQuZ は seizen-seiri-kaitori-hiyou-yasuku-suru/stereo-speaker.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-11-30 取り込み）
 
@@ -131,7 +131,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | side-table-kuro.jpg | 部屋の隅に置かれた黒い正方形のサイドテーブル（上に卓上ミラー） | 小型家具の処分・買取、住み替えで荷物を減らす、マンションの粗大ごみ | 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q |
 | low-table-rimokon.jpg | 白い折りたたみローテーブルと、上に置かれたリモコン2本・粘着クリーナー（貼り紙とメーカー名はぼかし済み） | 小型家具の処分、リモコンなど付属品の扱い、片付けの最後に残る物 | 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t |
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
-| beranda-kyutouki-shitsugaiki.jpg | ベランダの壁掛け給湯器とエアコンの室外機、上に置かれた鉢植え（銘板・電話番号・メーカー名はぼかし済み） | マンションのベランダの片付け、エアコンの取り外し、残置物と設備の区別 | 111YdsZ6OAw-iokn1QdjGuGmPFytsTQeL |
 
 上の表の写真と、記事に使った eakon-kabekake.jpg（取り込みは計7枚）は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
 
@@ -141,3 +140,4 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 使わなかった写真（2026-12-05）：Drive「部屋の隅にまとめた寝具」1tFMavNfFMYRJ7i_fQwObTx4bxxnI8Vws は、キャラクター柄のクッションが中央に大きく写り、ぼかすと不自然になるため取り込まない（Drive には残してある）。
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1rVSgTwGVRW01DPzQ7JNOuuYT72qkW-Ep は yokohama-isogo-ku-ihin-seiri-guide/eakon-kabekake.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 111YdsZ6OAw-iokn1QdjGuGmPFytsTQeL は yokohama-seya-ku-ihin-seiri-guide/beranda-kyutouki-shitsugaiki.jpg として使用。
