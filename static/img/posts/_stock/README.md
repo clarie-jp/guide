@@ -103,13 +103,13 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| gas-konro-yakan.jpg | ステンレスの台に置かれた黒いガスコンロと、使い込んだやかん | 台所の整理、ガス機器の処分、賃貸の退去 | 1T4d10U8wv6eazDzkDMnuUjSnvJ_kuTES |
 
 使わなかった写真（2026-12-02）：Drive「炊飯器2台」1rVFeRQ0ZwVBT7-zhE5y0LqHqWjo2MB9p は、写真が横倒しで正しい向きが確かめられず、床に袋や紙も写っているため取り込まない（Drive には残してある）。
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1tnfSw3V_tlPRwUN8-_95u8fLKrgdrwVL は mansion-ihin-seiri-hiyou-kodate-chigai/monohoshi-rack.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1LT8ZvMIIAa5a4zrONjykJehv-crRS0Cq は yokohama-naka-ku-ihin-seiri-guide/tetsubin-2ten.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 15DOW42XA6Nk_e02KwwaghyLSWa-LZF-2 は yokohama-hodogaya-ku-ihin-seiri-guide/jimu-isu.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1T4d10U8wv6eazDzkDMnuUjSnvJ_kuTES は ihin-seiri-kawasaki-tama-ku-guide/gas-konro-yakan.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-12-04 取り込み）
 
@@ -127,7 +127,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | senmendai-shita-senzai.jpg | 洗面台と、扉を開けた下の収納に残った洗剤類 | 洗面所・水回りの整理、洗剤など中身の残った物の処分、賃貸の退去 | 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW |
-| oshiire-helmet-oritatami-isu.jpg | 押入れの隅に残った自転車用ヘルメット2個・ピンクのラケットケース・折りたたみ椅子 | 押入れの整理、趣味の道具の処分、生前整理 | 1KUYbMh6Zakf2-N5Km5kW3nqS0LXHWCbU |
 | side-table-kuro.jpg | 部屋の隅に置かれた黒い正方形のサイドテーブル（上に卓上ミラー） | 小型家具の処分・買取、住み替えで荷物を減らす、マンションの粗大ごみ | 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q |
 | low-table-rimokon.jpg | 白い折りたたみローテーブルと、上に置かれたリモコン2本・粘着クリーナー（貼り紙とメーカー名はぼかし済み） | 小型家具の処分、リモコンなど付属品の扱い、片付けの最後に残る物 | 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t |
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
@@ -141,3 +140,4 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1rVSgTwGVRW01DPzQ7JNOuuYT72qkW-Ep は yokohama-isogo-ku-ihin-seiri-guide/eakon-kabekake.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 111YdsZ6OAw-iokn1QdjGuGmPFytsTQeL は yokohama-seya-ku-ihin-seiri-guide/beranda-kyutouki-shitsugaiki.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1KUYbMh6Zakf2-N5Km5kW3nqS0LXHWCbU は yokohama-sakae-ku-ihin-seiri-guide/oshiire-helmet-oritatami-isu.jpg として使用。
