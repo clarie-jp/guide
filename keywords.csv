@@ -20,7 +20,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 1,area,遺品整理 川崎市,地域,川崎市の粗大ごみ・リサイクル。鉄道沿線の単身物件の特徴,done,ihin-seiri-kawasaki-gomi-recycle,area
 1,area,生前整理 横浜,地域,横浜で生前整理を頼むときの相場と業者の探し方,done,seizen-seiri-yokohama-hiyou-gyosha,area
 2,hiyou,遺品整理 費用 誰が払う,相続,費用の負担者。相続財産から払えるか。領収書の扱い,done,ihin-seiri-hiyou-dare-ga-harau,basic
-0,hiyou,遺品整理 安くする方法,節約,自分で仕分ける・買取を使う・時期をずらす。安さだけで選ぶ危険,todo,,basic
+0,hiyou,遺品整理 安くする方法,節約,自分で仕分ける・買取を使う・時期をずらす。安さだけで選ぶ危険,hold,,basic
 2,hiyou,遺品整理 見積もり 無料,比較検討,無料見積りの流れ。訪問査定で見られる点。追加料金が出る条件,done,ihin-seiri-mitsumori-muryo-flow,basic
 2,hiyou,遺品整理 一軒家 費用,比較検討,戸建の相場。庭・物置・2階の搬出。解体前の整理,done,ihin-seiri-ikkenya-hiyou,basic
 2,ihin,遺品整理 業者 必要な許可,比較検討,一般廃棄物収集運搬業・古物商・産業廃棄物の違いをやさしく,todo,,basic
@@ -453,7 +453,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 1,hiyou,遺品整理 費用 安くする方法,比較検討,買取相殺・自分で仕分け・自治体回収・時期の選び方で費用を下げる方法,done,ihin-seiri-cost-saving-methods,basic
 1,hiyou,生前整理 費用 相場,比較検討,生前整理の費用相場と遺品整理との違い。部分依頼の料金,hold,,basic
 1,hiyou,家財処分 費用 一軒家,比較検討,一軒家の家財処分の費用目安と、解体前にやるべきこと,hold,,basic
-0,ihin,マンション 遺品整理 エレベーター 養生,手順,管理会社への届出、養生の範囲、作業できる時間帯。集合住宅で先に確認すること,todo,,basic
+0,ihin,マンション 遺品整理 エレベーター 養生,手順,管理会社への届出、養生の範囲、作業できる時間帯。集合住宅で先に確認すること,hold,,basic
 0,ihin,マンション 粗大ごみ 置き場 遺品整理,手順,集積所に出せる量と日、管理員への相談、一度に出せないときの段取り,done,mansion-sodai-gomi-okiba-ihin-seiri,basic
 0,jikka,分譲マンション 実家じまい 流れ,手順,片付け→残置物→査定→売却の順番。管理費・修繕積立金の扱い,done,bunjo-mansion-jikka-jimai-nagare,basic
 0,ihin,マンション 遺品整理 費用 戸建てとの違い,比較検討,搬出距離・駐車・養生で金額が変わる理由。見積りで確認する点,done,mansion-ihin-seiri-hiyou-kodate-chigai,basic
