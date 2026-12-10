@@ -75,7 +75,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 3,ihin,遺品整理 食品 処分,手順,冷蔵庫・保存食の処分,todo,,basic
 3,ihin,遺品整理 ペット 用品,手順,ペット用品の寄付と処分,todo,,basic
 3,ihin,遺品整理 ピアノ 処分,手順,ピアノの買取・処分・搬出,todo,,basic
-3,ihin,遺品整理 タンス 処分,手順,大型家具の搬出と処分費,todo,,basic
+1,ihin,遺品整理 タンス 処分,手順,タンスなど大型家具の処分方法と費用の考え方。マンションからの搬出（エレベーター・階段・共用部の養生）の注意点と、買取できる家具・できない家具、買取額を整理費用から差し引く考え方,todo,,basic
 3,ihin,遺品整理 神棚 処分,宗教,神棚の処分と神社への依頼,todo,,basic
 3,ihin,遺品整理 事前 準備,手順,業者が来る前にやっておくこと,hold,,basic
 3,ihin,遺品整理 当日 流れ,手順,作業当日のタイムライン,hold,,basic
@@ -457,7 +457,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 0,ihin,マンション 粗大ごみ 置き場 遺品整理,手順,集積所に出せる量と日、管理員への相談、一度に出せないときの段取り,done,mansion-sodai-gomi-okiba-ihin-seiri,basic
 0,jikka,分譲マンション 実家じまい 流れ,手順,片付け→残置物→査定→売却の順番。管理費・修繕積立金の扱い,done,bunjo-mansion-jikka-jimai-nagare,basic
 0,ihin,マンション 遺品整理 費用 戸建てとの違い,比較検討,搬出距離・駐車・養生で金額が変わる理由。見積りで確認する点,done,mansion-ihin-seiri-hiyou-kodate-chigai,basic
-0,seizen,マンション 生前整理 住み替え 前,手順,高齢者施設・小さな住まいへの住み替え前に、何を残し何を手放すか,todo,,basic
+0,seizen,マンション 生前整理 住み替え 前,手順,高齢者施設・小さな住まいへの住み替え前に、何を残し何を手放すか,hold,,basic
 0,hiyou,遺品整理 買取 一緒に 頼む メリット,比較検討,整理と買取を同じ業者に頼むと費用から差し引ける。別々だと起きること,done,ihin-seiri-kaitori-issho-merit,basic
 0,hiyou,遺品整理 見積書 買取 差し引き 見方,比較検討,買取額と整理費用が分けて書かれているか。差し引き後の請求額の確かめ方,done,ihin-seiri-mitsumori-kaitori-sashihiki,basic
 0,kaitori,遺品整理 貴金属 出てきた どうする,手順,片付け中に金・プラチナ・時計が出たときの扱い。相続人への共有と査定,done,ihin-seiri-gold-watch-appraisal,basic
