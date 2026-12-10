@@ -21,7 +21,12 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, sys, pathlib, datetime
-          today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()
+          now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)
+          today = now.date()
+          # GitHub の定時実行は大きく遅れることがある（2026-12-10 は 11:00 の予定が翌 01:41 に動き、
+          # まだ公開前の「翌日」を見て失敗になった）。朝の公開（8:30〜9:00ごろ）より前に動いたときは、前の日の分を確かめる。
+          if now.hour < 10:
+              today = today - datetime.timedelta(days=1)
           dates = []
           for f in pathlib.Path("content/posts").glob("*.md"):
               m = re.search(r"^date:\s*'?([0-9]{4}-[0-9]{2}-[0-9]{2})", f.read_text(encoding="utf-8"), re.M)
