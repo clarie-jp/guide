@@ -149,12 +149,13 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | soujiki-mop.jpg | ドアの陰の壁に立てかけた赤いキャニスター掃除機とモップ（製品名はぼかし済み） | 掃除道具・小型家電の処分、片付け後の清掃、賃貸の退去 | 13TDYn-KLxbsZYXTqqkUqyTdHKd0KJN0o |
 | isu-ue-denshi-renji.jpg | 木の椅子の上に置かれた白い電子レンジと、床の透明な収納ケース（上にひも・テープ。背面の銘板はぼかし済み） | 小型家電の処分・買取、キッチンまわりの整理、梱包・搬出の準備 | 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw |
 | gomibako-pedal.jpg | 壁ぎわに置かれた白いペダル式のゴミ箱（本体のラベルはぼかし済み） | 日用品・プラスチック製品の処分、ごみの分別、粗大ごみ | 1o6-y3qGViR31WTVvrrZItHIXvwQ6rxYI |
-| sentakuki-hitachi.jpg | 防水パンに置かれた、ふたを開けた縦型洗濯機（横の壁に小さなほうき） | 家電リサイクル（洗濯機）、賃貸の退去、水回りの整理 | 1w8APQxOm93K1UCD23R_O43ZRyPkcUGpg |
 | kitchen-kan.jpg | 汚れの残るキッチン台の隅に置かれたブリキの缶と、タイルの壁 | キッチンの整理、長年空き家だった家の片付け、片付け後の清掃 | 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z |
 
 上の表の5枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
-sentakuki-hitachi.jpg は、使用済みの ihin-seiri-yokohama-asahi-ku-guide/sentakuki-tategata.jpg と同じ型の洗濯機だが、別の部屋の別の1台（同じ記事に並べて使わない）。
+yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの ihin-seiri-yokohama-asahi-ku-guide/sentakuki-tategata.jpg と同じ型の洗濯機だが、別の部屋の別の1台（同じ記事に並べて使わない）。
 
 使わなかった写真（2026-12-10）：Drive「洋室の隅の木の椅子」19_UQ2r7KMZ9Tan-qhUqeltwu4n8EDhPW は、使用済みの ihin-seiri-chintai-taikyo-kigen/washitsu-isu.jpg と同じ椅子で題材が重なり、全体が暗く手前にごみ袋も写っているため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-10）：Drive「下駄箱の上のスプレー缶」1A3gJFGriPv-VBN4ahbNLds-Wiv0zbJ4s は、暗く手ぶれがあり、缶の商品名も大きく写っているため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-10）：Drive「ベランダ側の掃き出し窓」1cKy7kVc1uXbk3XJ0GEBenf38C5tq6k-j は、窓の外に近隣の家や遠くのビルが広く写っていて場所が分かるおそれがあるため取り込まない（Drive には残してある）。
+
+記事に使用済み（再取り込みしない）：Drive の fileId 1w8APQxOm93K1UCD23R_O43ZRyPkcUGpg は yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg として使用。
