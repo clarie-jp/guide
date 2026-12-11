@@ -127,7 +127,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | senmendai-shita-senzai.jpg | 洗面台と、扉を開けた下の収納に残った洗剤類 | 洗面所・水回りの整理、洗剤など中身の残った物の処分、賃貸の退去 | 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW |
-| side-table-kuro.jpg | 部屋の隅に置かれた黒い正方形のサイドテーブル（上に卓上ミラー） | 小型家具の処分・買取、住み替えで荷物を減らす、マンションの粗大ごみ | 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q |
 | low-table-rimokon.jpg | 白い折りたたみローテーブルと、上に置かれたリモコン2本・粘着クリーナー（貼り紙とメーカー名はぼかし済み） | 小型家具の処分、リモコンなど付属品の扱い、片付けの最後に残る物 | 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t |
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
 
@@ -146,7 +145,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| soujiki-mop.jpg | ドアの陰の壁に立てかけた赤いキャニスター掃除機とモップ（製品名はぼかし済み） | 掃除道具・小型家電の処分、片付け後の清掃、賃貸の退去 | 13TDYn-KLxbsZYXTqqkUqyTdHKd0KJN0o |
 | isu-ue-denshi-renji.jpg | 木の椅子の上に置かれた白い電子レンジと、床の透明な収納ケース（上にひも・テープ。背面の銘板はぼかし済み） | 小型家電の処分・買取、キッチンまわりの整理、梱包・搬出の準備 | 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw |
 | gomibako-pedal.jpg | 壁ぎわに置かれた白いペダル式のゴミ箱（本体のラベルはぼかし済み） | 日用品・プラスチック製品の処分、ごみの分別、粗大ごみ | 1o6-y3qGViR31WTVvrrZItHIXvwQ6rxYI |
 | kitchen-kan.jpg | 汚れの残るキッチン台の隅に置かれたブリキの缶と、タイルの壁 | キッチンの整理、長年空き家だった家の片付け、片付け後の清掃 | 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z |
@@ -159,3 +157,5 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 使わなかった写真（2026-12-10）：Drive「ベランダ側の掃き出し窓」1cKy7kVc1uXbk3XJ0GEBenf38C5tq6k-j は、窓の外に近隣の家や遠くのビルが広く写っていて場所が分かるおそれがあるため取り込まない（Drive には残してある）。
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1w8APQxOm93K1UCD23R_O43ZRyPkcUGpg は yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q は yokohama-tsuzuki-ku-ihin-seiri-guide/side-table-kuro.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 13TDYn-KLxbsZYXTqqkUqyTdHKd0KJN0o は ihin-seiri-kawasaki-takatsu-ku-guide/soujiki-mop.jpg として使用。
