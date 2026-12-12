@@ -39,7 +39,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| denshi-renji.jpg | 床に段ボールを敷いて置かれた黒い電子レンジ | 小型家電の処分・買取、費用を抑える | 1r57eFPqC9b6vsx3mdg2DGGJ7CxIR-jSJ |
 
 使わなかった写真（2026-11-23）：Drive「家具が並ぶ整理前の部屋」1nDjTOjkdIIbJhZ82uQDk-zQ8gYPUtZ2q は、ihin-seiri-mitsumori-muryo-flow/slim-cabinet.jpg と同じ場面のほぼ同じ構図のため取り込まない（Drive には残してある）。
 使わなかった写真（2026-11-23）：Drive「キッチンの流し台」17xPmHR7DAv4EcxE2kUIBTwlEzHZfzDJo は、暗く手ぶれがあり、在庫の kitchen-akiya.jpg と内容も重なるため取り込まない（Drive には残してある）。
@@ -127,7 +126,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | senmendai-shita-senzai.jpg | 洗面台と、扉を開けた下の収納に残った洗剤類 | 洗面所・水回りの整理、洗剤など中身の残った物の処分、賃貸の退去 | 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW |
-| low-table-rimokon.jpg | 白い折りたたみローテーブルと、上に置かれたリモコン2本・粘着クリーナー（貼り紙とメーカー名はぼかし済み） | 小型家具の処分、リモコンなど付属品の扱い、片付けの最後に残る物 | 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t |
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
 
 上の表の写真と、記事に使った eakon-kabekake.jpg（取り込みは計7枚）は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
@@ -159,3 +157,5 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 記事に使用済み（再取り込みしない）：Drive の fileId 1w8APQxOm93K1UCD23R_O43ZRyPkcUGpg は yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1vO-b-xxZgYuNWYqci_HjMdvCtQeDvu9Q は yokohama-tsuzuki-ku-ihin-seiri-guide/side-table-kuro.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 13TDYn-KLxbsZYXTqqkUqyTdHKd0KJN0o は ihin-seiri-kawasaki-takatsu-ku-guide/soujiki-mop.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1r57eFPqC9b6vsx3mdg2DGGJ7CxIR-jSJ は kawasaki-kawasaki-ku-ihin-seiri-guide/denshi-renji.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t は kawasaki-kawasaki-ku-ihin-seiri-guide/low-table-rimokon.jpg として使用。
