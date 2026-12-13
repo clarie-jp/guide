@@ -24,7 +24,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| soujiki.jpg | 部屋の隅に立てかけたコードレス掃除機 | 小型家電の買取・処分、費用を抑える | 1P4PoHygLtiib3SLJumZTcDTGqcz0OH2U |
 
 使わなかった写真（2026-11-22）：Drive「洋室の掃き出し窓とカーテン」1m4iXiziiHldpri-LytUWOfda4qiC0ZvS は、窓の外に隣の家が大きく写っているため取り込まない（Drive には残してある）。
 
@@ -144,7 +143,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | isu-ue-denshi-renji.jpg | 木の椅子の上に置かれた白い電子レンジと、床の透明な収納ケース（上にひも・テープ。背面の銘板はぼかし済み） | 小型家電の処分・買取、キッチンまわりの整理、梱包・搬出の準備 | 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw |
-| gomibako-pedal.jpg | 壁ぎわに置かれた白いペダル式のゴミ箱（本体のラベルはぼかし済み） | 日用品・プラスチック製品の処分、ごみの分別、粗大ごみ | 1o6-y3qGViR31WTVvrrZItHIXvwQ6rxYI |
 | kitchen-kan.jpg | 汚れの残るキッチン台の隅に置かれたブリキの缶と、タイルの壁 | キッチンの整理、長年空き家だった家の片付け、片付け後の清掃 | 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z |
 
 上の表の5枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
@@ -165,7 +163,6 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | oshiire-onkyo-mixer.jpg | 押し入れに残った、ケース入りの音響ミキサーとスピーカー、上の棚のスケートボード（箱と三脚のラベルはぼかし済み） | 趣味の品・音響機器の買取、買取で整理費用を差し引く、押し入れの整理 | 1LgRNnSu8TPwXgLI6R4dVhmuyM_hMyHxS |
-| beranda-kutsu-kogata-kaden.jpg | ベランダの隅に残った革靴・ジューサーの容器・小型の扇風機と、すりガラスの掃き出し窓（縦長。近隣の家が写る右側は切り抜き済み） | マンションのベランダの片付け、小型家電の処分、賃貸の退去 | 1I1gO5s_XO1MI3LqXogHuccg9g_nMvTfL |
 | shitsugaiki-ue-irui.jpg | ベランダのエアコン室外機の上に積まれた衣類・タオル・ハンガー（室外機の銘板はぼかし済み） | 衣類の処分、ベランダの片付け、エアコンの取り外し | 1ylc4F3coxujHzvKqkToyC6Tj2YCZxsy3 |
 | isu-ue-komono-kabedana.jpg | 木の椅子の上に置かれた小さな壁棚・ガラス瓶・造花の鉢と、すりガラスの窓 | 小物・雑貨の仕分け、住み替えで物を減らす、生前整理 | 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK |
 | washitsu-furoisu-senmenki.jpg | 和室の隅に置かれた白い風呂椅子と洗面器、畳 | 浴室用品・プラスチック製品の処分、ごみの分別、片付けの終盤に残る物 | 1zrGIq5-Ch-w0aRXqFKb2sZJzpt25QkCY |
@@ -182,3 +179,7 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 使わなかった写真（2026-12-13）：Drive「シンク下の食器と鍋」1H5uyz_5PhmrXQvZJWrbk1heAmxsJ5fxf は、手ぶれがあり、使用済みの ihin-seiri-cost-saving-methods/sink-shita.jpg と題材も重なるため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-13）：Drive「寝具が残る部屋の窓」1-NuYh1bGixfvncNavgIW4sDhSV3sbgbA は、窓の外に近隣の家の屋根や町並みが広く写り、手前にキャラクター柄の寝具も写っているため取り込まない（Drive には残してある）。
 使わなかった写真（2026-12-13）：Drive「和室の掃き出し窓とカーテン」1hzaeq0xS4qq3f6rosUkzWTG2_8XwfNK0 は、窓の外に近隣の建物が写っていて、逆光で室内も暗いため取り込まない（Drive には残してある）。
+
+記事に使用済み（再取り込みしない）：Drive の fileId 1P4PoHygLtiib3SLJumZTcDTGqcz0OH2U は koto-ku-mansion-kaitori-soudankai/soujiki.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1o6-y3qGViR31WTVvrrZItHIXvwQ6rxYI は ihin-seiri-kawasaki-saiwai-ku-guide/gomibako-pedal.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1I1gO5s_XO1MI3LqXogHuccg9g_nMvTfL は ihin-seiri-kawasaki-saiwai-ku-guide/beranda-kutsu-kogata-kaden.jpg として使用。
