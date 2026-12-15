@@ -111,7 +111,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 1,area,遺品整理 川崎市 麻生区,地域,麻生区,done,ihin-seiri-kawasaki-asao-ku-guide,area
 3,area,遺品整理 大和市,地域,大和市,failed,,area
 3,area,遺品整理 厚木市,地域,厚木市,failed,,area
-3,area,遺品整理 茅ヶ崎市,地域,茅ヶ崎市,draft,ihin-seiri-chigasaki-shi-guide,area
+3,area,遺品整理 茅ヶ崎市,地域,茅ヶ崎市,done,ihin-seiri-chigasaki-shi-guide,area
 3,area,遺品整理 横須賀市,地域,横須賀市,todo,,area
 3,area,遺品整理 東京 大田区,地域,大田区,todo,,area
 3,area,遺品整理 東京 目黒区,地域,目黒区,todo,,area
@@ -439,7 +439,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 1,jikka,実家 片付け 遠方 進め方,手順,遠方の実家を片付ける段取り。帰省回数を減らす方法・鍵預かり・写真報告,failed,,basic
 1,jikka,実家 片付け 親 怒る,悩み,親が片付けを嫌がるときの切り出し方と、やってはいけないこと,todo,,basic
 1,jikka,実家じまい 費用 総額,比較検討,片付け・処分・解体・登記・売却までの総額の目安と順番,failed,,basic
-1,jikka,実家 売る前 片付け どこまで,手順,売却・賃貸に出す前にどこまで片付けるか。残置物の扱いと不動産会社との分担,draft,jikka-uru-mae-katazuke-dokomade,basic
+1,jikka,実家 売る前 片付け どこまで,手順,売却・賃貸に出す前にどこまで片付けるか。残置物の扱いと不動産会社との分担,done,jikka-uru-mae-katazuke-dokomade,basic
 1,ihin,孤独死 遺品整理 特殊清掃 費用,比較検討,特殊清掃が必要な場合の費用と流れ。通常の遺品整理との違い・保険・賃貸の原状回復,todo,,basic
 1,ihin,遺品整理 業者 選び方 許可,比較検討,一般廃棄物収集運搬・古物商の許可の確認方法と、見積書で見る5点,hold,,basic
 1,ihin,遺品整理 悪徳業者 手口,注意点,追加請求・不法投棄・貴重品の持ち去りの手口と、事前に防ぐ確認事項,hold,,basic

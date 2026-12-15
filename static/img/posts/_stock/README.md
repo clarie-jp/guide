@@ -162,16 +162,13 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| oshiire-onkyo-mixer.jpg | 押し入れに残った、ケース入りの音響ミキサーとスピーカー、上の棚のスケートボード（箱と三脚のラベルはぼかし済み） | 趣味の品・音響機器の買取、買取で整理費用を差し引く、押し入れの整理 | 1LgRNnSu8TPwXgLI6R4dVhmuyM_hMyHxS |
 | shitsugaiki-ue-irui.jpg | ベランダのエアコン室外機の上に積まれた衣類・タオル・ハンガー（室外機の銘板はぼかし済み） | 衣類の処分、ベランダの片付け、エアコンの取り外し | 1ylc4F3coxujHzvKqkToyC6Tj2YCZxsy3 |
 | isu-ue-komono-kabedana.jpg | 木の椅子の上に置かれた小さな壁棚・ガラス瓶・造花の鉢と、すりガラスの窓 | 小物・雑貨の仕分け、住み替えで物を減らす、生前整理 | 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK |
 | washitsu-furoisu-senmenki.jpg | 和室の隅に置かれた白い風呂椅子と洗面器、畳 | 浴室用品・プラスチック製品の処分、ごみの分別、片付けの終盤に残る物 | 1zrGIq5-Ch-w0aRXqFKb2sZJzpt25QkCY |
-| sagyodai-jitensha-tire.jpg | 部屋の角の白い天板の作業台と、その上の自転車のタイヤ・スプレーボトル（ボトルのラベルはぼかし済み。少し明るく補正） | 机・テーブルなど家具の処分、粗大ごみ、自転車用品の処分 | 1R3SBojcM6VOBxwmhybRYshZY6b9dLsvq |
 | kawa-sofa-hibiware.jpg | 赤茶色の革ソファの表面のひび割れ（接写・縦長） | ソファの買取と処分の分かれ目、家具の状態と査定、粗大ごみ | 12tb9efN5qNthq6whAwvy6jHCo8HWdhlL |
-| beranda-hanger-mat.jpg | ベランダの隅にまとめられたハンガーの束と、かびた足ふきマット | ベランダの片付け、日用品の処分、長く空いていた部屋の整理 | 1rRL3eySWWNRw93p72OoAqvEjHH7lHqyU |
 
 上の表の8枚は、Drive 側の移動・名前変更をしていない（Drive の権限のため）。「02_作業の様子」などに残っているが、fileId を記録済みなので再取り込みしない。
-isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-taikyo-kigen/washitsu-isu.jpg と同じ型の椅子（別の場面。同じ記事に並べて使わない）。shitsugaiki-ue-irui.jpg と beranda-hanger-mat.jpg は同じベランダ（同じ記事に並べて使わない）。
+isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-taikyo-kigen/washitsu-isu.jpg と同じ型の椅子（別の場面。同じ記事に並べて使わない）。shitsugaiki-ue-irui.jpg は、使用済みの ihin-seiri-chigasaki-shi-guide/beranda-hanger-mat.jpg と同じベランダ（同じ記事に並べて使わない）。
 
 取り込み済みと同じ写真だったもの（取り込まない）：Drive「押入れの音響ミキサーとスケートボード」1F9dY877w9oFoP2IlijTMwz51HuzcsNKH は、今回取り込んだ oshiire-onkyo-mixer.jpg と同じ写真。
 使わなかった写真（2026-12-13）：Drive「押し入れ下段の衣類とぬいぐるみ」1HOpmhcVbZ972n-aF7O0I2bwt_s1ofukk は、キャラクターのぬいぐるみ2体が手前に大きく写り、ぼかすと不自然になるため取り込まない（Drive には残してある）。
@@ -183,3 +180,6 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 記事に使用済み（再取り込みしない）：Drive の fileId 1P4PoHygLtiib3SLJumZTcDTGqcz0OH2U は koto-ku-mansion-kaitori-soudankai/soujiki.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1o6-y3qGViR31WTVvrrZItHIXvwQ6rxYI は ihin-seiri-kawasaki-saiwai-ku-guide/gomibako-pedal.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1I1gO5s_XO1MI3LqXogHuccg9g_nMvTfL は ihin-seiri-kawasaki-saiwai-ku-guide/beranda-kutsu-kogata-kaden.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1rRL3eySWWNRw93p72OoAqvEjHH7lHqyU は ihin-seiri-chigasaki-shi-guide/beranda-hanger-mat.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1R3SBojcM6VOBxwmhybRYshZY6b9dLsvq は ihin-seiri-chigasaki-shi-guide/sagyodai-jitensha-tire.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1LgRNnSu8TPwXgLI6R4dVhmuyM_hMyHxS は jikka-uru-mae-katazuke-dokomade/oshiire-onkyo-mixer.jpg として使用。
