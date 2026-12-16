@@ -45,7 +45,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 2,seizen,エンディングノート 書き方,終活,書く項目と保管場所。家族への伝え方,todo,,basic
 0,seizen,老人ホーム 入居 前 片付け,住み替え,入居前の自宅整理。持ち込める物。家の売却との段取り,done,roujin-home-nyukyo-mae-katazuke,basic
 0,seizen,住み替え 荷物 減らす,住み替え,シニアの住み替えで荷物を半分にする方法,done,sumikae-nimotsu-herasu-senior-half,basic
-2,jikka,空き家 片付け 費用,費用,空き家の残置物撤去の相場。放置のリスク,todo,,basic
+2,jikka,空き家 片付け 費用,費用,空き家の残置物撤去の相場。放置のリスク,draft,akiya-katazuke-hiyou-zanchibutsu-souba,basic
 0,jikka,実家 売却 残置物,手順,残置物ありで売るか空にして売るか。買主との交渉,done,jikka-baikyaku-zanchibutsu-nokosu-karani,basic
 2,jikka,実家じまい 解体 前,手順,解体前に必ず取り出す物。解体業者と整理業者の分担,todo,,basic
 2,jikka,実家 片付け 兄弟 揉める,感情,費用負担と形見分けで揉めないルール。記録の残し方,todo,,basic
