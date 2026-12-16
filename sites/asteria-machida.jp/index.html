@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>アステリア株式会社｜東京都町田市の内装工事・リフォーム・イベント装飾</title>
+<meta name="description" content="アステリア株式会社は東京都町田市の内装工事会社です。住宅・店舗・テナント・オフィスのリフォームから大工工事一式、大型イベント会場の装飾まで、熟練の職人が一切の妥協なく施工します。TEL 042-866-6226">
+<meta property="og:title" content="アステリア株式会社｜内装工事・リフォーム・イベント装飾">
+<meta property="og:description" content="住宅から店舗、オフィス、大型イベント会場まで。東京都町田市の内装工事会社です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/cl-108093.jpg">
+<link rel="icon" href="img/logo-navy.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap">
+<style>
+/* Layout: 白のヘッダー → 写真全面のヒーロー → 白と淡いスチールグレー、要所に濃紺の帯を交互に。本文幅1180px */
+:root{
+  --navy:#0e1c30;
+  --navy-2:#182c47;
+  --ink:#19212c;
+  --muted:#596473;
+  --line:#dde2e8;
+  --paper:#ffffff;
+  --steel:#f2f4f7;
+  --gold:#9c7b45;
+  --gold-lt:#d9c39c;
+  --on-dark:#ffffff;
+  --on-dark-2:rgba(255,255,255,.76);
+  --display:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --body:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --latin:"Cinzel","Times New Roman",serif;
+  --hd:84px;
+  --slide:7s;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:calc(var(--hd) + 40px)}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:15px;line-height:1.95;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:90;background:var(--navy)}
+h1,h2,h3,p,ul,ol,figure,table{margin:0;padding:0}
+h1,h2,h3{text-wrap:balance;font-weight:500}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1212px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* デザイン案表示 */
+.draft{background:var(--navy);color:var(--gold-lt);font-size:12px;text-align:center;padding-block:6px;letter-spacing:.08em;line-height:1.6}
+
+/* ヘッダー */
+.site-hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:80;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.site-hd.scrolled{box-shadow:0 6px 24px rgba(14,28,48,.08)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:24px;height:var(--hd);transition:height .3s}
+.site-hd.scrolled .hd{height:68px}
+.logo{display:flex;align-items:center;gap:16px;color:var(--navy);flex:none}
+.logo-img{height:62px;width:auto;transition:height .3s}
+.site-hd.scrolled .logo-img{height:50px}
+.logo-name{font-family:var(--display);font-size:13px;letter-spacing:.2em;padding-left:16px;border-left:1px solid var(--line);line-height:1.4}
+.gnav ul{display:flex;gap:26px;list-style:none;font-size:13.5px;font-weight:500;color:var(--navy);white-space:nowrap}
+.gnav a{position:relative;padding-block:6px}
+.gnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.gnav a:hover::after,.gnav a.cur::after{transform:scaleX(1)}
+.hd-r{display:flex;align-items:center;gap:20px}
+.hd-tel{text-align:right;line-height:1.3;color:var(--navy)}
+.hd-tel b{display:block;font-family:var(--latin);font-weight:500;font-size:19px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.hd-tel small{font-size:10.5px;color:var(--muted);letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding-inline:26px;background:var(--navy);color:var(--on-dark);border:1px solid var(--navy);font:500 13.5px/1 var(--body);letter-spacing:.12em;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--gold);border-color:var(--gold)}
+.btn .arw{width:16px;height:1px;background:currentColor;position:relative;transition:width .25s}
+.btn:hover .arw{width:22px}
+.btn .arw::after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn.gold{background:var(--gold);border-color:var(--gold)}
+.btn.gold:hover{background:var(--paper);color:var(--navy);border-color:var(--paper)}
+.btn.line{background:transparent;color:var(--on-dark);border-color:rgba(255,255,255,.55)}
+.btn.line:hover{background:var(--paper);color:var(--navy);border-color:var(--paper)}
+.menu-btn{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;padding:0}
+.menu-btn i{display:block;width:22px;height:1.5px;background:var(--navy);margin:5px auto;transition:transform .3s,opacity .3s}
+
+/* ヒーロー */
+.hero{position:relative;background:var(--navy);color:var(--on-dark);overflow:hidden}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:slide calc(var(--slide)*3) infinite}
+.slides img:nth-child(1){opacity:1}
+.slides img:nth-child(2){animation-delay:var(--slide)}
+.slides img:nth-child(3){animation-delay:calc(var(--slide)*2)}
+@keyframes slide{0%{opacity:0;transform:scale(1.06)}5%{opacity:1}33%{opacity:1}38%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,28,48,.94) 0%,rgba(14,28,48,.78) 42%,rgba(14,28,48,.2) 100%)}
+.hero-in{position:relative;z-index:2;min-height:640px;display:flex;flex-direction:column;justify-content:center;padding-block:96px 160px}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-family:var(--latin);font-size:12.5px;letter-spacing:.32em;color:var(--gold-lt)}
+.eyebrow::before{content:"";width:36px;height:1px;background:currentColor}
+.eyebrow.dk{color:var(--gold)}
+.hero h1{font-family:var(--display);font-size:clamp(34px,5vw,62px);line-height:1.45;letter-spacing:.08em;margin-block:24px 26px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 82%,rgba(156,123,69,.55) 82%)}
+.hero p{max-width:34em;color:var(--on-dark-2)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.hero-meta{position:absolute;z-index:2;right:max(24px,env(safe-area-inset-right,0px));top:96px;writing-mode:vertical-rl;font-family:var(--latin);font-size:11px;letter-spacing:.4em;color:rgba(255,255,255,.55)}
+.hero-meta::after{content:"";display:block;width:1px;height:64px;background:rgba(255,255,255,.35);margin:18px auto 0}
+/* 写真の切り替え表示 */
+.slide-nav{position:absolute;z-index:2;right:max(24px,env(safe-area-inset-right,0px));bottom:128px;display:flex;align-items:flex-end;gap:22px;color:var(--on-dark)}
+.slide-cap{position:relative;height:1.6em;min-width:9em;text-align:right;font-size:12px;letter-spacing:.14em}
+.slide-cap span{position:absolute;right:0;bottom:0;white-space:nowrap;opacity:0;animation:cap calc(var(--slide)*3) infinite}
+.slide-cap span:nth-child(1){opacity:1}
+.slide-cap span:nth-child(2){animation-delay:var(--slide)}
+.slide-cap span:nth-child(3){animation-delay:calc(var(--slide)*2)}
+@keyframes cap{0%{opacity:0}4%{opacity:1}31%{opacity:1}34%{opacity:0}100%{opacity:0}}
+.bars{display:flex;gap:6px}
+.bars i{display:block;width:40px;height:2px;background:rgba(255,255,255,.25);position:relative;overflow:hidden}
+.bars i::after{content:"";position:absolute;inset:0;background:var(--gold-lt);transform:scaleX(0);transform-origin:left;animation:bar calc(var(--slide)*3) linear infinite}
+.bars i:nth-child(2)::after{animation-delay:var(--slide)}
+.bars i:nth-child(3)::after{animation-delay:calc(var(--slide)*2)}
+@keyframes bar{0%{transform:scaleX(0)}33.3%{transform:scaleX(1)}33.4%,100%{transform:scaleX(0)}}
+
+/* 対応領域 */
+.fields{position:relative;z-index:3;margin-top:-96px}
+.fields-grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);box-shadow:0 24px 50px rgba(14,28,48,.14)}
+.field{position:relative;display:flex;flex-direction:column;gap:6px;padding:30px 28px;border:0;border-right:1px solid var(--line);background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:background .25s}
+.field:last-child{border-right:0}
+.field::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.field:hover{background:var(--steel)}
+.field:hover::after{transform:scaleX(1)}
+.field svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.3}
+.field .en{font-family:var(--latin);font-size:10.5px;letter-spacing:.3em;color:var(--muted);margin-top:10px}
+.field b{font-family:var(--display);font-weight:500;font-size:17px;color:var(--navy)}
+.field .go{position:absolute;right:24px;top:30px;font-size:11px;color:var(--muted);letter-spacing:.1em}
+
+/* 共通見出し */
+.sec{padding-block:128px}
+.sec.steel{background:var(--steel)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:end;margin-bottom:64px}
+.sh .en{display:block;font-family:var(--latin);font-size:13px;letter-spacing:.34em;color:var(--gold)}
+.sh h2{font-family:var(--display);font-size:clamp(26px,3vw,36px);letter-spacing:.1em;line-height:1.5;margin-top:10px;color:var(--navy)}
+.sh p{color:var(--muted);max-width:36em}
+.sh.center{display:block;text-align:center}
+.sh.center p{margin:18px auto 0}
+
+/* メッセージ */
+.msg-sec{position:relative;overflow:hidden}
+.msg-sec .mark{position:absolute;right:-60px;top:60px;width:min(560px,60vw);opacity:.05;pointer-events:none}
+.msg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:88px;align-items:center}
+.msg-photo{position:relative}
+.msg-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.msg-photo::before{content:"";position:absolute;inset:28px -28px -28px 28px;border:1px solid var(--gold);z-index:-1}
+.msg-body .lead{font-family:var(--display);font-size:clamp(24px,2.8vw,34px);line-height:1.7;letter-spacing:.08em;color:var(--navy);margin-block:18px 34px}
+.msg-body p+p{margin-top:18px}
+.msg-body p{color:#34404e;max-width:33em}
+.sign{display:flex;align-items:baseline;gap:16px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.sign b{font-family:var(--display);font-weight:500;font-size:22px;color:var(--ink);letter-spacing:.16em}
+
+/* 品質の約束 */
+.std-sec{background:var(--navy);color:var(--on-dark);padding-block:128px}
+.std-sec .sh h2{color:var(--on-dark)}
+.std-sec .sh p{color:var(--on-dark-2)}
+.std-sec .sh .en{color:var(--gold-lt)}
+.std-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.08)}
+.std{background:var(--navy);display:flex;flex-direction:column}
+.std-ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#22385a 0%,var(--navy-2) 55%,#122238 100%)}
+.std-ph>img{width:100%;height:100%;object-fit:cover}
+.std-ph svg{position:absolute;inset:0;width:100%;height:100%}
+.std-ph .ln{fill:none;stroke:var(--gold-lt);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.std-ph .ln.thin{stroke-width:.8;opacity:.55}
+.std-ph .gd{fill:none;stroke:rgba(217,195,156,.18);stroke-width:1}
+.std-tx{padding:36px 34px 44px;flex:1}
+.std-k{font-family:var(--latin);color:var(--gold-lt);font-size:13px;letter-spacing:.32em}
+.std h3{font-family:var(--display);font-size:21px;line-height:1.6;margin-block:14px 16px}
+.std p{color:var(--on-dark-2);font-size:14px}
+.std ul{list-style:none;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:8px}
+.std li{display:flex;gap:12px;font-size:13.5px;color:var(--on-dark)}
+.std li::before{content:"";flex:none;width:6px;height:6px;border:1px solid var(--gold-lt);transform:rotate(45deg);margin-top:10px}
+
+/* 事業紹介 */
+.biz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}
+.biz{display:flex;flex-direction:column}
+.biz-img{overflow:hidden;aspect-ratio:16/10}
+.biz-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.biz:hover .biz-img img{transform:scale(1.04)}
+.biz-tx{background:var(--steel);margin:-48px 32px 0 0;position:relative;padding:32px 32px 0 0;flex:1}
+.biz .no{font-family:var(--latin);font-size:12px;letter-spacing:.24em;color:var(--gold)}
+.biz h3{font-family:var(--display);font-size:22px;color:var(--navy);margin-block:4px 12px;letter-spacing:.08em}
+.biz p{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;list-style:none}
+.tags li{font-size:12px;padding:4px 12px;border:1px solid var(--line);background:var(--paper);color:var(--navy);letter-spacing:.04em;line-height:1.8}
+.b2b{margin-top:80px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:40px 48px;background:var(--navy);color:var(--on-dark);position:relative;overflow:hidden}
+.b2b::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+.b2b h3{font-family:var(--display);font-size:20px;letter-spacing:.08em}
+.b2b p{color:var(--on-dark-2);font-size:14px;margin-top:6px}
+
+/* 施工事例ピックアップ */
+.case{background:var(--navy);color:var(--on-dark);padding-block:128px;overflow:hidden}
+.case-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center}
+.case h2{font-family:var(--display);font-size:clamp(26px,3.2vw,40px);line-height:1.55;letter-spacing:.08em;margin-block:18px 14px}
+.case-sub{font-size:13px;letter-spacing:.14em;color:var(--gold-lt);margin-bottom:24px}
+.case-tx>p:not(.case-sub){color:var(--on-dark-2);max-width:30em}
+.case-spec{margin:32px 0 0;border-top:1px solid rgba(255,255,255,.16)}
+.case-spec div{display:grid;grid-template-columns:6em 1fr;gap:16px;padding-block:14px;border-bottom:1px solid rgba(255,255,255,.16);font-size:14px}
+.case-spec dt{font-family:var(--display);color:var(--gold-lt);letter-spacing:.1em}
+.case-spec dd{margin:0}
+.case-more{margin-top:36px}
+.case-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;height:clamp(440px,44vw,580px)}
+.case-photos figure{position:relative;overflow:hidden;min-height:0}
+.case-photos .c-main{grid-row:span 2}
+.case-photos figure:nth-child(2){grid-column:span 2}
+.case-photos img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.case-photos figure:hover img{transform:scale(1.05)}
+.case-photos .c-main img{object-position:50% 62%}
+.drawing{margin-top:96px;padding-top:72px;border-top:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center;position:relative}
+.drawing::before{content:"";position:absolute;inset:72px 0 0 auto;width:58%;background-image:linear-gradient(rgba(217,195,156,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(217,195,156,.07) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.drawing h3{font-family:var(--display);font-size:clamp(24px,2.8vw,34px);line-height:1.6;letter-spacing:.08em;margin-block:16px 18px}
+.drawing-head p{color:var(--on-dark-2);max-width:30em}
+.drawing-figs{position:relative;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.12)}
+.drawing-figs li{background:var(--navy);padding:32px 24px;display:flex;flex-direction:column;gap:6px}
+.drawing-figs b{font-family:var(--latin);font-weight:500;font-size:clamp(40px,4.6vw,60px);line-height:1;color:var(--gold-lt);font-variant-numeric:tabular-nums}
+.drawing-figs b small{font-family:var(--display);font-size:16px;margin-left:4px;color:var(--on-dark)}
+.drawing-figs span{font-family:var(--display);font-size:15px;margin-top:10px}
+.drawing-figs em{font-style:normal;font-size:12.5px;color:var(--on-dark-2);line-height:1.7}
+.case-photos figcaption{position:absolute;left:0;bottom:0;padding:6px 12px;background:rgba(14,28,48,.78);font-size:11.5px;letter-spacing:.12em}
+
+/* 施工実績 */
+.works-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.filter{display:flex;flex-wrap:wrap;border:1px solid var(--line);max-width:100%;background:var(--paper)}
+.filter button{font:500 13px/1 var(--body);letter-spacing:.1em;padding:14px 22px;background:none;border:0;border-right:1px solid var(--line);color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+.filter button:last-child{border-right:0}
+.filter button:hover{color:var(--navy)}
+.filter button[aria-pressed="true"]{background:var(--navy);color:var(--on-dark)}
+.count{font-size:13px;color:var(--muted);letter-spacing:.08em}
+.count b{font-family:var(--latin);font-size:22px;color:var(--navy);margin-right:4px;font-variant-numeric:tabular-nums}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery:not(.filtered) .work:first-child{grid-column:span 2;grid-row:span 2}
+.gallery:not(.filtered) .work:first-child .im{aspect-ratio:auto;flex:1}
+.work{display:flex;flex-direction:column;cursor:zoom-in;background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit;min-width:0}
+.work .im{position:relative;display:block;overflow:hidden;aspect-ratio:3/2;width:100%}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.work:hover img{transform:scale(1.05)}
+.work .im::after{content:"＋";position:absolute;right:14px;bottom:14px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;background:rgba(14,28,48,.75);color:var(--on-dark);font-size:16px;opacity:0;transition:opacity .3s}
+.work:hover .im::after{opacity:1}
+.work .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-block:14px 12px;border-bottom:1px solid var(--line);width:100%}
+.work .cap b{font-family:var(--display);font-weight:500;font-size:15px;color:var(--navy)}
+.work .cap span{font-size:12px;color:var(--muted)}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:90vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(8,16,28,.92)}
+dialog.lb img{max-height:80vh;width:auto;margin-inline:auto}
+dialog.lb p{color:var(--on-dark);text-align:center;margin-top:12px;font-size:13px;letter-spacing:.1em}
+dialog.lb button{position:absolute;top:-52px;right:0;width:44px;height:44px;background:transparent;color:var(--on-dark);border:1px solid rgba(255,255,255,.4);font-size:20px;cursor:pointer}
+
+/* 施工の流れ */
+.flow{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.flow::before{content:"";position:absolute;left:0;right:0;top:22px;height:1px;background:var(--line)}
+.flow li{position:relative;padding-right:24px}
+.flow .dot{position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--gold);background:var(--steel);border-radius:50%;font-family:var(--latin);font-size:15px;color:var(--gold);margin-bottom:22px}
+.flow li:last-child .dot{background:var(--gold);color:var(--on-dark)}
+.flow h3{font-family:var(--display);font-size:17px;color:var(--navy);margin-bottom:8px}
+.flow p{font-size:13.5px;color:var(--muted);line-height:1.85}
+
+/* 採用 */
+.recruit{position:relative;color:var(--on-dark);background:var(--navy)}
+.recruit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.rc{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:72px;align-items:center;padding-block:120px}
+.rc h2{font-family:var(--display);font-size:clamp(26px,3.2vw,38px);line-height:1.6;letter-spacing:.08em;margin-block:18px 22px}
+.rc p{color:var(--on-dark-2);max-width:32em}
+.rc .btn{margin-top:36px}
+.rc-pts{list-style:none;display:grid;gap:1px;background:rgba(255,255,255,.14)}
+.rc-pts li{background:rgba(14,28,48,.82);padding:22px 26px;display:grid;grid-template-columns:5.5em 1fr;gap:18px;align-items:baseline}
+.rc-pts b{font-family:var(--latin);font-size:11px;letter-spacing:.28em;color:var(--gold-lt);font-weight:500}
+
+/* 会社概要 */
+.co{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;align-items:start}
+.co table{width:100%;border-collapse:collapse;border-top:1px solid var(--navy)}
+.co th,.co td{text-align:left;vertical-align:top;padding:20px 8px;border-bottom:1px solid var(--line);font-size:14.5px}
+.co th{width:9em;font-family:var(--display);font-weight:500;color:var(--navy);letter-spacing:.1em;white-space:nowrap}
+.co td small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.co td .num{font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.bases{display:grid;gap:20px}
+.base{background:var(--steel);padding:30px 30px 28px;border-top:2px solid var(--navy)}
+.base .en{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--gold)}
+.base h3{font-family:var(--display);font-size:18px;color:var(--navy);margin-block:4px 10px}
+.base p{font-size:14px}
+.base a.map{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:12.5px;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px;letter-spacing:.08em}
+.base a.map:hover{color:var(--gold)}
+
+/* お問い合わせ */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px;align-items:start}
+.tel-card{background:var(--navy);color:var(--on-dark);padding:40px 36px;position:sticky;top:calc(var(--hd) + 60px)}
+.tel-card h3{font-family:var(--display);font-size:18px;letter-spacing:.08em}
+.tel-row{padding-block:24px;border-bottom:1px solid rgba(255,255,255,.14)}
+.tel-row:last-of-type{border-bottom:0}
+.tel-row .k{font-family:var(--latin);font-size:11px;letter-spacing:.3em;color:var(--gold-lt)}
+.tel-row .v{display:block;font-family:var(--latin);font-size:32px;letter-spacing:.06em;line-height:1.35;font-variant-numeric:tabular-nums;user-select:all}
+.tel-row p{font-size:12.5px;color:var(--on-dark-2)}
+.ct-note{background:var(--paper);padding:44px;display:grid;gap:20px;align-content:start}
+.ct-note h3{font-family:var(--display);font-size:22px;color:var(--navy);letter-spacing:.08em}
+.ct-note p{color:#34404e}
+.ct-note ul{list-style:none;display:grid;gap:10px;padding-top:20px;border-top:1px solid var(--line)}
+.ct-note li{display:flex;gap:12px;font-size:14px}
+.ct-note li::before{content:"";flex:none;width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);margin-top:11px}
+.ct-note .btn{justify-self:start;margin-top:8px}
+.fld label,.fld .lbl{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:500;margin-bottom:8px;color:var(--navy)}
+.req{font-size:10.5px;font-weight:500;color:var(--on-dark);background:var(--gold);padding:1px 8px;letter-spacing:.1em}
+.opt{font-size:10.5px;color:var(--muted);border:1px solid var(--line);padding:0 8px}
+input,textarea{width:100%;font:15px/1.6 var(--body);color:var(--ink);padding:12px 14px;border:1px solid var(--line);background:var(--steel);border-radius:0;transition:border-color .2s,background .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);background:var(--paper)}
+input[type=file]{padding:10px;font-size:13px}
+textarea{min-height:150px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:400;color:var(--ink)}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:8px 18px;border:1px solid var(--line);font-size:13px;cursor:pointer;transition:all .2s}
+.chips input:checked+span{background:var(--navy);color:var(--on-dark);border-color:var(--navy)}
+.chips input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+form .btn{justify-self:center;min-width:260px;min-height:56px}
+.sent{background:var(--steel);border-left:3px solid var(--gold);padding:16px 20px;font-size:14px}
+
+/* フッター */
+.ft{background:#09131f;color:rgba(255,255,255,.66);font-size:13px;padding-block:72px 32px}
+.ft-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px}
+.ft .logo{color:var(--on-dark)}
+.ft .logo-img{height:84px}
+.ft .logo-name{border-color:rgba(255,255,255,.2)}
+.ft address{font-style:normal;margin-top:20px;line-height:1.9}
+.ft ul{list-style:none;display:grid;grid-template-columns:repeat(2,auto);gap:10px 48px}
+.ft ul a:hover{color:var(--gold-lt)}
+.copy{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--latin);font-size:11px;letter-spacing:.22em}
+
+/* ページ上部へ戻る */
+.to-top{position:fixed;right:calc(24px + env(safe-area-inset-right,0px));bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:60;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:var(--navy);color:var(--on-dark);border:1px solid rgba(255,255,255,.2);opacity:0;pointer-events:none;transition:opacity .3s,background .25s}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--gold)}
+.to-top::before{content:"";width:9px;height:9px;border-top:1px solid currentColor;border-left:1px solid currentColor;transform:translateY(3px) rotate(45deg)}
+
+.sp-cta{display:none}
+
+@media (max-width:1360px){
+  .hd-tel{display:none}
+}
+@media (max-width:1200px){
+  .gnav{display:none}
+  .menu-btn{display:block}
+  .gnav.open{display:block;position:fixed;left:0;right:0;top:var(--menu-top,114px);bottom:0;background:var(--paper);padding:16px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));overflow:auto;border-top:1px solid var(--line)}
+  .gnav.open ul{flex-direction:column;gap:0;font-size:16px}
+  .gnav.open li{border-bottom:1px solid var(--line)}
+  .gnav.open a{display:block;padding:18px 4px}
+  .menu-btn.on i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .menu-btn.on i:nth-child(2){opacity:0}
+  .menu-btn.on i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+}
+@media (max-width:1080px){
+  .std-grid{grid-template-columns:1fr;gap:2px}
+  .std{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+  .std-ph{aspect-ratio:auto;min-height:280px}
+  .flow{grid-template-columns:1fr}
+  .flow::before{left:22px;right:auto;top:0;bottom:0;width:1px;height:auto}
+  .flow li{display:grid;grid-template-columns:44px 1fr;column-gap:24px;padding:0 0 28px}
+  .flow li:last-child{padding-bottom:0}
+  .flow .dot{grid-row:span 2;margin:0}
+  .flow h3{margin-top:8px}
+  .slide-nav{display:none}
+}
+@media (max-width:820px){
+  .sh,.msg,.rc,.co,.ct,.b2b{grid-template-columns:minmax(0,1fr)}
+  .sh{gap:16px;margin-bottom:44px}
+  .msg{gap:56px}
+  .msg-photo img{aspect-ratio:4/3}
+  .msg-photo::before{inset:16px -12px -16px 16px}
+  .fields-grid{grid-template-columns:repeat(2,1fr)}
+  .field:nth-child(2){border-right:0}
+  .field:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .biz-grid{grid-template-columns:minmax(0,1fr)}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-meta{display:none}
+  .hero::after{background:linear-gradient(180deg,rgba(14,28,48,.82) 0%,rgba(14,28,48,.9) 100%)}
+  .tel-card{position:static}
+  .case-grid{grid-template-columns:minmax(0,1fr);gap:48px}
+  .case{padding-block:96px}
+  .drawing{grid-template-columns:minmax(0,1fr);gap:40px;margin-top:72px;padding-top:56px}
+  .drawing::before{display:none}
+  .case-photos{height:auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
+  .case-photos figure{aspect-ratio:1/1}
+  .case-photos .c-main{grid-row:auto;grid-column:span 2;aspect-ratio:4/3}
+  .case-photos figure:nth-child(2){grid-column:span 2;aspect-ratio:3/2}
+}
+@media (max-width:600px){
+  body{font-size:14.5px}
+  :root{--hd:72px}
+  .draft .pc{display:none}
+  .draft{font-size:11.5px;letter-spacing:.04em}
+  .site-hd.scrolled .hd{height:64px}
+  .logo-img{height:52px}
+  .site-hd.scrolled .logo-img{height:44px}
+  .logo{gap:12px}
+  .logo-name{font-size:11.5px;padding-left:12px;letter-spacing:.14em}
+  .sec,.std-sec{padding-block:84px}
+  .hd-r .btn{display:none}
+  .hero-in{min-height:0;padding-block:72px 120px}
+  .fields{margin-top:-64px}
+  .field{padding:18px 16px;gap:2px}
+  .field svg{width:24px;height:24px}
+  .field .en,.field .go{display:none}
+  .field b{font-size:14.5px;margin-top:6px}
+  .std{grid-template-columns:minmax(0,1fr)}
+  .std-ph{min-height:0;aspect-ratio:16/10}
+  .std-tx{padding:28px 22px 34px}
+  .drawing-figs{grid-template-columns:minmax(0,1fr)}
+  .drawing-figs li{display:grid;grid-template-columns:5.2em 1fr;column-gap:16px;padding:22px 20px;align-items:baseline}
+  .drawing-figs b{grid-row:span 2;font-size:40px}
+  .drawing-figs span{margin-top:0}
+  .gallery{grid-template-columns:minmax(0,1fr)}
+  .gallery:not(.filtered) .work:first-child{grid-column:auto;grid-row:auto}
+  .gallery:not(.filtered) .work:first-child .im{aspect-ratio:3/2}
+  .biz-tx{margin-right:16px;padding-right:0}
+  .b2b{padding:30px 24px 30px 28px}
+  .rc{padding-block:84px;gap:40px}
+  .co th,.co td{display:block;width:100%;padding:0 4px 14px;border-bottom:0}
+  .co th{padding-top:16px;padding-bottom:2px;border-top:1px solid var(--line);font-size:12.5px;color:var(--gold)}
+  .co tr:first-child th{border-top:0}
+  .ct-note{padding:30px 20px}
+  .ct-note .btn{justify-self:stretch}
+  .tel-card{padding:32px 24px}
+  .tel-row .v{font-size:28px}
+  .row2{grid-template-columns:minmax(0,1fr)}
+  .filter{width:100%}
+  .filter button{flex:1 1 33%;padding:13px 8px;border-bottom:1px solid var(--line)}
+  .ft-in{grid-template-columns:minmax(0,1fr)}
+  .sp-cta{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
+  .sp-cta a{display:flex;align-items:center;justify-content:center;min-height:54px;color:var(--on-dark);font-size:14px;letter-spacing:.12em}
+  .sp-cta a+a{background:var(--gold)}
+  .to-top{display:none}
+  .ft{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  .slides img,.slide-cap span,.bars i::after{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="site-hd" id="hd">
+  <div class="wrap hd">
+    <a href="#top" class="logo" aria-label="アステリア株式会社 トップへ">
+      <img class="logo-img" src="img/logo-navy.png" alt="Asteria Co., Ltd." width="880" height="595">
+      <span class="logo-name">アステリア株式会社</span>
+    </a>
+    <nav class="gnav" id="gnav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="#message">企業メッセージ</a></li>
+        <li><a href="#standard">品質の約束</a></li>
+        <li><a href="#business">事業紹介</a></li>
+        <li><a href="#works">施工実績</a></li>
+        <li><a href="#recruit">採用情報</a></li>
+        <li><a href="#company">会社概要</a></li>
+      </ul>
+    </nav>
+    <div class="hd-r">
+      <div class="hd-tel"><b>042-866-6226</b><small>受付 8:00〜18:00（日曜定休）</small></div>
+      <a class="btn" href="#contact">お問い合わせ<span class="arw"></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero" aria-label="メインビジュアル">
+  <div class="slides" aria-hidden="true">
+    <img src="img/cl-108093.jpg" alt="" width="1500" height="1000" fetchpriority="high">
+    <img src="img/cl-108081.jpg" alt="" width="1477" height="1108">
+    <img src="img/cl-108092.jpg" alt="" width="1315" height="929">
+  </div>
+  <div class="wrap hero-in">
+    <span class="eyebrow">ASTERIA INTERIOR WORKS</span>
+    <h1>一分の隙もない、<br><em>仕上がり</em>を。</h1>
+    <p>住宅から店舗、オフィス、大型イベント会場まで。アステリア株式会社は、確かな技術を持つ職人が、仕上がりの美しさはもちろん、身だしなみや車両、現場での振る舞いまで一切の妥協なく施工する内装工事会社です。</p>
+    <div class="cta">
+      <a class="btn gold" href="#contact">ご相談・お見積り<span class="arw"></span></a>
+      <a class="btn line" href="#works">施工実績を見る<span class="arw"></span></a>
+    </div>
+  </div>
+  <span class="hero-meta">MACHIDA, TOKYO</span>
+  <div class="slide-nav" aria-hidden="true">
+    <div class="slide-cap"><span>飲食店　客席</span><span>飲食店　カウンター席</span><span>飲食店　ラウンジ</span></div>
+    <div class="bars"><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<div class="fields">
+  <div class="wrap">
+    <div class="fields-grid">
+      <button class="field" data-go="house"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 14 15 5l11 9M7 12v13h16V12M12.5 25v-7h5v7"/></svg><span class="en">RESIDENCE</span><b>住宅・新築</b><span class="go">実績を見る</span></button>
+      <button class="field" data-go="office"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M6 26V4h18v22M3 26h24M10 9h3M17 9h3M10 14h3M17 14h3M10 19h3M17 19h3"/></svg><span class="en">OFFICE / BUILDING</span><b>ビル・オフィス</b><span class="go">実績を見る</span></button>
+      <button class="field" data-go="shop"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 11 6 5h18l2 6M4 11h22M4 11c0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0M6 14v12h18V14M12 26v-7h6v7"/></svg><span class="en">SHOP / TENANT</span><b>店舗・テナント</b><span class="go">実績を見る</span></button>
+      <button class="field" data-go="event"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 26h24M5 26V12h20v14M5 12 9 5h12l4 7M11 26v-8h8v8"/></svg><span class="en">EVENT VENUE</span><b>イベント会場</b><span class="go">実績を見る</span></button>
+    </div>
+  </div>
+</div>
+
+<section class="sec msg-sec" id="message">
+  <img class="mark" src="img/logo-navy.png" alt="" aria-hidden="true" width="880" height="595" loading="lazy">
+  <div class="wrap msg">
+    <figure class="msg-photo">
+      <img src="img/cl-108082.jpg" alt="アステリアが施工した飲食店のバーカウンターと壁面の棚" width="1108" height="1477" loading="lazy">
+    </figure>
+    <div class="msg-body">
+      <span class="eyebrow dk">MESSAGE</span>
+      <p class="lead">完璧な施工は、<br>「人」で決まる。</p>
+      <p>内装は、毎日目に触れ、手に触れる場所です。継ぎ目ひとつ、角の納まりひとつに、職人の腕の差ははっきりと表れます。</p>
+      <p>私たちが大切にしているのは、技術の高さだけではありません。整った制服で現場に入り、手入れの行き届いた車両で伺い、作業後は来たとき以上にきれいにして帰る。お客様に「この会社に任せてよかった」と言っていただけるまでを、私たちは仕事と考えています。</p>
+      <div class="sign">代表取締役社長<b>近藤 裕太</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="std-sec" id="standard">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="en">OUR STANDARD</span><h2>アステリアの<br>3つの品質基準</h2></div>
+      <p>仕上がり、身だしなみ、車両。お客様の目に映るすべてを一つの品質と捉え、全現場で同じ基準を守ります。</p>
+    </div>
+    <div class="std-grid">
+      <article class="std">
+        <div class="std-ph"><img src="img/cl-108088.jpg" alt="間接照明を仕込んだ壁面の棚。継ぎ目のない木目の仕上がり" width="1108" height="1477" loading="lazy"></div>
+        <div class="std-tx">
+          <div class="std-k">SKILL</div>
+          <h3>熟練職人による、<br>寸分違わぬ仕上がり</h3>
+          <p>シート・クロス・フィルムの施工は、下地づくりと貼りの精度がすべて。気泡・浮き・継ぎ目のズレを許さない手仕事で、長く美しさが続く空間に仕上げます。</p>
+          <ul><li>下地処理から仕上げまで一貫施工</li><li>角・端部・継ぎ目まで細部を確認</li><li>引き渡し前に職人が最終検品</li></ul>
+        </div>
+      </article>
+      <article class="std">
+        <div class="std-ph" role="img" aria-label="ロゴ入りの制服のイラスト">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path class="gd" d="M0 276H400M40 0V300M360 0V300"/>
+            <path class="ln" d="M150 52 176 42Q200 64 224 42L250 52 300 80 326 186 296 194 280 122V268H120V122L104 194 74 186 100 80Z"/>
+            <path class="ln" d="M176 42 200 84 224 42"/>
+            <path class="ln thin" d="M200 84V268M120 122 104 194M280 122 296 194"/>
+            <path class="ln thin" d="M216 104H254V132H216ZM216 112H254"/>
+            <path class="ln thin" d="M136 200H180V236H136ZM220 200H264V236H220Z"/>
+            <path class="ln thin" d="M120 250H280"/>
+            <image href="img/logo-white.png" x="138" y="100" width="52" height="35" opacity=".9"/>
+          </svg>
+        </div>
+        <div class="std-tx">
+          <div class="std-k">MANNER</div>
+          <h3>整った制服と、<br>礼儀正しい現場づくり</h3>
+          <p>職人全員が統一の制服を清潔に整えて伺います。ご挨拶、言葉づかい、身だしなみまで、大切な住まいや店舗に安心して迎え入れていただける振る舞いを徹底しています。</p>
+          <ul><li>全員が統一された清潔な制服で作業</li><li>作業前後のご挨拶と工程のご説明</li><li>入念な養生と作業後の清掃</li></ul>
+        </div>
+      </article>
+      <article class="std">
+        <div class="std-ph" role="img" aria-label="ロゴ入りの作業車のイラスト">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path class="gd" d="M0 276H400M40 0V300M360 0V300"/>
+            <path class="ln" d="M44 218V128Q44 112 60 110H252Q264 110 272 118L318 166Q324 172 336 174L350 176Q362 178 362 190V218"/>
+            <path class="ln" d="M44 218H82M138 218H272M328 218H362"/>
+            <path class="ln" d="M110 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M300 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"/>
+            <path class="ln thin" d="M110 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M300 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"/>
+            <path class="ln thin" d="M260 124 302 168H260ZM252 110V214M240 150H248M56 196H244"/>
+            <path class="ln thin" d="M350 186H362M44 140H40"/>
+            <path class="ln thin" d="M66 92 96 92M120 84 170 84M300 100 330 100" opacity=".6"/>
+            <path class="ln thin" d="M20 250H380"/>
+            <image href="img/logo-white.png" x="104" y="126" width="96" height="65" opacity=".9"/>
+          </svg>
+        </div>
+        <div class="std-tx">
+          <div class="std-k">VEHICLE</div>
+          <h3>常に磨き上げた、<br>清潔な作業車両</h3>
+          <p>現場に停める車は、お客様やご近所の方が最初に目にする「会社の顔」です。車体の洗車はもちろん、車内の工具や資材まで整理整頓。きれいな車両は、丁寧な仕事の証です。</p>
+          <ul><li>車体は日頃から洗車し清潔に保持</li><li>工具・資材は定位置で整理整頓</li><li>近隣に配慮した駐車と搬入</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec steel" id="business">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="en">BUSINESS</span><h2>事業紹介</h2></div>
+      <p>新築・住宅はもちろん、ビル・オフィス・店舗・イベント会場まで。小さな張り替えから大規模な現場まで、幅広く対応いたします。</p>
+    </div>
+    <div class="biz-grid">
+      <article class="biz">
+        <div class="biz-img"><img src="img/cl-108093.jpg" alt="飲食店の内装工事。ボックス席と木目のテーブル" width="1500" height="1000" loading="lazy"></div>
+        <div class="biz-tx">
+          <span class="no">INTERIOR</span>
+          <h3>内装工事</h3>
+          <p>壁・扉・カウンター・什器などの表面を、シートやクロスで美しく生まれ変わらせます。張り替えだけで空間の印象と価値が大きく変わります。</p>
+          <ul class="tags"><li>塩ビシート</li><li>ダイノックシート</li><li>各種クロス</li><li>カッティングシート・看板</li><li>ガラスフィルム</li></ul>
+        </div>
+      </article>
+      <article class="biz">
+        <div class="biz-img"><img src="img/event1-1600.jpg" alt="大型展示場でのイベント装飾" width="1600" height="1068" loading="lazy"></div>
+        <div class="biz-tx">
+          <span class="no">EVENT</span>
+          <h3>イベント装飾</h3>
+          <p>大型展示場のステージや展示ブースなど、限られた搬入時間の中で、会場を正確かつ美しく仕上げます。</p>
+          <ul class="tags"><li>経師</li><li>シート</li><li>サイン各種</li></ul>
+        </div>
+      </article>
+      <article class="biz">
+        <div class="biz-img"><img src="img/house2-1600.jpg" alt="住宅の洗面・収納まわりのリフォーム" width="1600" height="1068" loading="lazy"></div>
+        <div class="biz-tx">
+          <span class="no">RENOVATION</span>
+          <h3>リフォーム・リノベーション</h3>
+          <p>住宅・ビル・オフィス・店舗の各種リフォームから、空間全体を見直すリノベーションまで、ご要望に合わせてご提案します。</p>
+          <ul class="tags"><li>住宅</li><li>ビル</li><li>オフィス</li><li>店舗</li></ul>
+        </div>
+      </article>
+      <article class="biz">
+        <div class="biz-img"><img src="img/office-1600.jpg" alt="オフィスの間仕切り工事。床を青い養生シートで保護している" width="1600" height="1069" loading="lazy"></div>
+        <div class="biz-tx">
+          <span class="no">CARPENTRY</span>
+          <h3>大工工事一式・請負工事</h3>
+          <p>間仕切りの新設などの大工工事一式から、各種請負工事・施工まで。床や設備を守る養生を徹底して進めます。</p>
+          <ul class="tags"><li>大工工事一式</li><li>請負工事</li><li>施工</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="b2b">
+      <div>
+        <h3>法人のお客様へ</h3>
+        <p>オフィス・テナント・イベント会場の施工は、法人様からの請負工事としても承っております。工期や現場条件をお聞かせください。</p>
+      </div>
+      <a class="btn gold" href="#contact">法人のご相談<span class="arw"></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="case" id="case">
+  <div class="wrap">
+    <div class="case-grid">
+      <div class="case-tx">
+        <span class="eyebrow">CASE STUDY</span>
+        <h2>ビルの2階に、<br>夜が映える一軒を。</h2>
+        <p class="case-sub">飲食業界で注目を集めるグループの新店　内装工事</p>
+        <p>話題の飲食グループから任された、グリル＆バーの新店です。ボックス席が並ぶ客席から、バーカウンター、間接照明を仕込んだ壁面の棚、厨房まわりまで。照明を受けたときに木目が美しく見えるよう、継ぎ目や端部の納まりを一つひとつ整えて仕上げました。</p>
+        <dl class="case-spec">
+          <div><dt>用途</dt><dd>飲食店（グリル＆バー）</dd></div>
+          <div><dt>場所</dt><dd>ビル2階のテナント</dd></div>
+          <div><dt>図面</dt><dd>29枚（内装・電気・給排水・空調）</dd></div>
+          <div><dt>主な箇所</dt><dd>客席・カウンター・壁面棚・厨房まわり</dd></div>
+        </dl>
+        <button class="btn line case-more" type="button" data-go="shop">店舗の実績をもっと見る<span class="arw"></span></button>
+      </div>
+      <div class="case-photos">
+        <figure class="c-main"><img src="img/cl-108090.jpg" alt="夜の外観。2階の窓から店内の明かりがこぼれる" width="1108" height="1477" loading="lazy"><figcaption>外観</figcaption></figure>
+        <figure><img src="img/cl-108093.jpg" alt="ボックス席が並ぶ客席" width="1500" height="1000" loading="lazy"><figcaption>客席</figcaption></figure>
+        <figure><img src="img/cl-108088.jpg" alt="間接照明入りの壁面棚" width="1108" height="1477" loading="lazy"><figcaption>壁面棚</figcaption></figure>
+        <figure><img src="img/cl-108086.jpg" alt="ステンレスのシンクと水栓" width="1108" height="1477" loading="lazy"><figcaption>厨房まわり</figcaption></figure>
+      </div>
+    </div>
+    <div class="drawing">
+      <div class="drawing-head">
+        <span class="eyebrow">FROM DRAWING TO FINISH</span>
+        <h3>図面の1ミリを、<br>現場の1ミリへ。</h3>
+        <p>設計事務所が描いた図面一式を読み込み、図面どおりの寸法と納まりで仕上げます。見えなくなる下地や設備の位置まで、図面と照らし合わせながら進めます。</p>
+      </div>
+      <ul class="drawing-figs">
+        <li><b>29<small>枚</small></b><span>読み込んだ図面</span><em>内装・電気・給排水・空調まで一式</em></li>
+        <li><b>8<small>面</small></b><span>展開図</span><em>壁の一面ずつ、仕上げと寸法を確認</em></li>
+        <li><b>1/4</b><span>カウンター詳細図の縮尺</span><em>実物の4分の1で、細部の納まりを確認</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="en">WORKS</span><h2>施工実績</h2></div>
+      <p>職人の手仕事が生んだ仕上がりの一部をご紹介します。写真を押すと拡大して表示します。</p>
+    </div>
+    <div class="works-top">
+      <div class="filter" id="filter" role="group" aria-label="施工実績の絞り込み">
+        <button aria-pressed="true" data-f="all">すべて</button>
+        <button aria-pressed="false" data-f="house">住宅</button>
+        <button aria-pressed="false" data-f="shop">店舗</button>
+        <button aria-pressed="false" data-f="office">オフィス</button>
+        <button aria-pressed="false" data-f="event">イベント</button>
+      </div>
+      <p class="count" aria-live="polite"><b id="cnt">12</b>件を表示中</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108093.jpg" alt="飲食店のボックス席" width="1500" height="1000" loading="lazy"></span><span class="cap"><b>飲食店</b><span>ボックス席</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108081.jpg" alt="飲食店のカウンター席" width="1477" height="1108" loading="lazy"></span><span class="cap"><b>飲食店</b><span>カウンター席</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108082.jpg" alt="飲食店のバーカウンター" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>バーカウンター</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108092.jpg" alt="飲食店の客席" width="1315" height="929" loading="lazy"></span><span class="cap"><b>飲食店</b><span>ラウンジ</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108088.jpg" alt="間接照明入りの壁面棚" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>壁面棚</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108090.jpg" alt="ビル2階に入る飲食店の外観（夜）" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>外観</span></span></button>
+      <button class="work" data-c="house"><span class="im"><img src="img/v1-1600.jpg" alt="住宅の内装施工" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>住宅</b><span>内装工事</span></span></button>
+      <button class="work" data-c="house"><span class="im"><img src="img/house2-1600.jpg" alt="住宅の洗面・収納まわり" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>住宅</b><span>リフォーム</span></span></button>
+      <button class="work" data-c="shop"><span class="im"><img src="img/shop-1600.jpg" alt="バーの内装" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>店舗</b><span>内装工事</span></span></button>
+      <button class="work" data-c="office"><span class="im"><img src="img/office-1600.jpg" alt="テナント・オフィスの内装" width="1600" height="1069" loading="lazy"></span><span class="cap"><b>テナント・オフィス</b><span>内装・大工工事</span></span></button>
+      <button class="work" data-c="event"><span class="im"><img src="img/event1-1600.jpg" alt="大型展示場のステージ装飾" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>イベント会場</b><span>ステージ装飾</span></span></button>
+      <button class="work" data-c="event"><span class="im"><img src="img/event2-1600.jpg" alt="展示ブースの装飾" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>イベント会場</b><span>展示ブース装飾</span></span></button>
+    </div>
+  </div>
+</section>
+<dialog class="lb" id="lb"><button type="button" aria-label="閉じる">×</button><img alt=""><p></p></dialog>
+
+<section class="sec steel" id="flow">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="en">FLOW</span><h2>ご依頼の流れ</h2></div>
+      <p>はじめてのお客様にも安心していただけるよう、各工程で内容をご説明しながら進めます。</p>
+    </div>
+    <ol class="flow">
+      <li><span class="dot">1</span><h3>お問い合わせ</h3><p>お電話で、お気軽にご相談ください。</p></li>
+      <li><span class="dot">2</span><h3>現地調査</h3><p>担当者が伺い、現場の状態とご要望を確認します。</p></li>
+      <li><span class="dot">3</span><h3>お見積り</h3><p>施工内容と金額を、分かりやすくご説明します。</p></li>
+      <li><span class="dot">4</span><h3>施工</h3><p>養生を徹底し、熟練の職人が丁寧に施工します。</p></li>
+      <li><span class="dot">5</span><h3>お引き渡し</h3><p>清掃後、仕上がりを一緒にご確認いただきます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="recruit" id="recruit">
+  <img src="img/cl-108084.jpg" alt="" aria-hidden="true" width="1108" height="1477" loading="lazy">
+  <div class="wrap rc">
+    <div>
+      <span class="eyebrow">RECRUIT</span>
+      <h2>誇れる仕事を、<br>誇れる姿で。</h2>
+      <p>アステリアは、技術を磨き続けたい職人、一流の職人を目指す方を募集しています。整った制服、きれいな車両、確かな技術。お客様から信頼される職人を、一緒に目指しませんか。</p>
+      <a class="btn gold" href="https://jp.indeed.com/m/viewjob?jk=9ea15b4dd117fde1" target="_blank" rel="noopener">募集要項を見る（Indeed）<span class="arw"></span></a>
+    </div>
+    <ul class="rc-pts">
+      <li><b>CAREER</b><span>一流の仕上がりを追求できる環境</span></li>
+      <li><b>FIELD</b><span>住宅から大型イベント会場まで幅広い現場</span></li>
+      <li><b>GROWTH</b><span>技術と身だしなみ・マナーが身につく</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="company">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="en">COMPANY</span><h2>会社概要</h2></div>
+      <p>東京都町田市に事務所と営業所を構え、住宅から大型イベント会場まで幅広い現場に対応しています。</p>
+    </div>
+    <div class="co">
+      <table>
+        <tr><th>商号</th><td>アステリア株式会社</td></tr>
+        <tr><th>代表者</th><td>代表取締役社長　近藤 裕太</td></tr>
+        <tr><th>事務所</th><td>東京都町田市野津田町275-2</td></tr>
+        <tr><th>営業所</th><td>東京都町田市高ヶ坂6-16-21</td></tr>
+        <tr><th>TEL / FAX</th><td class="num">042-866-6226</td></tr>
+        <tr><th>営業時間</th><td>8:00〜18:00<small>日曜定休</small></td></tr>
+        <tr><th>事業内容</th><td>住宅・新築・ビル・オフィス・店舗の各種リフォーム・請負工事・施工、大工工事一式、リノベーション<small>内装工事：塩ビシート／ダイノックシート／各種クロス／カッティングシート・看板／ガラスフィルム ほか</small><small>イベント装飾：経師／シート／サイン各種 ほか</small></td></tr>
+      </table>
+      <div class="bases">
+        <div class="base">
+          <span class="en">HEAD OFFICE</span>
+          <h3>事務所</h3>
+          <p>東京都町田市野津田町275-2</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%87%8E%E6%B4%A5%E7%94%B0%E7%94%BA275-2" target="_blank" rel="noopener">Googleマップで見る</a>
+        </div>
+        <div class="base">
+          <span class="en">SALES OFFICE</span>
+          <h3>営業所</h3>
+          <p>東京都町田市高ヶ坂6-16-21</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%AB%98%E3%83%B6%E5%9D%826-16-21" target="_blank" rel="noopener">Googleマップで見る</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec steel" id="contact">
+  <div class="wrap">
+    <div class="sh center">
+      <span class="en">CONTACT</span><h2>お問い合わせ</h2>
+      <p>住宅・オフィス・テナント・イベントなど、幅広く承っております。お見積りのご依頼もお気軽にどうぞ。</p>
+    </div>
+    <div class="ct">
+      <div class="tel-card">
+        <h3>お電話でのお問い合わせ</h3>
+        <div class="tel-row"><span class="k">TEL / FAX</span><a class="v" href="tel:0428666226">042-866-6226</a><p>受付時間 8:00〜18:00（日曜定休）</p></div>
+        <div class="tel-row"><span class="k">MOBILE</span><a class="v" href="tel:08010319814">080-1031-9814</a><p>事務所不在の場合は、携帯電話へ直接ご連絡ください。</p></div>
+      </div>
+      <div class="ct-note">
+        <h3>お電話一本で、現地調査・お見積りまで</h3>
+        <p>住宅のリフォームから、店舗・テナントの内装、オフィスの間仕切り、イベント会場の装飾まで、まずはお電話でお気軽にご相談ください。担当者が現場の状況とご要望をうかがい、現地調査とお見積りの日程をご案内します。</p>
+        <ul>
+          <li>写真や図面をお持ちの場合は、お電話の際にお伝えください。確認の方法をご案内します。</li>
+          <li>法人様の請負工事・工期の短い現場のご相談も承ります。</li>
+          <li>受付時間外は、携帯電話へご連絡ください。</li>
+        </ul>
+        <a class="btn" href="tel:0428666226">042-866-6226 に電話する<span class="arw"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <div class="logo">
+          <img class="logo-img" src="img/logo-white.png" alt="Asteria Co., Ltd." width="880" height="595" loading="lazy">
+          <span class="logo-name">アステリア株式会社</span>
+        </div>
+        <address>東京都町田市野津田町275-2<br>TEL / FAX 042-866-6226（8:00〜18:00 日曜定休）</address>
+      </div>
+      <ul>
+        <li><a href="#message">企業メッセージ</a></li>
+        <li><a href="#standard">品質の約束</a></li>
+        <li><a href="#business">事業紹介</a></li>
+        <li><a href="#works">施工実績</a></li>
+        <li><a href="#flow">ご依頼の流れ</a></li>
+        <li><a href="#recruit">採用情報</a></li>
+        <li><a href="#company">会社概要</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+    <div class="copy"><span>&copy; ASTERIA CO., LTD.</span><span>MACHIDA, TOKYO</span></div>
+  </div>
+</footer>
+
+<a class="to-top" id="toTop" href="#top" aria-label="ページの先頭へ"></a>
+<nav class="sp-cta" aria-label="お問い合わせ">
+  <a href="tel:0428666226">電話で相談</a>
+  <a href="#contact">お問い合わせ案内</a>
+</nav>
+
+<script>
+(function(){
+  var hd=document.getElementById('hd'),toTop=document.getElementById('toTop');
+  var nav=document.getElementById('gnav'),mb=document.getElementById('menuBtn');
+
+  // スクロールでヘッダーを細く・上へ戻るボタンを表示
+  function onScroll(){
+    var y=window.scrollY;
+    hd.classList.toggle('scrolled',y>80);
+    toTop.classList.toggle('show',y>900);
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // 今見ているセクションのメニューに下線
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+e.target.id)})}
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
+  }
+
+  // スマホメニュー
+  function setMenu(open){
+    document.documentElement.style.setProperty('--menu-top',hd.getBoundingClientRect().bottom+'px');
+    nav.classList.toggle('open',open);mb.classList.toggle('on',open);
+    mb.setAttribute('aria-expanded',open);mb.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
+  }
+  mb.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+  links.forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+
+  // 施工実績の絞り込み
+  var btns=document.querySelectorAll('#filter button'),works=document.querySelectorAll('.work'),gal=document.getElementById('gallery'),cnt=document.getElementById('cnt');
+  function filter(f){
+    var n=0;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f)});
+    works.forEach(function(w){var on=f==='all'||w.dataset.c===f;w.hidden=!on;if(on)n++});
+    gal.classList.toggle('filtered',f!=='all');
+    cnt.textContent=n;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){filter(b.dataset.f)})});
+  document.querySelectorAll('.field,.case-more').forEach(function(b){b.addEventListener('click',function(){filter(b.dataset.go);document.getElementById('works').scrollIntoView({behavior:'smooth'})})});
+
+  // 写真の拡大表示
+  var lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');
+  works.forEach(function(w){w.addEventListener('click',function(){
+    var i=w.querySelector('img');lbImg.src=i.src;lbImg.alt=i.alt;
+    lbCap.textContent=w.querySelector('.cap b').textContent+'｜'+w.querySelector('.cap span').textContent;
+    lb.showModal();
+  })});
+  lb.addEventListener('click',function(){lb.close()});
+
+})();
+</script>
+</body>
+</html>

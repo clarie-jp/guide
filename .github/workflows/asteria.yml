@@ -1,0 +1,31 @@
+name: アステリアのサイトを公開
+# sites/asteria-machida.jp/ を、クラリエと同じお名前.comのサーバーの
+# ~/public_html/asteria-machida.jp/ へ転送する（手動実行のみ）。
+on:
+  workflow_dispatch:
+concurrency:
+  group: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH の準備
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id && chmod 600 ~/.ssh/id
+          ssh-keyscan -p "${{ secrets.SSH_PORT || 22 }}" "${{ secrets.SSH_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null
+      - name: サーバーへ転送
+        run: |
+          S="ssh -i $HOME/.ssh/id -p ${{ secrets.SSH_PORT || 22 }}"
+          H="${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}"
+          $S $H 'mkdir -p ~/public_html/asteria-machida.jp && ls -la ~/public_html/asteria-machida.jp | head -20'
+          rsync -rlvz --delete --exclude '.htaccess' -e "$S" sites/asteria-machida.jp/ "$H:public_html/asteria-machida.jp/"
+      - name: 本番URLで確認
+        run: |
+          for u in "http://asteria-machida.jp/" "https://asteria-machida.jp/"; do
+            echo "== $u"; curl -sS -m 20 -o p.html -w "%{http_code}\n" "$u" || true
+            echo "title: $(grep -o '<title>[^<]*' p.html | head -1)"
+          done
