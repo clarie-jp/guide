@@ -143,7 +143,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | isu-ue-denshi-renji.jpg | 木の椅子の上に置かれた白い電子レンジと、床の透明な収納ケース（上にひも・テープ。背面の銘板はぼかし済み） | 小型家電の処分・買取、キッチンまわりの整理、梱包・搬出の準備 | 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw |
-| kitchen-kan.jpg | 汚れの残るキッチン台の隅に置かれたブリキの缶と、タイルの壁 | キッチンの整理、長年空き家だった家の片付け、片付け後の清掃 | 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z |
 
 上の表の5枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
 yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの ihin-seiri-yokohama-asahi-ku-guide/sentakuki-tategata.jpg と同じ型の洗濯機だが、別の部屋の別の1台（同じ記事に並べて使わない）。
@@ -162,7 +161,6 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| shitsugaiki-ue-irui.jpg | ベランダのエアコン室外機の上に積まれた衣類・タオル・ハンガー（室外機の銘板はぼかし済み） | 衣類の処分、ベランダの片付け、エアコンの取り外し | 1ylc4F3coxujHzvKqkToyC6Tj2YCZxsy3 |
 | isu-ue-komono-kabedana.jpg | 木の椅子の上に置かれた小さな壁棚・ガラス瓶・造花の鉢と、すりガラスの窓 | 小物・雑貨の仕分け、住み替えで物を減らす、生前整理 | 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK |
 | washitsu-furoisu-senmenki.jpg | 和室の隅に置かれた白い風呂椅子と洗面器、畳 | 浴室用品・プラスチック製品の処分、ごみの分別、片付けの終盤に残る物 | 1zrGIq5-Ch-w0aRXqFKb2sZJzpt25QkCY |
 | kawa-sofa-hibiware.jpg | 赤茶色の革ソファの表面のひび割れ（接写・縦長） | ソファの買取と処分の分かれ目、家具の状態と査定、粗大ごみ | 12tb9efN5qNthq6whAwvy6jHCo8HWdhlL |
@@ -183,3 +181,5 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 記事に使用済み（再取り込みしない）：Drive の fileId 1rRL3eySWWNRw93p72OoAqvEjHH7lHqyU は ihin-seiri-chigasaki-shi-guide/beranda-hanger-mat.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1R3SBojcM6VOBxwmhybRYshZY6b9dLsvq は ihin-seiri-chigasaki-shi-guide/sagyodai-jitensha-tire.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1LgRNnSu8TPwXgLI6R4dVhmuyM_hMyHxS は jikka-uru-mae-katazuke-dokomade/oshiire-onkyo-mixer.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1ylc4F3coxujHzvKqkToyC6Tj2YCZxsy3 は yokosuka-shi-ihin-seiri-guide/shitsugaiki-ue-irui.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z は akiya-katazuke-hiyou-zanchibutsu-souba/kitchen-kan.jpg として使用。
