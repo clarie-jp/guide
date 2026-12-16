@@ -430,399 +430,386 @@ form .btn{justify-self:center;min-width:260px;min-height:56px}
   .slides img,.slide-cap span,.bars i::after{animation:none}
   *{transition:none!important}
 }
+
+/* 日本語の改行：文節（<wbr> の位置）で折り返す */
+body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+.btn,.tel-row .v,.hd-tel b,.hd-tel small{white-space:nowrap}
 </style>
 </head>
 <body>
-
 <div class="site-hd" id="hd">
-  <div class="wrap hd">
-    <a href="#top" class="logo" aria-label="アステリア株式会社 トップへ">
-      <img class="logo-img" src="img/logo-navy.png" alt="Asteria Co., Ltd." width="880" height="595">
-      <span class="logo-name">アステリア株式会社</span>
-    </a>
-    <nav class="gnav" id="gnav" aria-label="メインメニュー">
-      <ul>
-        <li><a href="#message">企業メッセージ</a></li>
-        <li><a href="#standard">品質の約束</a></li>
-        <li><a href="#business">事業紹介</a></li>
-        <li><a href="#works">施工実績</a></li>
-        <li><a href="#recruit">採用情報</a></li>
-        <li><a href="#company">会社概要</a></li>
-      </ul>
-    </nav>
-    <div class="hd-r">
-      <div class="hd-tel"><b>042-866-6226</b><small>受付 8:00〜18:00（日曜定休）</small></div>
-      <a class="btn" href="#contact">お問い合わせ<span class="arw"></span></a>
-      <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="gnav"><i></i><i></i><i></i></button>
-    </div>
-  </div>
-</div>
-
-<main id="top">
-
-<section class="hero" aria-label="メインビジュアル">
-  <div class="slides" aria-hidden="true">
-    <img src="img/cl-108093.jpg" alt="" width="1500" height="1000" fetchpriority="high">
-    <img src="img/cl-108081.jpg" alt="" width="1477" height="1108">
-    <img src="img/cl-108092.jpg" alt="" width="1315" height="929">
-  </div>
-  <div class="wrap hero-in">
-    <span class="eyebrow">ASTERIA INTERIOR WORKS</span>
-    <h1>一分の隙もない、<br><em>仕上がり</em>を。</h1>
-    <p>住宅から店舗、オフィス、大型イベント会場まで。アステリア株式会社は、確かな技術を持つ職人が、仕上がりの美しさはもちろん、身だしなみや車両、現場での振る舞いまで一切の妥協なく施工する内装工事会社です。</p>
-    <div class="cta">
-      <a class="btn gold" href="#contact">ご相談・お見積り<span class="arw"></span></a>
-      <a class="btn line" href="#works">施工実績を見る<span class="arw"></span></a>
-    </div>
-  </div>
-  <span class="hero-meta">MACHIDA, TOKYO</span>
-  <div class="slide-nav" aria-hidden="true">
-    <div class="slide-cap"><span>飲食店　客席</span><span>飲食店　カウンター席</span><span>飲食店　ラウンジ</span></div>
-    <div class="bars"><i></i><i></i><i></i></div>
-  </div>
-</section>
-
-<div class="fields">
-  <div class="wrap">
-    <div class="fields-grid">
-      <button class="field" data-go="house"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 14 15 5l11 9M7 12v13h16V12M12.5 25v-7h5v7"/></svg><span class="en">RESIDENCE</span><b>住宅・新築</b><span class="go">実績を見る</span></button>
-      <button class="field" data-go="office"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M6 26V4h18v22M3 26h24M10 9h3M17 9h3M10 14h3M17 14h3M10 19h3M17 19h3"/></svg><span class="en">OFFICE / BUILDING</span><b>ビル・オフィス</b><span class="go">実績を見る</span></button>
-      <button class="field" data-go="shop"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 11 6 5h18l2 6M4 11h22M4 11c0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0M6 14v12h18V14M12 26v-7h6v7"/></svg><span class="en">SHOP / TENANT</span><b>店舗・テナント</b><span class="go">実績を見る</span></button>
-      <button class="field" data-go="event"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 26h24M5 26V12h20v14M5 12 9 5h12l4 7M11 26v-8h8v8"/></svg><span class="en">EVENT VENUE</span><b>イベント会場</b><span class="go">実績を見る</span></button>
-    </div>
-  </div>
-</div>
-
-<section class="sec msg-sec" id="message">
-  <img class="mark" src="img/logo-navy.png" alt="" aria-hidden="true" width="880" height="595" loading="lazy">
-  <div class="wrap msg">
-    <figure class="msg-photo">
-      <img src="img/cl-108082.jpg" alt="アステリアが施工した飲食店のバーカウンターと壁面の棚" width="1108" height="1477" loading="lazy">
-    </figure>
-    <div class="msg-body">
-      <span class="eyebrow dk">MESSAGE</span>
-      <p class="lead">完璧な施工は、<br>「人」で決まる。</p>
-      <p>内装は、毎日目に触れ、手に触れる場所です。継ぎ目ひとつ、角の納まりひとつに、職人の腕の差ははっきりと表れます。</p>
-      <p>私たちが大切にしているのは、技術の高さだけではありません。整った制服で現場に入り、手入れの行き届いた車両で伺い、作業後は来たとき以上にきれいにして帰る。お客様に「この会社に任せてよかった」と言っていただけるまでを、私たちは仕事と考えています。</p>
-      <div class="sign">代表取締役社長<b>近藤 裕太</b></div>
-    </div>
-  </div>
-</section>
-
-<section class="std-sec" id="standard">
-  <div class="wrap">
-    <div class="sh">
-      <div><span class="en">OUR STANDARD</span><h2>アステリアの<br>3つの品質基準</h2></div>
-      <p>仕上がり、身だしなみ、車両。お客様の目に映るすべてを一つの品質と捉え、全現場で同じ基準を守ります。</p>
-    </div>
-    <div class="std-grid">
-      <article class="std">
-        <div class="std-ph"><img src="img/cl-108088.jpg" alt="間接照明を仕込んだ壁面の棚。継ぎ目のない木目の仕上がり" width="1108" height="1477" loading="lazy"></div>
-        <div class="std-tx">
-          <div class="std-k">SKILL</div>
-          <h3>熟練職人による、<br>寸分違わぬ仕上がり</h3>
-          <p>シート・クロス・フィルムの施工は、下地づくりと貼りの精度がすべて。気泡・浮き・継ぎ目のズレを許さない手仕事で、長く美しさが続く空間に仕上げます。</p>
-          <ul><li>下地処理から仕上げまで一貫施工</li><li>角・端部・継ぎ目まで細部を確認</li><li>引き渡し前に職人が最終検品</li></ul>
-        </div>
-      </article>
-      <article class="std">
-        <div class="std-ph" role="img" aria-label="ロゴ入りの制服のイラスト">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-            <path class="gd" d="M0 276H400M40 0V300M360 0V300"/>
-            <path class="ln" d="M150 52 176 42Q200 64 224 42L250 52 300 80 326 186 296 194 280 122V268H120V122L104 194 74 186 100 80Z"/>
-            <path class="ln" d="M176 42 200 84 224 42"/>
-            <path class="ln thin" d="M200 84V268M120 122 104 194M280 122 296 194"/>
-            <path class="ln thin" d="M216 104H254V132H216ZM216 112H254"/>
-            <path class="ln thin" d="M136 200H180V236H136ZM220 200H264V236H220Z"/>
-            <path class="ln thin" d="M120 250H280"/>
-            <image href="img/logo-white.png" x="138" y="100" width="52" height="35" opacity=".9"/>
-          </svg>
-        </div>
-        <div class="std-tx">
-          <div class="std-k">MANNER</div>
-          <h3>整った制服と、<br>礼儀正しい現場づくり</h3>
-          <p>職人全員が統一の制服を清潔に整えて伺います。ご挨拶、言葉づかい、身だしなみまで、大切な住まいや店舗に安心して迎え入れていただける振る舞いを徹底しています。</p>
-          <ul><li>全員が統一された清潔な制服で作業</li><li>作業前後のご挨拶と工程のご説明</li><li>入念な養生と作業後の清掃</li></ul>
-        </div>
-      </article>
-      <article class="std">
-        <div class="std-ph" role="img" aria-label="ロゴ入りの作業車のイラスト">
-          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-            <path class="gd" d="M0 276H400M40 0V300M360 0V300"/>
-            <path class="ln" d="M44 218V128Q44 112 60 110H252Q264 110 272 118L318 166Q324 172 336 174L350 176Q362 178 362 190V218"/>
-            <path class="ln" d="M44 218H82M138 218H272M328 218H362"/>
-            <path class="ln" d="M110 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M300 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"/>
-            <path class="ln thin" d="M110 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M300 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"/>
-            <path class="ln thin" d="M260 124 302 168H260ZM252 110V214M240 150H248M56 196H244"/>
-            <path class="ln thin" d="M350 186H362M44 140H40"/>
-            <path class="ln thin" d="M66 92 96 92M120 84 170 84M300 100 330 100" opacity=".6"/>
-            <path class="ln thin" d="M20 250H380"/>
-            <image href="img/logo-white.png" x="104" y="126" width="96" height="65" opacity=".9"/>
-          </svg>
-        </div>
-        <div class="std-tx">
-          <div class="std-k">VEHICLE</div>
-          <h3>常に磨き上げた、<br>清潔な作業車両</h3>
-          <p>現場に停める車は、お客様やご近所の方が最初に目にする「会社の顔」です。車体の洗車はもちろん、車内の工具や資材まで整理整頓。きれいな車両は、丁寧な仕事の証です。</p>
-          <ul><li>車体は日頃から洗車し清潔に保持</li><li>工具・資材は定位置で整理整頓</li><li>近隣に配慮した駐車と搬入</li></ul>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec steel" id="business">
-  <div class="wrap">
-    <div class="sh">
-      <div><span class="en">BUSINESS</span><h2>事業紹介</h2></div>
-      <p>新築・住宅はもちろん、ビル・オフィス・店舗・イベント会場まで。小さな張り替えから大規模な現場まで、幅広く対応いたします。</p>
-    </div>
-    <div class="biz-grid">
-      <article class="biz">
-        <div class="biz-img"><img src="img/cl-108093.jpg" alt="飲食店の内装工事。ボックス席と木目のテーブル" width="1500" height="1000" loading="lazy"></div>
-        <div class="biz-tx">
-          <span class="no">INTERIOR</span>
-          <h3>内装工事</h3>
-          <p>壁・扉・カウンター・什器などの表面を、シートやクロスで美しく生まれ変わらせます。張り替えだけで空間の印象と価値が大きく変わります。</p>
-          <ul class="tags"><li>塩ビシート</li><li>ダイノックシート</li><li>各種クロス</li><li>カッティングシート・看板</li><li>ガラスフィルム</li></ul>
-        </div>
-      </article>
-      <article class="biz">
-        <div class="biz-img"><img src="img/event1-1600.jpg" alt="大型展示場でのイベント装飾" width="1600" height="1068" loading="lazy"></div>
-        <div class="biz-tx">
-          <span class="no">EVENT</span>
-          <h3>イベント装飾</h3>
-          <p>大型展示場のステージや展示ブースなど、限られた搬入時間の中で、会場を正確かつ美しく仕上げます。</p>
-          <ul class="tags"><li>経師</li><li>シート</li><li>サイン各種</li></ul>
-        </div>
-      </article>
-      <article class="biz">
-        <div class="biz-img"><img src="img/house2-1600.jpg" alt="住宅の洗面・収納まわりのリフォーム" width="1600" height="1068" loading="lazy"></div>
-        <div class="biz-tx">
-          <span class="no">RENOVATION</span>
-          <h3>リフォーム・リノベーション</h3>
-          <p>住宅・ビル・オフィス・店舗の各種リフォームから、空間全体を見直すリノベーションまで、ご要望に合わせてご提案します。</p>
-          <ul class="tags"><li>住宅</li><li>ビル</li><li>オフィス</li><li>店舗</li></ul>
-        </div>
-      </article>
-      <article class="biz">
-        <div class="biz-img"><img src="img/office-1600.jpg" alt="オフィスの間仕切り工事。床を青い養生シートで保護している" width="1600" height="1069" loading="lazy"></div>
-        <div class="biz-tx">
-          <span class="no">CARPENTRY</span>
-          <h3>大工工事一式・請負工事</h3>
-          <p>間仕切りの新設などの大工工事一式から、各種請負工事・施工まで。床や設備を守る養生を徹底して進めます。</p>
-          <ul class="tags"><li>大工工事一式</li><li>請負工事</li><li>施工</li></ul>
-        </div>
-      </article>
-    </div>
-    <div class="b2b">
-      <div>
-        <h3>法人のお客様へ</h3>
-        <p>オフィス・テナント・イベント会場の施工は、法人様からの請負工事としても承っております。工期や現場条件をお聞かせください。</p>
-      </div>
-      <a class="btn gold" href="#contact">法人のご相談<span class="arw"></span></a>
-    </div>
-  </div>
-</section>
-
-<section class="case" id="case">
-  <div class="wrap">
-    <div class="case-grid">
-      <div class="case-tx">
-        <span class="eyebrow">CASE STUDY</span>
-        <h2>ビルの2階に、<br>夜が映える一軒を。</h2>
-        <p class="case-sub">飲食業界で注目を集めるグループの新店　内装工事</p>
-        <p>話題の飲食グループから任された、グリル＆バーの新店です。ボックス席が並ぶ客席から、バーカウンター、間接照明を仕込んだ壁面の棚、厨房まわりまで。照明を受けたときに木目が美しく見えるよう、継ぎ目や端部の納まりを一つひとつ整えて仕上げました。</p>
-        <dl class="case-spec">
-          <div><dt>用途</dt><dd>飲食店（グリル＆バー）</dd></div>
-          <div><dt>場所</dt><dd>ビル2階のテナント</dd></div>
-          <div><dt>図面</dt><dd>29枚（内装・電気・給排水・空調）</dd></div>
-          <div><dt>主な箇所</dt><dd>客席・カウンター・壁面棚・厨房まわり</dd></div>
-        </dl>
-        <button class="btn line case-more" type="button" data-go="shop">店舗の実績をもっと見る<span class="arw"></span></button>
-      </div>
-      <div class="case-photos">
-        <figure class="c-main"><img src="img/cl-108090.jpg" alt="夜の外観。2階の窓から店内の明かりがこぼれる" width="1108" height="1477" loading="lazy"><figcaption>外観</figcaption></figure>
-        <figure><img src="img/cl-108093.jpg" alt="ボックス席が並ぶ客席" width="1500" height="1000" loading="lazy"><figcaption>客席</figcaption></figure>
-        <figure><img src="img/cl-108088.jpg" alt="間接照明入りの壁面棚" width="1108" height="1477" loading="lazy"><figcaption>壁面棚</figcaption></figure>
-        <figure><img src="img/cl-108086.jpg" alt="ステンレスのシンクと水栓" width="1108" height="1477" loading="lazy"><figcaption>厨房まわり</figcaption></figure>
-      </div>
-    </div>
-    <div class="drawing">
-      <div class="drawing-head">
-        <span class="eyebrow">FROM DRAWING TO FINISH</span>
-        <h3>図面の1ミリを、<br>現場の1ミリへ。</h3>
-        <p>設計事務所が描いた図面一式を読み込み、図面どおりの寸法と納まりで仕上げます。見えなくなる下地や設備の位置まで、図面と照らし合わせながら進めます。</p>
-      </div>
-      <ul class="drawing-figs">
-        <li><b>29<small>枚</small></b><span>読み込んだ図面</span><em>内装・電気・給排水・空調まで一式</em></li>
-        <li><b>8<small>面</small></b><span>展開図</span><em>壁の一面ずつ、仕上げと寸法を確認</em></li>
-        <li><b>1/4</b><span>カウンター詳細図の縮尺</span><em>実物の4分の1で、細部の納まりを確認</em></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="works">
-  <div class="wrap">
-    <div class="sh">
-      <div><span class="en">WORKS</span><h2>施工実績</h2></div>
-      <p>職人の手仕事が生んだ仕上がりの一部をご紹介します。写真を押すと拡大して表示します。</p>
-    </div>
-    <div class="works-top">
-      <div class="filter" id="filter" role="group" aria-label="施工実績の絞り込み">
-        <button aria-pressed="true" data-f="all">すべて</button>
-        <button aria-pressed="false" data-f="house">住宅</button>
-        <button aria-pressed="false" data-f="shop">店舗</button>
-        <button aria-pressed="false" data-f="office">オフィス</button>
-        <button aria-pressed="false" data-f="event">イベント</button>
-      </div>
-      <p class="count" aria-live="polite"><b id="cnt">12</b>件を表示中</p>
-    </div>
-    <div class="gallery" id="gallery">
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108093.jpg" alt="飲食店のボックス席" width="1500" height="1000" loading="lazy"></span><span class="cap"><b>飲食店</b><span>ボックス席</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108081.jpg" alt="飲食店のカウンター席" width="1477" height="1108" loading="lazy"></span><span class="cap"><b>飲食店</b><span>カウンター席</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108082.jpg" alt="飲食店のバーカウンター" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>バーカウンター</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108092.jpg" alt="飲食店の客席" width="1315" height="929" loading="lazy"></span><span class="cap"><b>飲食店</b><span>ラウンジ</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108088.jpg" alt="間接照明入りの壁面棚" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>壁面棚</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/cl-108090.jpg" alt="ビル2階に入る飲食店の外観（夜）" width="1108" height="1477" loading="lazy"></span><span class="cap"><b>飲食店</b><span>外観</span></span></button>
-      <button class="work" data-c="house"><span class="im"><img src="img/v1-1600.jpg" alt="住宅の内装施工" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>住宅</b><span>内装工事</span></span></button>
-      <button class="work" data-c="house"><span class="im"><img src="img/house2-1600.jpg" alt="住宅の洗面・収納まわり" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>住宅</b><span>リフォーム</span></span></button>
-      <button class="work" data-c="shop"><span class="im"><img src="img/shop-1600.jpg" alt="バーの内装" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>店舗</b><span>内装工事</span></span></button>
-      <button class="work" data-c="office"><span class="im"><img src="img/office-1600.jpg" alt="テナント・オフィスの内装" width="1600" height="1069" loading="lazy"></span><span class="cap"><b>テナント・オフィス</b><span>内装・大工工事</span></span></button>
-      <button class="work" data-c="event"><span class="im"><img src="img/event1-1600.jpg" alt="大型展示場のステージ装飾" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>イベント会場</b><span>ステージ装飾</span></span></button>
-      <button class="work" data-c="event"><span class="im"><img src="img/event2-1600.jpg" alt="展示ブースの装飾" width="1600" height="1068" loading="lazy"></span><span class="cap"><b>イベント会場</b><span>展示ブース装飾</span></span></button>
-    </div>
-  </div>
-</section>
-<dialog class="lb" id="lb"><button type="button" aria-label="閉じる">×</button><img alt=""><p></p></dialog>
-
-<section class="sec steel" id="flow">
-  <div class="wrap">
-    <div class="sh">
-      <div><span class="en">FLOW</span><h2>ご依頼の流れ</h2></div>
-      <p>はじめてのお客様にも安心していただけるよう、各工程で内容をご説明しながら進めます。</p>
-    </div>
-    <ol class="flow">
-      <li><span class="dot">1</span><h3>お問い合わせ</h3><p>お電話で、お気軽にご相談ください。</p></li>
-      <li><span class="dot">2</span><h3>現地調査</h3><p>担当者が伺い、現場の状態とご要望を確認します。</p></li>
-      <li><span class="dot">3</span><h3>お見積り</h3><p>施工内容と金額を、分かりやすくご説明します。</p></li>
-      <li><span class="dot">4</span><h3>施工</h3><p>養生を徹底し、熟練の職人が丁寧に施工します。</p></li>
-      <li><span class="dot">5</span><h3>お引き渡し</h3><p>清掃後、仕上がりを一緒にご確認いただきます。</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="recruit" id="recruit">
-  <img src="img/cl-108084.jpg" alt="" aria-hidden="true" width="1108" height="1477" loading="lazy">
-  <div class="wrap rc">
-    <div>
-      <span class="eyebrow">RECRUIT</span>
-      <h2>誇れる仕事を、<br>誇れる姿で。</h2>
-      <p>アステリアは、技術を磨き続けたい職人、一流の職人を目指す方を募集しています。整った制服、きれいな車両、確かな技術。お客様から信頼される職人を、一緒に目指しませんか。</p>
-      <a class="btn gold" href="https://jp.indeed.com/m/viewjob?jk=9ea15b4dd117fde1" target="_blank" rel="noopener">募集要項を見る（Indeed）<span class="arw"></span></a>
-    </div>
-    <ul class="rc-pts">
-      <li><b>CAREER</b><span>一流の仕上がりを追求できる環境</span></li>
-      <li><b>FIELD</b><span>住宅から大型イベント会場まで幅広い現場</span></li>
-      <li><b>GROWTH</b><span>技術と身だしなみ・マナーが身につく</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="sec" id="company">
-  <div class="wrap">
-    <div class="sh">
-      <div><span class="en">COMPANY</span><h2>会社概要</h2></div>
-      <p>東京都町田市に事務所と営業所を構え、住宅から大型イベント会場まで幅広い現場に対応しています。</p>
-    </div>
-    <div class="co">
-      <table>
-        <tr><th>商号</th><td>アステリア株式会社</td></tr>
-        <tr><th>代表者</th><td>代表取締役社長　近藤 裕太</td></tr>
-        <tr><th>事務所</th><td>東京都町田市野津田町275-2</td></tr>
-        <tr><th>営業所</th><td>東京都町田市高ヶ坂6-16-21</td></tr>
-        <tr><th>TEL / FAX</th><td class="num">042-866-6226</td></tr>
-        <tr><th>営業時間</th><td>8:00〜18:00<small>日曜定休</small></td></tr>
-        <tr><th>事業内容</th><td>住宅・新築・ビル・オフィス・店舗の各種リフォーム・請負工事・施工、大工工事一式、リノベーション<small>内装工事：塩ビシート／ダイノックシート／各種クロス／カッティングシート・看板／ガラスフィルム ほか</small><small>イベント装飾：経師／シート／サイン各種 ほか</small></td></tr>
-      </table>
-      <div class="bases">
-        <div class="base">
-          <span class="en">HEAD OFFICE</span>
-          <h3>事務所</h3>
-          <p>東京都町田市野津田町275-2</p>
-          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%87%8E%E6%B4%A5%E7%94%B0%E7%94%BA275-2" target="_blank" rel="noopener">Googleマップで見る</a>
-        </div>
-        <div class="base">
-          <span class="en">SALES OFFICE</span>
-          <h3>営業所</h3>
-          <p>東京都町田市高ヶ坂6-16-21</p>
-          <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%AB%98%E3%83%B6%E5%9D%826-16-21" target="_blank" rel="noopener">Googleマップで見る</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec steel" id="contact">
-  <div class="wrap">
-    <div class="sh center">
-      <span class="en">CONTACT</span><h2>お問い合わせ</h2>
-      <p>住宅・オフィス・テナント・イベントなど、幅広く承っております。お見積りのご依頼もお気軽にどうぞ。</p>
-    </div>
-    <div class="ct">
-      <div class="tel-card">
-        <h3>お電話でのお問い合わせ</h3>
-        <div class="tel-row"><span class="k">TEL / FAX</span><a class="v" href="tel:0428666226">042-866-6226</a><p>受付時間 8:00〜18:00（日曜定休）</p></div>
-        <div class="tel-row"><span class="k">MOBILE</span><a class="v" href="tel:08010319814">080-1031-9814</a><p>事務所不在の場合は、携帯電話へ直接ご連絡ください。</p></div>
-      </div>
-      <div class="ct-note">
-        <h3>お電話一本で、現地調査・お見積りまで</h3>
-        <p>住宅のリフォームから、店舗・テナントの内装、オフィスの間仕切り、イベント会場の装飾まで、まずはお電話でお気軽にご相談ください。担当者が現場の状況とご要望をうかがい、現地調査とお見積りの日程をご案内します。</p>
-        <ul>
-          <li>写真や図面をお持ちの場合は、お電話の際にお伝えください。確認の方法をご案内します。</li>
-          <li>法人様の請負工事・工期の短い現場のご相談も承ります。</li>
-          <li>受付時間外は、携帯電話へご連絡ください。</li>
-        </ul>
-        <a class="btn" href="tel:0428666226">042-866-6226 に電話する<span class="arw"></span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<footer class="ft">
-  <div class="wrap">
-    <div class="ft-in">
-      <div>
-        <div class="logo">
-          <img class="logo-img" src="img/logo-white.png" alt="Asteria Co., Ltd." width="880" height="595" loading="lazy">
-          <span class="logo-name">アステリア株式会社</span>
-        </div>
-        <address>東京都町田市野津田町275-2<br>TEL / FAX 042-866-6226（8:00〜18:00 日曜定休）</address>
-      </div>
-      <ul>
-        <li><a href="#message">企業メッセージ</a></li>
-        <li><a href="#standard">品質の約束</a></li>
-        <li><a href="#business">事業紹介</a></li>
-        <li><a href="#works">施工実績</a></li>
-        <li><a href="#flow">ご依頼の流れ</a></li>
-        <li><a href="#recruit">採用情報</a></li>
-        <li><a href="#company">会社概要</a></li>
-        <li><a href="#contact">お問い合わせ</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>&copy; ASTERIA CO., LTD.</span><span>MACHIDA, TOKYO</span></div>
-  </div>
-</footer>
-
-<a class="to-top" id="toTop" href="#top" aria-label="ページの先頭へ"></a>
-<nav class="sp-cta" aria-label="お問い合わせ">
-  <a href="tel:0428666226">電話で相談</a>
-  <a href="#contact">お問い合わせ案内</a>
+<div class="wrap hd">
+<a aria-label="アステリア株式会社 トップへ" class="logo" href="#top">
+<img alt="Asteria Co., Ltd." class="logo-img" height="595" src="img/logo-navy.png" width="880"/>
+<span class="logo-name">アステリア株式会社</span>
+</a>
+<nav aria-label="メインメニュー" class="gnav" id="gnav">
+<ul>
+<li><a href="#message">企業メッセージ</a></li>
+<li><a href="#standard">品質の約束</a></li>
+<li><a href="#business">事業紹介</a></li>
+<li><a href="#works">施工実績</a></li>
+<li><a href="#recruit">採用情報</a></li>
+<li><a href="#company">会社概要</a></li>
+</ul>
 </nav>
-
+<div class="hd-r">
+<div class="hd-tel"><b>042-866-6226</b><small>受付 8:00〜18:00<wbr/>（日曜定休）</small></div>
+<a class="btn" href="#contact">お問い合わせ<span class="arw"></span></a>
+<button aria-controls="gnav" aria-expanded="false" aria-label="メニューを開く" class="menu-btn" id="menuBtn"><i></i><i></i><i></i></button>
+</div>
+</div>
+</div>
+<main id="top">
+<section aria-label="メインビジュアル" class="hero">
+<div aria-hidden="true" class="slides">
+<img alt="" fetchpriority="high" height="1000" src="img/cl-108093.jpg" width="1500"/>
+<img alt="" height="1108" src="img/cl-108081.jpg" width="1477"/>
+<img alt="" height="929" src="img/cl-108092.jpg" width="1315"/>
+</div>
+<div class="wrap hero-in">
+<span class="eyebrow">ASTERIA INTERIOR WORKS</span>
+<h1>一分の<wbr/>隙も<wbr/>ない、<br/><em>仕上がり</em>を。</h1>
+<p>住宅から<wbr/>店舗、<wbr/>オフィス、<wbr/>大型イベント会場まで。<wbr/>アステリア株式会社は、<wbr/>確かな<wbr/>技術を<wbr/>持つ<wbr/>職人が、<wbr/>仕上がりの<wbr/>美しさは<wbr/>もちろん、<wbr/>身だしなみや<wbr/>車両、<wbr/>現場での<wbr/>振る舞いまで<wbr/>一切の<wbr/>妥協なく<wbr/>施工する<wbr/>内装工事会社です。</p>
+<div class="cta">
+<a class="btn gold" href="#contact">ご相談・<wbr/>お見積り<span class="arw"></span></a>
+<a class="btn line" href="#works">施工実績を<wbr/>見る<span class="arw"></span></a>
+</div>
+</div>
+<span class="hero-meta">MACHIDA, TOKYO</span>
+<div aria-hidden="true" class="slide-nav">
+<div class="slide-cap"><span>飲食店　客席</span><span>飲食店　カウンター席</span><span>飲食店　ラウンジ</span></div>
+<div class="bars"><i></i><i></i><i></i></div>
+</div>
+</section>
+<div class="fields">
+<div class="wrap">
+<div class="fields-grid">
+<button class="field" data-go="house"><svg aria-hidden="true" viewbox="0 0 30 30"><path d="M4 14 15 5l11 9M7 12v13h16V12M12.5 25v-7h5v7"></path></svg><span class="en">RESIDENCE</span><b>住宅・新築</b><span class="go">実績を見る</span></button>
+<button class="field" data-go="office"><svg aria-hidden="true" viewbox="0 0 30 30"><path d="M6 26V4h18v22M3 26h24M10 9h3M17 9h3M10 14h3M17 14h3M10 19h3M17 19h3"></path></svg><span class="en">OFFICE / BUILDING</span><b>ビル・オフィス</b><span class="go">実績を見る</span></button>
+<button class="field" data-go="shop"><svg aria-hidden="true" viewbox="0 0 30 30"><path d="M4 11 6 5h18l2 6M4 11h22M4 11c0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0 0 2.5 5 2.5 5 0 0 2.5 4 2.5 4 0M6 14v12h18V14M12 26v-7h6v7"></path></svg><span class="en">SHOP / TENANT</span><b>店舗・テナント</b><span class="go">実績を見る</span></button>
+<button class="field" data-go="event"><svg aria-hidden="true" viewbox="0 0 30 30"><path d="M3 26h24M5 26V12h20v14M5 12 9 5h12l4 7M11 26v-8h8v8"></path></svg><span class="en">EVENT VENUE</span><b>イベント会場</b><span class="go">実績を見る</span></button>
+</div>
+</div>
+</div>
+<section class="sec msg-sec" id="message">
+<img alt="" aria-hidden="true" class="mark" height="595" loading="lazy" src="img/logo-navy.png" width="880"/>
+<div class="wrap msg">
+<figure class="msg-photo">
+<img alt="アステリアが施工した飲食店のバーカウンターと壁面の棚" height="1477" loading="lazy" src="img/cl-108082.jpg" width="1108"/>
+</figure>
+<div class="msg-body">
+<span class="eyebrow dk">MESSAGE</span>
+<p class="lead">完璧な<wbr/>施工は、<br/>「人」で<wbr/>決まる。</p>
+<p>内装は、<wbr/>毎日<wbr/>目に<wbr/>触れ、<wbr/>手に<wbr/>触れる<wbr/>場所です。<wbr/>継ぎ目ひとつ、<wbr/>角の<wbr/>納まり<wbr/>ひとつに、<wbr/>職人の<wbr/>腕の<wbr/>差は<wbr/>はっきりと<wbr/>表れます。</p>
+<p>私たちが<wbr/>大切に<wbr/>しているのは、<wbr/>技術の<wbr/>高さだけではありません。<wbr/>整った<wbr/>制服で<wbr/>現場に<wbr/>入り、<wbr/>手入れの<wbr/>行き届いた<wbr/>車両で<wbr/>伺い、<wbr/>作業後は<wbr/>来た<wbr/>とき以上に<wbr/>きれいに<wbr/>して<wbr/>帰る。<wbr/>お客様に<wbr/>「この<wbr/>会社に<wbr/>任せて<wbr/>よかった」と<wbr/>言っていただけるまでを、<wbr/>私たちは<wbr/>仕事と<wbr/>考えています。</p>
+<div class="sign">代表取締役社長<b>近藤 裕太</b></div>
+</div>
+</div>
+</section>
+<section class="std-sec" id="standard">
+<div class="wrap">
+<div class="sh">
+<div><span class="en">OUR STANDARD</span><h2>アステリアの<br/>3つの<wbr/>品質基準</h2></div>
+<p>仕上がり、<wbr/>身だしなみ、<wbr/>車両。<wbr/>お客様の<wbr/>目に<wbr/>映る<wbr/>すべてを<wbr/>一つの<wbr/>品質と<wbr/>捉え、<wbr/>全現場で<wbr/>同じ<wbr/>基準を<wbr/>守ります。</p>
+</div>
+<div class="std-grid">
+<article class="std">
+<div class="std-ph"><img alt="間接照明を仕込んだ壁面の棚。継ぎ目のない木目の仕上がり" height="1477" loading="lazy" src="img/cl-108088.jpg" width="1108"/></div>
+<div class="std-tx">
+<div class="std-k">SKILL</div>
+<h3>熟練職人に<wbr/>よる、<br/>寸分<wbr/>違わぬ<wbr/>仕上がり</h3>
+<p>シート・クロス・フィルムの<wbr/>施工は、<wbr/>下地づくりと<wbr/>貼りの<wbr/>精度が<wbr/>すべて。<wbr/>気泡・<wbr/>浮き・継ぎ目の<wbr/>ズレを<wbr/>許さない<wbr/>手仕事で、<wbr/>長く<wbr/>美しさが<wbr/>続く<wbr/>空間に<wbr/>仕上げます。</p>
+<ul><li>下地処理から<wbr/>仕上げまで<wbr/>一貫施工</li><li>角・端部・継ぎ目まで<wbr/>細部を<wbr/>確認</li><li>引き渡し前に<wbr/>職人が<wbr/>最終検品</li></ul>
+</div>
+</article>
+<article class="std">
+<div aria-label="ロゴ入りの制服のイラスト" class="std-ph" role="img">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid meet" viewbox="0 0 400 300">
+<path class="gd" d="M0 276H400M40 0V300M360 0V300"></path>
+<path class="ln" d="M150 52 176 42Q200 64 224 42L250 52 300 80 326 186 296 194 280 122V268H120V122L104 194 74 186 100 80Z"></path>
+<path class="ln" d="M176 42 200 84 224 42"></path>
+<path class="ln thin" d="M200 84V268M120 122 104 194M280 122 296 194"></path>
+<path class="ln thin" d="M216 104H254V132H216ZM216 112H254"></path>
+<path class="ln thin" d="M136 200H180V236H136ZM220 200H264V236H220Z"></path>
+<path class="ln thin" d="M120 250H280"></path>
+<image height="35" href="img/logo-white.png" opacity=".9" width="52" x="138" y="100"/>
+</svg>
+</div>
+<div class="std-tx">
+<div class="std-k">MANNER</div>
+<h3>整った<wbr/>制服と、<br/>礼儀正しい<wbr/>現場づくり</h3>
+<p>職人全員が<wbr/>統一の<wbr/>制服を<wbr/>清潔に<wbr/>整えて<wbr/>伺います。<wbr/>ご挨拶、<wbr/>言葉づかい、<wbr/>身だしなみまで、<wbr/>大切な<wbr/>住まいや<wbr/>店舗に<wbr/>安心して<wbr/>迎え<wbr/>入れていただける<wbr/>振る舞いを<wbr/>徹底しています。</p>
+<ul><li>全員が<wbr/>統一された<wbr/>清潔な<wbr/>制服で<wbr/>作業</li><li>作業前後の<wbr/>ご挨拶と<wbr/>工程の<wbr/>ご説明</li><li>入念な<wbr/>養生と<wbr/>作業後の<wbr/>清掃</li></ul>
+</div>
+</article>
+<article class="std">
+<div aria-label="ロゴ入りの作業車のイラスト" class="std-ph" role="img">
+<svg aria-hidden="true" preserveaspectratio="xMidYMid meet" viewbox="0 0 400 300">
+<path class="gd" d="M0 276H400M40 0V300M360 0V300"></path>
+<path class="ln" d="M44 218V128Q44 112 60 110H252Q264 110 272 118L318 166Q324 172 336 174L350 176Q362 178 362 190V218"></path>
+<path class="ln" d="M44 218H82M138 218H272M328 218H362"></path>
+<path class="ln" d="M110 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M300 222m-26 0a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"></path>
+<path class="ln thin" d="M110 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M300 222m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"></path>
+<path class="ln thin" d="M260 124 302 168H260ZM252 110V214M240 150H248M56 196H244"></path>
+<path class="ln thin" d="M350 186H362M44 140H40"></path>
+<path class="ln thin" d="M66 92 96 92M120 84 170 84M300 100 330 100" opacity=".6"></path>
+<path class="ln thin" d="M20 250H380"></path>
+<image height="65" href="img/logo-white.png" opacity=".9" width="96" x="104" y="126"/>
+</svg>
+</div>
+<div class="std-tx">
+<div class="std-k">VEHICLE</div>
+<h3>常に<wbr/>磨き上げた、<br/>清潔な<wbr/>作業車両</h3>
+<p>現場に<wbr/>停める<wbr/>車は、<wbr/>お客様や<wbr/>ご近所の<wbr/>方が<wbr/>最初に<wbr/>目に<wbr/>する<wbr/>「会社の<wbr/>顔」です。<wbr/>車体の<wbr/>洗車は<wbr/>もちろん、<wbr/>車内の<wbr/>工具や<wbr/>資材まで<wbr/>整理整頓。<wbr/>きれいな<wbr/>車両は、<wbr/>丁寧な<wbr/>仕事の<wbr/>証です。</p>
+<ul><li>車体は<wbr/>日頃から<wbr/>洗車し清潔に<wbr/>保持</li><li>工具・資材は<wbr/>定位置で<wbr/>整理整頓</li><li>近隣に<wbr/>配慮した<wbr/>駐車と<wbr/>搬入</li></ul>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="sec steel" id="business">
+<div class="wrap">
+<div class="sh">
+<div><span class="en">BUSINESS</span><h2>事業紹介</h2></div>
+<p>新築・<wbr/>住宅は<wbr/>もちろん、<wbr/>ビル・オフィス・店舗・イベント会場まで。<wbr/>小さな<wbr/>張り<wbr/>替えから<wbr/>大規模な<wbr/>現場まで、<wbr/>幅広く<wbr/>対応いたします。</p>
+</div>
+<div class="biz-grid">
+<article class="biz">
+<div class="biz-img"><img alt="飲食店の内装工事。ボックス席と木目のテーブル" height="1000" loading="lazy" src="img/cl-108093.jpg" width="1500"/></div>
+<div class="biz-tx">
+<span class="no">INTERIOR</span>
+<h3>内装工事</h3>
+<p>壁・扉・カウンター・什器などの<wbr/>表面を、<wbr/>シートや<wbr/>クロスで<wbr/>美しく<wbr/>生まれ変わらせます。<wbr/>張り<wbr/>替えだけで<wbr/>空間の<wbr/>印象と<wbr/>価値が<wbr/>大きく<wbr/>変わります。</p>
+<ul class="tags"><li>塩ビシート</li><li>ダイノックシート</li><li>各種クロス</li><li>カッティングシート・看板</li><li>ガラスフィルム</li></ul>
+</div>
+</article>
+<article class="biz">
+<div class="biz-img"><img alt="大型展示場でのイベント装飾" height="1068" loading="lazy" src="img/event1-1600.jpg" width="1600"/></div>
+<div class="biz-tx">
+<span class="no">EVENT</span>
+<h3>イベント装飾</h3>
+<p>大型展示場の<wbr/>ステージや<wbr/>展示ブースなど、<wbr/>限られた<wbr/>搬入時間の<wbr/>中で、<wbr/>会場を<wbr/>正確かつ<wbr/>美しく<wbr/>仕上げます。</p>
+<ul class="tags"><li>経師</li><li>シート</li><li>サイン各種</li></ul>
+</div>
+</article>
+<article class="biz">
+<div class="biz-img"><img alt="住宅の洗面・収納まわりのリフォーム" height="1068" loading="lazy" src="img/house2-1600.jpg" width="1600"/></div>
+<div class="biz-tx">
+<span class="no">RENOVATION</span>
+<h3>リフォーム・リノベーション</h3>
+<p>住宅・ビル・オフィス・店舗の<wbr/>各種リフォームから、<wbr/>空間全体を<wbr/>見直すリノベーションまで、<wbr/>ご要望に<wbr/>合わせて<wbr/>ご提案します。</p>
+<ul class="tags"><li>住宅</li><li>ビル</li><li>オフィス</li><li>店舗</li></ul>
+</div>
+</article>
+<article class="biz">
+<div class="biz-img"><img alt="オフィスの間仕切り工事。床を青い養生シートで保護している" height="1069" loading="lazy" src="img/office-1600.jpg" width="1600"/></div>
+<div class="biz-tx">
+<span class="no">CARPENTRY</span>
+<h3>大工工事一式・請負工事</h3>
+<p>間仕切りの<wbr/>新設などの<wbr/>大工工事一式から、<wbr/>各種請負工事・施工まで。<wbr/>床や<wbr/>設備を<wbr/>守る<wbr/>養生を<wbr/>徹底して<wbr/>進めます。</p>
+<ul class="tags"><li>大工工事一式</li><li>請負工事</li><li>施工</li></ul>
+</div>
+</article>
+</div>
+<div class="b2b">
+<div>
+<h3>法人の<wbr/>お客様へ</h3>
+<p>オフィス・テナント・イベント会場の<wbr/>施工は、<wbr/>法人様からの<wbr/>請負工事と<wbr/>しても<wbr/>承って<wbr/>おります。<wbr/>工期や<wbr/>現場条件を<wbr/>お聞かせ<wbr/>ください。</p>
+</div>
+<a class="btn gold" href="#contact">法人の<wbr/>ご相談<span class="arw"></span></a>
+</div>
+</div>
+</section>
+<section class="case" id="case">
+<div class="wrap">
+<div class="case-grid">
+<div class="case-tx">
+<span class="eyebrow">CASE STUDY</span>
+<h2>ビルの<wbr/>2階に、<br/>夜が<wbr/>映える<wbr/>一軒を。</h2>
+<p class="case-sub">飲食業界で<wbr/>注目を<wbr/>集める<wbr/>グループの<wbr/>新店　内装工事</p>
+<p>話題の<wbr/>飲食グループから<wbr/>任された、<wbr/>グリル＆バーの<wbr/>新店です。<wbr/>ボックス席が<wbr/>並ぶ<wbr/>客席から、<wbr/>バーカウンター、<wbr/>間接照明を<wbr/>仕込んだ<wbr/>壁面の<wbr/>棚、<wbr/>厨房まわりまで。<wbr/>照明を<wbr/>受けた<wbr/>ときに<wbr/>木目が<wbr/>美しく<wbr/>見えるよう、<wbr/>継ぎ目や<wbr/>端部の<wbr/>納まりを<wbr/>一つひとつ整えて<wbr/>仕上げました。</p>
+<dl class="case-spec">
+<div><dt>用途</dt><dd>飲食店<wbr/>（グリル＆バー）</dd></div>
+<div><dt>場所</dt><dd>ビル2階の<wbr/>テナント</dd></div>
+<div><dt>図面</dt><dd>29枚<wbr/>（内装・電気・給排水・<wbr/>空<wbr/>調）</dd></div>
+<div><dt>主な箇所</dt><dd>客席・カウンター・壁面棚・厨房まわり</dd></div>
+</dl>
+<button class="btn line case-more" data-go="shop" type="button">店舗の<wbr/>実績を<wbr/>もっと<wbr/>見る<span class="arw"></span></button>
+</div>
+<div class="case-photos">
+<figure class="c-main"><img alt="夜の外観。2階の窓から店内の明かりがこぼれる" height="1477" loading="lazy" src="img/cl-108090.jpg" width="1108"/><figcaption>外観</figcaption></figure>
+<figure><img alt="ボックス席が並ぶ客席" height="1000" loading="lazy" src="img/cl-108093.jpg" width="1500"/><figcaption>客席</figcaption></figure>
+<figure><img alt="間接照明入りの壁面棚" height="1477" loading="lazy" src="img/cl-108088.jpg" width="1108"/><figcaption>壁面棚</figcaption></figure>
+<figure><img alt="ステンレスのシンクと水栓" height="1477" loading="lazy" src="img/cl-108086.jpg" width="1108"/><figcaption>厨房まわり</figcaption></figure>
+</div>
+</div>
+<div class="drawing">
+<div class="drawing-head">
+<span class="eyebrow">FROM DRAWING TO FINISH</span>
+<h3>図面の<wbr/>1ミリを、<br/>現場の<wbr/>1ミリへ。</h3>
+<p>設計事務所が<wbr/>描いた<wbr/>図面一式を<wbr/>読み込み、<wbr/>図面ど<wbr/>おりの<wbr/>寸法と<wbr/>納まりで<wbr/>仕上げます。<wbr/>見えなくなる<wbr/>下地や<wbr/>設備の<wbr/>位置まで、<wbr/>図面と<wbr/>照らし合わせながら<wbr/>進めます。</p>
+</div>
+<ul class="drawing-figs">
+<li><b>29<small>枚</small></b><span>読み込んだ<wbr/>図面</span><em>内装・<wbr/>電気・<wbr/>給排水・<wbr/>空調<wbr/>まで一式</em></li>
+<li><b>8<small>面</small></b><span>展開図</span><em>壁の一面ずつ、<wbr/>仕上げと寸法<wbr/>を確認</em></li>
+<li><b>1/4</b><span>詳細図の縮尺</span><em>カウンターを<wbr/>実物の4分の1で、<wbr/>細部の納まり<wbr/>を確認</em></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="sec" id="works">
+<div class="wrap">
+<div class="sh">
+<div><span class="en">WORKS</span><h2>施工実績</h2></div>
+<p>職人の<wbr/>手仕事が<wbr/>生んだ<wbr/>仕上がりの<wbr/>一部を<wbr/>ご紹介します。<wbr/>写真を<wbr/>押すと<wbr/>拡大して<wbr/>表示します。</p>
+</div>
+<div class="works-top">
+<div aria-label="施工実績の絞り込み" class="filter" id="filter" role="group">
+<button aria-pressed="true" data-f="all">すべて</button>
+<button aria-pressed="false" data-f="house">住宅</button>
+<button aria-pressed="false" data-f="shop">店舗</button>
+<button aria-pressed="false" data-f="office">オフィス</button>
+<button aria-pressed="false" data-f="event">イベント</button>
+</div>
+<p aria-live="polite" class="count"><b id="cnt">12</b>件を表示中</p>
+</div>
+<div class="gallery" id="gallery">
+<button class="work" data-c="shop"><span class="im"><img alt="飲食店のボックス席" height="1000" loading="lazy" src="img/cl-108093.jpg" width="1500"/></span><span class="cap"><b>飲食店</b><span>ボックス席</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="飲食店のカウンター席" height="1108" loading="lazy" src="img/cl-108081.jpg" width="1477"/></span><span class="cap"><b>飲食店</b><span>カウンター席</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="飲食店のバーカウンター" height="1477" loading="lazy" src="img/cl-108082.jpg" width="1108"/></span><span class="cap"><b>飲食店</b><span>バーカウンター</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="飲食店の客席" height="929" loading="lazy" src="img/cl-108092.jpg" width="1315"/></span><span class="cap"><b>飲食店</b><span>ラウンジ</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="間接照明入りの壁面棚" height="1477" loading="lazy" src="img/cl-108088.jpg" width="1108"/></span><span class="cap"><b>飲食店</b><span>壁面棚</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="ビル2階に入る飲食店の外観（夜）" height="1477" loading="lazy" src="img/cl-108090.jpg" width="1108"/></span><span class="cap"><b>飲食店</b><span>外観</span></span></button>
+<button class="work" data-c="house"><span class="im"><img alt="住宅の内装施工" height="1068" loading="lazy" src="img/v1-1600.jpg" width="1600"/></span><span class="cap"><b>住宅</b><span>内装工事</span></span></button>
+<button class="work" data-c="house"><span class="im"><img alt="住宅の洗面・収納まわり" height="1068" loading="lazy" src="img/house2-1600.jpg" width="1600"/></span><span class="cap"><b>住宅</b><span>リフォーム</span></span></button>
+<button class="work" data-c="shop"><span class="im"><img alt="バーの内装" height="1068" loading="lazy" src="img/shop-1600.jpg" width="1600"/></span><span class="cap"><b>店舗</b><span>内装工事</span></span></button>
+<button class="work" data-c="office"><span class="im"><img alt="テナント・オフィスの内装" height="1069" loading="lazy" src="img/office-1600.jpg" width="1600"/></span><span class="cap"><b>テナント・オフィス</b><span>内装・大工工事</span></span></button>
+<button class="work" data-c="event"><span class="im"><img alt="大型展示場のステージ装飾" height="1068" loading="lazy" src="img/event1-1600.jpg" width="1600"/></span><span class="cap"><b>イベント会場</b><span>ステージ装飾</span></span></button>
+<button class="work" data-c="event"><span class="im"><img alt="展示ブースの装飾" height="1068" loading="lazy" src="img/event2-1600.jpg" width="1600"/></span><span class="cap"><b>イベント会場</b><span>展示ブース装飾</span></span></button>
+</div>
+</div>
+</section>
+<dialog class="lb" id="lb"><button aria-label="閉じる" type="button">×</button><img alt=""/><p></p></dialog>
+<section class="sec steel" id="flow">
+<div class="wrap">
+<div class="sh">
+<div><span class="en">FLOW</span><h2>ご依頼の<wbr/>流れ</h2></div>
+<p>はじめての<wbr/>お客様にも<wbr/>安心していただけるよう、<wbr/>各工程で<wbr/>内容を<wbr/>ご説明しながら<wbr/>進めます。</p>
+</div>
+<ol class="flow">
+<li><span class="dot">1</span><h3>お問い合わせ</h3><p>お電話で、<wbr/>お気軽に<wbr/>ご相談ください。</p></li>
+<li><span class="dot">2</span><h3>現地調査</h3><p>担当者が<wbr/>伺い、<wbr/>現場の<wbr/>状態と<wbr/>ご要望を<wbr/>確認します。</p></li>
+<li><span class="dot">3</span><h3>お見積り</h3><p>施工内容と<wbr/>金額を、<wbr/>分かりやすく<wbr/>ご説明します。</p></li>
+<li><span class="dot">4</span><h3>施工</h3><p>養生を<wbr/>徹底し、<wbr/>熟練の<wbr/>職人が<wbr/>丁寧に<wbr/>施工します。</p></li>
+<li><span class="dot">5</span><h3>お引き渡し</h3><p>清掃後、<wbr/>仕上がりを<wbr/>一緒に<wbr/>ご確認いただきます。</p></li>
+</ol>
+</div>
+</section>
+<section class="recruit" id="recruit">
+<img alt="" aria-hidden="true" height="1477" loading="lazy" src="img/cl-108084.jpg" width="1108"/>
+<div class="wrap rc">
+<div>
+<span class="eyebrow">RECRUIT</span>
+<h2>誇れる<wbr/>仕事を、<br/>誇れる<wbr/>姿で。</h2>
+<p>アステリアは、<wbr/>技術を<wbr/>磨き続けたい<wbr/>職人、<wbr/>一流の<wbr/>職人を<wbr/>目指す方を<wbr/>募集しています。<wbr/>整った<wbr/>制服、<wbr/>きれいな<wbr/>車両、<wbr/>確かな<wbr/>技術。<wbr/>お客様から<wbr/>信頼される<wbr/>職人を、<wbr/>一緒に<wbr/>目指しませんか。</p>
+<a class="btn gold" href="https://jp.indeed.com/m/viewjob?jk=9ea15b4dd117fde1" rel="noopener" target="_blank">募集要項を<wbr/>見る<wbr/>（Indeed）<span class="arw"></span></a>
+</div>
+<ul class="rc-pts">
+<li><b>CAREER</b><span>一流の<wbr/>仕上がりを<wbr/>追求できる<wbr/>環境</span></li>
+<li><b>FIELD</b><span>住宅から<wbr/>大型イベント会場まで<wbr/>幅広い<wbr/>現場</span></li>
+<li><b>GROWTH</b><span>技術と<wbr/>身だしなみ・マナーが<wbr/>身に<wbr/>つく</span></li>
+</ul>
+</div>
+</section>
+<section class="sec" id="company">
+<div class="wrap">
+<div class="sh">
+<div><span class="en">COMPANY</span><h2>会社概要</h2></div>
+<p>東京都町田市に<wbr/>事務所と<wbr/>営業所を<wbr/>構え、<wbr/>住宅から<wbr/>大型イベント会場まで<wbr/>幅広い<wbr/>現場に<wbr/>対応しています。</p>
+</div>
+<div class="co">
+<table>
+<tr><th>商号</th><td>アステリア株式会社</td></tr>
+<tr><th>代表者</th><td>代表取締役社長　近藤 裕太</td></tr>
+<tr><th>事務所</th><td>東京都町田市野津田町275-2</td></tr>
+<tr><th>営業所</th><td>東京都町田市高ヶ坂6-16-21</td></tr>
+<tr><th>TEL / FAX</th><td class="num">042-866-6226</td></tr>
+<tr><th>営業時間</th><td>8:00〜18:00<small>日曜定休</small></td></tr>
+<tr><th>事業内容</th><td>住宅・新築・ビル・オフィス・店舗の<wbr/>各種リフォーム・請負工事・施工、<wbr/>大工工事一式、<wbr/>リノベーション<small>内装工事：塩ビシート／ダイノックシート／各種クロス／カッティングシート・看板／ガラスフィルム ほか</small><small>イベント装飾：経師／シート／サイン各種 ほか</small></td></tr>
+</table>
+<div class="bases">
+<div class="base">
+<span class="en">HEAD OFFICE</span>
+<h3>事務所</h3>
+<p>東京都町田市野津田町275-2</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%87%8E%E6%B4%A5%E7%94%B0%E7%94%BA275-2" rel="noopener" target="_blank">Googleマップで<wbr/>見る</a>
+</div>
+<div class="base">
+<span class="en">SALES OFFICE</span>
+<h3>営業所</h3>
+<p>東京都町田市高ヶ坂6-16-21</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%94%BA%E7%94%B0%E5%B8%82%E9%AB%98%E3%83%B6%E5%9D%826-16-21" rel="noopener" target="_blank">Googleマップで<wbr/>見る</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="sec steel" id="contact">
+<div class="wrap">
+<div class="sh center">
+<span class="en">CONTACT</span><h2>お問い合わせ</h2>
+<p>住宅・オフィス・テナント・イベントなど、<wbr/>幅広く<wbr/>承って<wbr/>おります。<wbr/>お見積りの<wbr/>ご依頼も<wbr/>お気軽に<wbr/>どうぞ。</p>
+</div>
+<div class="ct">
+<div class="tel-card">
+<h3>お電話での<wbr/>お問い合わせ</h3>
+<div class="tel-row"><span class="k">TEL / FAX</span><a class="v" href="tel:0428666226">042-866-6226</a><p>受付時間 8:00〜18:00<wbr/>（日曜定休）</p></div>
+<div class="tel-row"><span class="k">MOBILE</span><a class="v" href="tel:08010319814">080-1031-9814</a><p>事務所不在の<wbr/>場合は、<wbr/>携帯電話へ<wbr/>直接ご連絡ください。</p></div>
+</div>
+<div class="ct-note">
+<h3>お電話一本で、<wbr/>現地調査・<wbr/>お見積りまで</h3>
+<p>住宅の<wbr/>リフォームから、<wbr/>店舗・テナントの<wbr/>内装、<wbr/>オフィスの<wbr/>間仕切り、<wbr/>イベント会場の<wbr/>装飾まで、<wbr/>まずは<wbr/>お電話で<wbr/>お気軽に<wbr/>ご相談ください。<wbr/>担当者が<wbr/>現場の<wbr/>状況と<wbr/>ご要望を<wbr/>うかがい、<wbr/>現地調査と<wbr/>お見積りの<wbr/>日程を<wbr/>ご案内します。</p>
+<ul>
+<li>写真や<wbr/>図面を<wbr/>お持ちの<wbr/>場合は、<wbr/>お電話の<wbr/>際に<wbr/>お伝えください。<wbr/>確認の<wbr/>方法を<wbr/>ご案内します。</li>
+<li>法人様の<wbr/>請負工事・工期の<wbr/>短い<wbr/>現場の<wbr/>ご相談も<wbr/>承ります。</li>
+<li>受付時間外は、<wbr/>携帯電話へ<wbr/>ご連絡ください。</li>
+</ul>
+<a class="btn" href="tel:0428666226">042-866-6226 に<wbr/>電話する<span class="arw"></span></a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="ft">
+<div class="wrap">
+<div class="ft-in">
+<div>
+<div class="logo">
+<img alt="Asteria Co., Ltd." class="logo-img" height="595" loading="lazy" src="img/logo-white.png" width="880"/>
+<span class="logo-name">アステリア株式会社</span>
+</div>
+<address>東京都町田市野津田町275-2<br/>TEL / FAX 042-866-6226<wbr/>（8:00〜18:00 日曜定休）</address>
+</div>
+<ul>
+<li><a href="#message">企業メッセージ</a></li>
+<li><a href="#standard">品質の約束</a></li>
+<li><a href="#business">事業紹介</a></li>
+<li><a href="#works">施工実績</a></li>
+<li><a href="#flow">ご依頼の<wbr/>流れ</a></li>
+<li><a href="#recruit">採用情報</a></li>
+<li><a href="#company">会社概要</a></li>
+<li><a href="#contact">お問い合わせ</a></li>
+</ul>
+</div>
+<div class="copy"><span>© ASTERIA CO., LTD.</span><span>MACHIDA, TOKYO</span></div>
+</div>
+</footer>
+<a aria-label="ページの先頭へ" class="to-top" href="#top" id="toTop"></a>
+<nav aria-label="お問い合わせ" class="sp-cta">
+<a href="tel:0428666226">電話で相談</a>
+<a href="#contact">お問い合わせ案内</a>
+</nav>
 <script>
 (function(){
   var hd=document.getElementById('hd'),toTop=document.getElementById('toTop');
@@ -877,5 +864,4 @@ form .btn{justify-self:center;min-width:260px;min-height:56px}
 
 })();
 </script>
-</body>
-</html>
+
