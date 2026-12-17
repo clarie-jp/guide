@@ -263,7 +263,9 @@ def check(article, dom, row, posts):
         kw_head = row["keyword"].split()[0]
         if kw_head not in article.get("title", "") and kw_head not in body[:400]: problems.append("キーワードが冒頭にない")
     if dom == "area":
-        place = row["keyword"].rsplit(" ", 1)[0].split()[-1]
+        # 「遺品整理 東京 世田谷区」のように地域名が後ろにあるキーワードでも、市区町村の名前で数える
+        toks = row["keyword"].split()
+        place = next((t for t in reversed(toks) if re.search(r"[市区町村]$", t)), row["keyword"].rsplit(" ", 1)[0].split()[-1])
         if body.count(place) < 3: problems.append("地域名が本文にほとんど出てこない")
     if dom == "case":
         if row["area"] not in body: problems.append("事例の地域名が本文にない")
@@ -324,9 +326,10 @@ def main():
         label = row.get("keyword") or f"事例 {row.get('area')}"
         print(f"生成[{dom}]: {label}")
         article = None
-        for attempt in range(2):
+        feedback = ""
+        for attempt in range(3):
             try:
-                cand = call_claude(build_prompt(dom, row, posts))
+                cand = call_claude(build_prompt(dom, row, posts) + feedback)
             except Exception as e:
                 print(f"  APIエラー: {e}"); continue
             # slug が長すぎる・大文字や記号が混じるだけで記事ごと捨てないよう、先に整える（40文字以内、ハイフン区切りで切る）
@@ -337,6 +340,9 @@ def main():
             if not problems:
                 article = cand; break
             print(f"  品質チェックで差し戻し（{attempt+1}回目）: {', '.join(problems)}")
+            # 差し戻しの理由を次の生成に伝える（同じ理由で続けて不採用になるのを防ぐ）
+            feedback = ("\n\n【前回の原稿は次の理由で不採用でした。必ず直してください】" + "、".join(problems)
+                        + f"\n前回の description は {len(str(cand.get('description', '')))} 文字でした。description は必ず110〜130文字（句読点も1文字と数える）に収めてください。")
         if not article:
             row["status"] = "failed"; continue
         path = write_post(article, dom, row, draft=bool(SITE.get("review_before_publish")))
