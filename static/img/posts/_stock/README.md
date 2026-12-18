@@ -183,3 +183,26 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 記事に使用済み（再取り込みしない）：Drive の fileId 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z は akiya-katazuke-hiyou-zanchibutsu-souba/kitchen-kan.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK は machida-mansion-kaitori-soudankai/isu-ue-komono-kabedana.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 12tb9efN5qNthq6whAwvy6jHCo8HWdhlL は setagaya-ku-ihin-seiri-guide/kawa-sofa-hibiware.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-12-19 取り込み）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| kyoudai-stool.jpg | 和室に置かれた鏡台と赤いスツール（鏡に額装の絵が映っている） | 鏡台・婚礼家具の処分と買取、和室の整理、生前整理 | 1vgh7idU9WlmXVar0IgkP76xCt6Tblm6- |
+| reizouko-2door-gomibako.jpg | キッチンの隅の2ドア冷蔵庫とペダル式のごみ箱 | 家電リサイクル（冷蔵庫）、賃貸・マンションの退去、キッチンの整理 | 1P__nNjS8ihKTlwZNgP--FWuFz_4u8dOP |
+| kitchen-seiri-mae.jpg | 整理前のキッチン（調理台とシンクまわりに調味料・洗剤・食器が残り、吊り戸棚が開いている） | 作業前の様子、キッチンの片付け、中身の残った物の処分、見積もり | 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX |
+| danbouki-hako.jpg | 箱に入ったままの電気暖房機（遠赤外線ヒーター） | 箱入り・未使用に近い家電の買取、季節家電の処分、買取で費用を差し引く | 1NJiXrmwP-PiT9Qsij27W1hGHDHX3hH9i |
+| sofa-cover-zabuton.jpg | 緑のカバーをかけたソファと、重ねた座布団・クッション | ソファ・大型家具の搬出、寝具や座布団の処分、リビングの整理、住み替え | 1p3RQmtDDE27E972wercc8e5ss_bhrAvX |
+| madoyou-eakon.jpg | 窓枠に取り付けた窓用エアコン | 窓用エアコンの取り外しと処分、家電リサイクル、賃貸の退去 | 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp |
+| eakon-kabekake-curtain.jpg | 壁掛けエアコンと、その下の日焼けしたカーテン | エアコンの取り外し、家電リサイクル、カーテンの処分、退去前の片付け | 1yEDna-3L7c_R80otaOt6D5slHG4oVzKN |
+
+ぼかし・切り抜き：kyoudai-stool.jpg は鏡に映った撮影者の手とスマートフォン、鏡のシールをぼかした。reizouko-2door-gomibako.jpg は扉に貼られたお知らせの紙と間取り図をぼかした。kitchen-seiri-mae.jpg は左側（玄関ドアの貼り紙と薬のカレンダー）を切り落とした。danbouki-hako.jpg は箱の配送ラベルをぼかした。sofa-cover-zabuton.jpg は右側（家族写真の掲示）と下側（人の足）を切り落とし、左の机の上の書類をぼかした。madoyou-eakon.jpg は窓の外（近隣の建物・車）を切り落とした。shokkidana-chairo-glass.jpg は右のガラスに映った人をぼかした。
+上の表の8枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」などに残っているが、fileId を記録済みなので再取り込みしない。
+eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen/eakon.jpg・yokohama-isogo-ku-ihin-seiri-guide/eakon-kabekake.jpg とは別のエアコン。danbouki-hako.jpg は箱の商品名と型番が写っている（使用済みの senpuuki-hako.jpg と同じ扱い）。
+
+取り込み済みと同じ写真だったもの（取り込まない）：Drive「ガラス戸付き本棚_要ぼかし」1y9iDMYpEQlnZ7HsbPs1VKB_pSbsibwmO は ihin-seiri-kichohin-sagashikata/hondana-glass.jpg と同じ。
+取り込み済みと同じ写真だったもの（取り込まない）：Drive「洗濯機置き場と縦型洗濯機_要ぼかし」1G2RoiG3LaRc_C0COrZh2jXgJrR9As3Ne は ihin-seiri-kaden-shobun-recycle/sentakuki.jpg と同じ。
+使わなかった写真（2026-12-19）：Drive「和室の洋服箪笥_要ぼかし」1tjSWrJvDea8bUqbbZSRUxExBwTCcRECh は、ihin-seiri-kawasaki-nakahara-ku-guide/washitsu-youfukudansu.jpg と同じ部屋の同じ箪笥で、ほぼ同じ場面のため取り込まない（Drive には残してある）。
+使わなかった写真（2026-12-19）：Drive「冷蔵庫と電子レンジ_要ぼかし」1YO4D4M5QifcmFRNSvlw3R3a_CNN4vWN6 は、扉に貼られた外国語のごみ出し案内（住んでいた方の事情が分かる）・電話番号入りのマグネット・間取り図が扉の大半を占め、ぼかすと不自然になるため取り込まない（Drive には残してある）。
+使わなかった写真（2026-12-19）：Drive「トイレの床とブラシ」1e4Mw5HgVxBMHQRGiDmcitTHfDShcNi5e は、ピントが甘く、何の写真か分かりにくいため取り込まない（Drive には残してある）。
+使わなかった写真（2026-12-19）：Drive「ガラス戸の木製食器棚」1jPbQFi45-6Qgyicm58H5aDG5BhravjJW は、ガラスに人が映り込んでいて、ぼかすと跡が目立ち、構図も寄りすぎのため取り込まない（Drive には残してある）。
