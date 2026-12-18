@@ -161,9 +161,7 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| isu-ue-komono-kabedana.jpg | 木の椅子の上に置かれた小さな壁棚・ガラス瓶・造花の鉢と、すりガラスの窓 | 小物・雑貨の仕分け、住み替えで物を減らす、生前整理 | 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK |
 | washitsu-furoisu-senmenki.jpg | 和室の隅に置かれた白い風呂椅子と洗面器、畳 | 浴室用品・プラスチック製品の処分、ごみの分別、片付けの終盤に残る物 | 1zrGIq5-Ch-w0aRXqFKb2sZJzpt25QkCY |
-| kawa-sofa-hibiware.jpg | 赤茶色の革ソファの表面のひび割れ（接写・縦長） | ソファの買取と処分の分かれ目、家具の状態と査定、粗大ごみ | 12tb9efN5qNthq6whAwvy6jHCo8HWdhlL |
 
 上の表の8枚は、Drive 側の移動・名前変更をしていない（Drive の権限のため）。「02_作業の様子」などに残っているが、fileId を記録済みなので再取り込みしない。
 isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-taikyo-kigen/washitsu-isu.jpg と同じ型の椅子（別の場面。同じ記事に並べて使わない）。shitsugaiki-ue-irui.jpg は、使用済みの ihin-seiri-chigasaki-shi-guide/beranda-hanger-mat.jpg と同じベランダ（同じ記事に並べて使わない）。
@@ -183,3 +181,5 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 記事に使用済み（再取り込みしない）：Drive の fileId 1LgRNnSu8TPwXgLI6R4dVhmuyM_hMyHxS は jikka-uru-mae-katazuke-dokomade/oshiire-onkyo-mixer.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1ylc4F3coxujHzvKqkToyC6Tj2YCZxsy3 は yokosuka-shi-ihin-seiri-guide/shitsugaiki-ue-irui.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1aMeriMx5dIVZsvjFot7IFu1zrdXvVZ-Z は akiya-katazuke-hiyou-zanchibutsu-souba/kitchen-kan.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 14oVQ-G4hxjd_0dMq3KsYRz1_-MMipHwK は machida-mansion-kaitori-soudankai/isu-ue-komono-kabedana.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 12tb9efN5qNthq6whAwvy6jHCo8HWdhlL は setagaya-ku-ihin-seiri-guide/kawa-sofa-hibiware.jpg として使用。
