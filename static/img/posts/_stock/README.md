@@ -196,7 +196,7 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 | madoyou-eakon.jpg | 窓枠に取り付けた窓用エアコン | 窓用エアコンの取り外しと処分、家電リサイクル、賃貸の退去 | 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp |
 | eakon-kabekake-curtain.jpg | 壁掛けエアコンと、その下の日焼けしたカーテン | エアコンの取り外し、家電リサイクル、カーテンの処分、退去前の片付け | 1yEDna-3L7c_R80otaOt6D5slHG4oVzKN |
 
-ぼかし・切り抜き：kyoudai-stool.jpg は鏡に映った撮影者の手とスマートフォン、鏡のシールをぼかした。reizouko-2door-gomibako.jpg は扉に貼られたお知らせの紙と間取り図をぼかした。kitchen-seiri-mae.jpg は左側（玄関ドアの貼り紙と薬のカレンダー）を切り落とした。danbouki-hako.jpg は箱の配送ラベルをぼかした。sofa-cover-zabuton.jpg は右側（家族写真の掲示）と下側（人の足）を切り落とし、左の机の上の書類をぼかした。madoyou-eakon.jpg は窓の外（近隣の建物・車）を切り落とした。shokkidana-chairo-glass.jpg は右のガラスに映った人をぼかした。
+ぼかし・切り抜き：kyoudai-stool.jpg は鏡に映った撮影者の手とスマートフォン、鏡のシールをぼかした。reizouko-2door-gomibako.jpg は扉に貼られたお知らせの紙と間取り図をぼかした。kitchen-seiri-mae.jpg は左側（玄関ドアの貼り紙と薬のカレンダー）を切り落とした。danbouki-hako.jpg は箱の配送ラベルをぼかした。sofa-cover-zabuton.jpg は右側（家族写真の掲示）と下側（人の足）を切り落とし、左の机の上の書類をぼかした。madoyou-eakon.jpg は窓の外（近隣の建物・車）を切り落とした。
 上の表の8枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」などに残っているが、fileId を記録済みなので再取り込みしない。
 eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen/eakon.jpg・yokohama-isogo-ku-ihin-seiri-guide/eakon-kabekake.jpg とは別のエアコン。danbouki-hako.jpg は箱の商品名と型番が写っている（使用済みの senpuuki-hako.jpg と同じ扱い）。
 
