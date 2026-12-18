@@ -142,9 +142,8 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| isu-ue-denshi-renji.jpg | 木の椅子の上に置かれた白い電子レンジと、床の透明な収納ケース（上にひも・テープ。背面の銘板はぼかし済み） | 小型家電の処分・買取、キッチンまわりの整理、梱包・搬出の準備 | 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw |
 
-上の表の5枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
+この日に取り込んだ5枚（すべて記事に使用済み）は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
 yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの ihin-seiri-yokohama-asahi-ku-guide/sentakuki-tategata.jpg と同じ型の洗濯機だが、別の部屋の別の1台（同じ記事に並べて使わない）。
 
 使わなかった写真（2026-12-10）：Drive「洋室の隅の木の椅子」19_UQ2r7KMZ9Tan-qhUqeltwu4n8EDhPW は、使用済みの ihin-seiri-chintai-taikyo-kigen/washitsu-isu.jpg と同じ椅子で題材が重なり、全体が暗く手前にごみ袋も写っているため取り込まない（Drive には残してある）。
@@ -156,6 +155,7 @@ yokohama-izumi-ku-ihin-seiri-guide/sentakuki-hitachi.jpg は、使用済みの i
 記事に使用済み（再取り込みしない）：Drive の fileId 13TDYn-KLxbsZYXTqqkUqyTdHKd0KJN0o は ihin-seiri-kawasaki-takatsu-ku-guide/soujiki-mop.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1r57eFPqC9b6vsx3mdg2DGGJ7CxIR-jSJ は kawasaki-kawasaki-ku-ihin-seiri-guide/denshi-renji.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 176xKJQWVcU0Ifq3AStzmFBKxm0grdE2t は kawasaki-kawasaki-ku-ihin-seiri-guide/low-table-rimokon.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1wlDtIey4l7FdkG4YMyRwTsamNVgL5dUw は yokohama-tsurumi-ku-seizen-seiri-guide/isu-ue-denshi-renji.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-12-13 取り込み）
 
