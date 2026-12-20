@@ -206,3 +206,22 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 使わなかった写真（2026-12-19）：Drive「ガラス戸の木製食器棚」1jPbQFi45-6Qgyicm58H5aDG5BhravjJW は、ガラスに人が映り込んでいて、ぼかすと跡が目立ち、構図も寄りすぎのため取り込まない（Drive には残してある）。
 記事に使用済み（再取り込みしない）：Drive の fileId 1vgh7idU9WlmXVar0IgkP76xCt6Tblm6- は yokohama-kanagawa-ku-seizen-seiri-guide/kyoudai-stool.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1P__nNjS8ihKTlwZNgP--FWuFz_4u8dOP は yokohama-kanagawa-ku-seizen-seiri-guide/reizouko-2door-gomibako.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-12-21 取り込み）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| chawan-horimon.jpg | 彫り文様のある茶碗（机の上で横から撮影） | 骨董・茶道具の買取、遺品の中の焼き物の見分け方、買取で費用を差し引く | 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO |
+| iroe-oozara.jpg | 包み紙を開いた色絵の大皿（御所車と梅の絵柄、金縁） | 食器・大皿の買取、骨董の査定、食器棚の整理、生前整理 | 1uBxsSj5ltEhE6g3xqix6Ab-wYMYX8A6m |
+| kiriko-glass-ruri.jpg | 瑠璃色の切子グラスの接写 | 切子・ガラス食器の買取、贈答品や箱入り食器の整理、買取相談会 | 1o4RmCT9fo5Cb6X687k325J_qJQTKSWMZ |
+| gin-no-utsuwa.jpg | 槌目のある銀の器（黒い布の上） | 貴金属・銀製品の買取、査定の様子、買取相談会、買取で費用を差し引く | 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu |
+| camera-sony-lens-hako.jpg | ミラーレスカメラ本体と交換レンズ3本、レンズの元箱 | カメラ・レンズの買取、箱や付属品がそろった品の査定、趣味の品の整理 | 1ycRg5WkNjX2Mz7NKm7eAdFWopnEAw2cI |
+| electric-guitar.jpg | エレキギターのボディ（濃い茶色、板壁の前） | 楽器の買取、趣味の品の整理、買取で費用を差し引く | 1Q7mSfkQvTe3ac28eXkqkOTxKifj9Odp8 |
+| ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
+| kinen-ginka-hoshosho.jpg | ケース入りのソウル五輪記念銀貨2枚と保証書 | 記念硬貨・貴金属の買取、保証書など付属品のある品の査定、貴重品の探し方 | 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj |
+
+ぼかし・切り抜き：chawan-horimon.jpg は左右（背景のポスターと机の上の物）を切り落とした。iroe-oozara.jpg は皿の下の包み紙の文字をぼかし、上下（壁のコンセントなど）を切り落とした。camera-sony-lens-hako.jpg はレンズの製造番号と、背景の壁タイル（キャラクターの形の模様）をぼかした。electric-guitar.jpg は下側（Drive の写真にもともと入っていたぼかしの部分）を切り落とした。ichimatsu-ningyo.jpg は左側（奥の部屋の様子）を切り落とした。kinen-ginka-hoshosho.jpg は保証書の番号4か所をぼかした。
+上の表の8枚は、Drive の「03_買取品」から「99_取り込み済み」へ移した。
+camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が写っている（使用済みの senpuuki-hako.jpg と同じ扱い）。ichimatsu-ningyo.jpg は右下に、Drive の写真にもともと入っていたぼかしが残っている（白い梱包材に重なり目立たない）。ichimatsu-ningyo.jpg の立札には人形の作者名が写っている。
+
+使わなかった写真（2026-12-21）：Drive「貴金属アクセサリー_買取品」1NEKDVMBGVDKEoy1X0mneN0mLP48nYvqC は、写真の中央にもともと大きなぼかしが入っていて不自然で、ブランドの台紙も写っているため取り込まない（Drive には残してある）。
