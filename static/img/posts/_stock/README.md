@@ -190,7 +190,6 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 |---|---|---|---|
 | kitchen-seiri-mae.jpg | 整理前のキッチン（調理台とシンクまわりに調味料・洗剤・食器が残り、吊り戸棚が開いている） | 作業前の様子、キッチンの片付け、中身の残った物の処分、見積もり | 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX |
 | danbouki-hako.jpg | 箱に入ったままの電気暖房機（遠赤外線ヒーター） | 箱入り・未使用に近い家電の買取、季節家電の処分、買取で費用を差し引く | 1NJiXrmwP-PiT9Qsij27W1hGHDHX3hH9i |
-| sofa-cover-zabuton.jpg | 緑のカバーをかけたソファと、重ねた座布団・クッション | ソファ・大型家具の搬出、寝具や座布団の処分、リビングの整理、住み替え | 1p3RQmtDDE27E972wercc8e5ss_bhrAvX |
 | madoyou-eakon.jpg | 窓枠に取り付けた窓用エアコン | 窓用エアコンの取り外しと処分、家電リサイクル、賃貸の退去 | 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp |
 | eakon-kabekake-curtain.jpg | 壁掛けエアコンと、その下の日焼けしたカーテン | エアコンの取り外し、家電リサイクル、カーテンの処分、退去前の片付け | 1yEDna-3L7c_R80otaOt6D5slHG4oVzKN |
 
@@ -215,7 +214,6 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 | iroe-oozara.jpg | 包み紙を開いた色絵の大皿（御所車と梅の絵柄、金縁） | 食器・大皿の買取、骨董の査定、食器棚の整理、生前整理 | 1uBxsSj5ltEhE6g3xqix6Ab-wYMYX8A6m |
 | kiriko-glass-ruri.jpg | 瑠璃色の切子グラスの接写 | 切子・ガラス食器の買取、贈答品や箱入り食器の整理、買取相談会 | 1o4RmCT9fo5Cb6X687k325J_qJQTKSWMZ |
 | gin-no-utsuwa.jpg | 槌目のある銀の器（黒い布の上） | 貴金属・銀製品の買取、査定の様子、買取相談会、買取で費用を差し引く | 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu |
-| camera-sony-lens-hako.jpg | ミラーレスカメラ本体と交換レンズ3本、レンズの元箱 | カメラ・レンズの買取、箱や付属品がそろった品の査定、趣味の品の整理 | 1ycRg5WkNjX2Mz7NKm7eAdFWopnEAw2cI |
 | electric-guitar.jpg | エレキギターのボディ（濃い茶色、板壁の前） | 楽器の買取、趣味の品の整理、買取で費用を差し引く | 1Q7mSfkQvTe3ac28eXkqkOTxKifj9Odp8 |
 | ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
 | kinen-ginka-hoshosho.jpg | ケース入りのソウル五輪記念銀貨2枚と保証書 | 記念硬貨・貴金属の買取、保証書など付属品のある品の査定、貴重品の探し方 | 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj |
@@ -225,3 +223,5 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が写っている（使用済みの senpuuki-hako.jpg と同じ扱い）。ichimatsu-ningyo.jpg は右下に、Drive の写真にもともと入っていたぼかしが残っている（白い梱包材に重なり目立たない）。ichimatsu-ningyo.jpg の立札には人形の作者名が写っている。
 
 使わなかった写真（2026-12-21）：Drive「貴金属アクセサリー_買取品」1NEKDVMBGVDKEoy1X0mneN0mLP48nYvqC は、写真の中央にもともと大きなぼかしが入っていて不自然で、ブランドの台紙も写っているため取り込まない（Drive には残してある）。
+記事に使用済み（再取り込みしない）：Drive の fileId 1p3RQmtDDE27E972wercc8e5ss_bhrAvX は yokohama-nishi-ku-seizen-seiri-guide/sofa-cover-zabuton.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1ycRg5WkNjX2Mz7NKm7eAdFWopnEAw2cI は yokohama-nishi-ku-seizen-seiri-guide/camera-sony-lens-hako.jpg として使用。
