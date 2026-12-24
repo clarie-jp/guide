@@ -188,9 +188,7 @@ isu-ue-komono-kabedana.jpg の椅子は、使用済みの ihin-seiri-chintai-tai
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| kitchen-seiri-mae.jpg | 整理前のキッチン（調理台とシンクまわりに調味料・洗剤・食器が残り、吊り戸棚が開いている） | 作業前の様子、キッチンの片付け、中身の残った物の処分、見積もり | 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX |
 | danbouki-hako.jpg | 箱に入ったままの電気暖房機（遠赤外線ヒーター） | 箱入り・未使用に近い家電の買取、季節家電の処分、買取で費用を差し引く | 1NJiXrmwP-PiT9Qsij27W1hGHDHX3hH9i |
-| madoyou-eakon.jpg | 窓枠に取り付けた窓用エアコン | 窓用エアコンの取り外しと処分、家電リサイクル、賃貸の退去 | 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp |
 
 ぼかし・切り抜き：kyoudai-stool.jpg は鏡に映った撮影者の手とスマートフォン、鏡のシールをぼかした。reizouko-2door-gomibako.jpg は扉に貼られたお知らせの紙と間取り図をぼかした。kitchen-seiri-mae.jpg は左側（玄関ドアの貼り紙と薬のカレンダー）を切り落とした。danbouki-hako.jpg は箱の配送ラベルをぼかした。sofa-cover-zabuton.jpg は右側（家族写真の掲示）と下側（人の足）を切り落とし、左の机の上の書類をぼかした。madoyou-eakon.jpg は窓の外（近隣の建物・車）を切り落とした。
 上の表の8枚は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」などに残っているが、fileId を記録済みなので再取り込みしない。
@@ -213,7 +211,6 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 | gin-no-utsuwa.jpg | 槌目のある銀の器（黒い布の上） | 貴金属・銀製品の買取、査定の様子、買取相談会、買取で費用を差し引く | 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu |
 | electric-guitar.jpg | エレキギターのボディ（濃い茶色、板壁の前） | 楽器の買取、趣味の品の整理、買取で費用を差し引く | 1Q7mSfkQvTe3ac28eXkqkOTxKifj9Odp8 |
 | ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
-| kinen-ginka-hoshosho.jpg | ケース入りのソウル五輪記念銀貨2枚と保証書 | 記念硬貨・貴金属の買取、保証書など付属品のある品の査定、貴重品の探し方 | 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj |
 
 ぼかし・切り抜き：chawan-horimon.jpg は左右（背景のポスターと机の上の物）を切り落とした。iroe-oozara.jpg は皿の下の包み紙の文字をぼかし、上下（壁のコンセントなど）を切り落とした。camera-sony-lens-hako.jpg はレンズの製造番号と、背景の壁タイル（キャラクターの形の模様）をぼかした。electric-guitar.jpg は下側（Drive の写真にもともと入っていたぼかしの部分）を切り落とした。ichimatsu-ningyo.jpg は左側（奥の部屋の様子）を切り落とした。kinen-ginka-hoshosho.jpg は保証書の番号4か所をぼかした。
 上の表の8枚は、Drive の「03_買取品」から「99_取り込み済み」へ移した。
@@ -225,3 +222,6 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 記事に使用済み（再取り込みしない）：Drive の fileId 1uBxsSj5ltEhE6g3xqix6Ab-wYMYX8A6m は chiba-mansion-kaitori-soudankai-2026/iroe-oozara.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1o4RmCT9fo5Cb6X687k325J_qJQTKSWMZ は chiba-mansion-kaitori-soudankai-2026/kiriko-glass-ruri.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1yEDna-3L7c_R80otaOt6D5slHG4oVzKN は yokohama-tsurumi-ku-jikka-katazuke/eakon-kabekake-curtain.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj は stamp-kaitori-ihin-joken-shobun/kinen-ginka-hoshosho.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX は yokohama-kanagawa-ku-jikka-katazuke/kitchen-seiri-mae.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp は yokohama-kanagawa-ku-jikka-katazuke/madoyou-eakon.jpg として使用。
