@@ -225,3 +225,14 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 記事に使用済み（再取り込みしない）：Drive の fileId 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj は stamp-kaitori-ihin-joken-shobun/kinen-ginka-hoshosho.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX は yokohama-kanagawa-ku-jikka-katazuke/kitchen-seiri-mae.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp は yokohama-kanagawa-ku-jikka-katazuke/madoyou-eakon.jpg として使用。
+
+## Googleドライブから取り込んだ写真（2026-12-25 取り込み。在庫が9枚になったため補充）
+
+| ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
+|---|---|---|---|
+| led-ceiling-light.jpg | 天井のLEDシーリングライトと火災警報器 | 照明器具の取り外し・処分、賃貸の退去、残していく設備の確認 | 17FdJQO4ROMKqaGnd5-zCHgI8bK_Hx5jf |
+| kawa-sofa-brand-label.jpg | 革張りソファの裏側に付いたメーカーのラベル（管理番号のシールはぼかし済み） | 家具の買取、メーカー名の確認、買取で費用を差し引く | 1ZArpoFoughtVU8bGLVn_nRBeCv7VMmZR |
+| hiyake-curtain-hakidashi-mado.jpg | 日焼けしたカーテンが掛かった掃き出し窓（窓の外はぼかし済み） | カーテンの処分、賃貸の退去、片付けの終盤に残る物 | 1dzX90eIdmj8oROhcXh59b64sZKe8yHoM |
+| koshimado-kon-curtain.jpg | 腰窓に掛かった紺色のカーテン（窓はすりガラス） | カーテンの処分、賃貸の退去、住み替え | 1jo-_WdoUQPqi1YCS5nH8bYnRAEqsdUZq |
+
+上の4枚は EXIF を削除、長辺1280px、顔・表札・宛名・ナンバープレートなしを目視確認済み。Drive 側は、この接続からはファイルを動かせない設定のため「99_取り込み済み」へ移せていない（02_作業の様子・03_買取品 に残っている。fileId で重複を防ぐ）。
