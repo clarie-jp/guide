@@ -58,7 +58,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 2,kaitori,骨董 買取 遺品,買取,骨董・美術品の査定基準。箱・銘・鑑定書,done,antique-ihin-kaitori-satei-kijun,item
 2,kaitori,貴金属 買取 遺品,買取,金・プラチナの相場の見方。刻印の確認,todo,,item
 2,kaitori,切手 買取 遺品,買取,切手・古銭・記念硬貨の買取,done,stamp-kaitori-ihin-joken-shobun,item
-2,kaitori,楽器 買取 遺品,買取,ピアノ・ギター・オーディオの買取と搬出,todo,,item
+2,kaitori,楽器 買取 遺品,買取,ピアノ・ギター・オーディオの買取と搬出,draft,gakki-kaitori-ihin-piano-guitar-audio,item
 2,kaitori,不用品回収 遺品整理 違い,比較検討,不用品回収と遺品整理の違い。許可・料金・作業範囲,done,junk-removal-vs-ihin-seiri-difference,item
 2,area,遺品整理 横浜市 港北区,地域,港北区の粗大ごみ・集合住宅,done,ihin-seiri-yokohama-kohoku-ku-gomi,area
 2,area,遺品整理 横浜市 青葉区,地域,青葉区の戸建と実家じまい,done,ihin-seiri-yokohama-aoba-ku-jikka,area
@@ -125,7 +125,7 @@ priority,category,keyword,intent,angle,status,slug,domain
 3,area,横浜 神奈川区 出張買取,地域で探す,横浜市神奈川区の出張買取で持ち込みより高くなる理由・区で多い住宅タイプと出やすい品・査定の流れと注意点。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 1,area,横浜 西区 遺品整理,地域で探す,横浜市西区の遺品整理の費用相場・区の粗大ごみと家電リサイクルの出し方・管理会社や賃貸退去の注意点・買取で費用を抑えた実例。区・市固有の情報は自治体サイトで確認を促す,done,yokohama-nishi-ku-ihin-seiri-guide,area
 2,area,横浜 西区 生前整理,地域で探す,横浜市西区の60代以降の始め方・区の高齢者支援や終活相談窓口の探し方・大型家具の処分方法・買取に出せる品。区・市固有の情報は自治体サイトで確認を促す,done,yokohama-nishi-ku-seizen-seiri-guide,area
-2,area,横浜 西区 実家 片付け,地域で探す,横浜市西区の遠方からの進め方・区の処分ルール・売却や賃貸に出す前の原状・業者の選び方。区・市固有の情報は自治体サイトで確認を促す,todo,,area
+2,area,横浜 西区 実家 片付け,地域で探す,横浜市西区の遠方からの進め方・区の処分ルール・売却や賃貸に出す前の原状・業者の選び方。区・市固有の情報は自治体サイトで確認を促す,draft,yokohama-nishi-ku-jikka-katazuke,area
 3,area,横浜 西区 出張買取,地域で探す,横浜市西区の出張買取で持ち込みより高くなる理由・区で多い住宅タイプと出やすい品・査定の流れと注意点。区・市固有の情報は自治体サイトで確認を促す,todo,,area
 1,area,横浜 中区 遺品整理,地域で探す,横浜市中区の遺品整理の費用相場・区の粗大ごみと家電リサイクルの出し方・管理会社や賃貸退去の注意点・買取で費用を抑えた実例。区・市固有の情報は自治体サイトで確認を促す,done,yokohama-naka-ku-ihin-seiri-guide,area
 2,area,横浜 中区 生前整理,地域で探す,横浜市中区の60代以降の始め方・区の高齢者支援や終活相談窓口の探し方・大型家具の処分方法・買取に出せる品。区・市固有の情報は自治体サイトで確認を促す,todo,,area
