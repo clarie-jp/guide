@@ -209,7 +209,6 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 |---|---|---|---|
 | chawan-horimon.jpg | 彫り文様のある茶碗（机の上で横から撮影） | 骨董・茶道具の買取、遺品の中の焼き物の見分け方、買取で費用を差し引く | 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO |
 | gin-no-utsuwa.jpg | 槌目のある銀の器（黒い布の上） | 貴金属・銀製品の買取、査定の様子、買取相談会、買取で費用を差し引く | 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu |
-| electric-guitar.jpg | エレキギターのボディ（濃い茶色、板壁の前） | 楽器の買取、趣味の品の整理、買取で費用を差し引く | 1Q7mSfkQvTe3ac28eXkqkOTxKifj9Odp8 |
 | ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
 
 ぼかし・切り抜き：chawan-horimon.jpg は左右（背景のポスターと机の上の物）を切り落とした。iroe-oozara.jpg は皿の下の包み紙の文字をぼかし、上下（壁のコンセントなど）を切り落とした。camera-sony-lens-hako.jpg はレンズの製造番号と、背景の壁タイル（キャラクターの形の模様）をぼかした。electric-guitar.jpg は下側（Drive の写真にもともと入っていたぼかしの部分）を切り落とした。ichimatsu-ningyo.jpg は左側（奥の部屋の様子）を切り落とした。kinen-ginka-hoshosho.jpg は保証書の番号4か所をぼかした。
@@ -225,6 +224,7 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 記事に使用済み（再取り込みしない）：Drive の fileId 1WK19YNLzBRDD1x4m8DIAjOYT9ONDKhdj は stamp-kaitori-ihin-joken-shobun/kinen-ginka-hoshosho.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1tTg6pPdtNCcAShSf-nJlCjk7B1-z30qX は yokohama-kanagawa-ku-jikka-katazuke/kitchen-seiri-mae.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1OAEbVMQ0npvpfKsxz1kWSMUTRi6jTSYp は yokohama-kanagawa-ku-jikka-katazuke/madoyou-eakon.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1Q7mSfkQvTe3ac28eXkqkOTxKifj9Odp8 は gakki-kaitori-ihin-piano-guitar-audio/electric-guitar.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-12-25 取り込み。在庫が9枚になったため補充）
 
@@ -232,7 +232,9 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 |---|---|---|---|
 | led-ceiling-light.jpg | 天井のLEDシーリングライトと火災警報器 | 照明器具の取り外し・処分、賃貸の退去、残していく設備の確認 | 17FdJQO4ROMKqaGnd5-zCHgI8bK_Hx5jf |
 | kawa-sofa-brand-label.jpg | 革張りソファの裏側に付いたメーカーのラベル（管理番号のシールはぼかし済み） | 家具の買取、メーカー名の確認、買取で費用を差し引く | 1ZArpoFoughtVU8bGLVn_nRBeCv7VMmZR |
-| hiyake-curtain-hakidashi-mado.jpg | 日焼けしたカーテンが掛かった掃き出し窓（窓の外はぼかし済み） | カーテンの処分、賃貸の退去、片付けの終盤に残る物 | 1dzX90eIdmj8oROhcXh59b64sZKe8yHoM |
 | koshimado-kon-curtain.jpg | 腰窓に掛かった紺色のカーテン（窓はすりガラス） | カーテンの処分、賃貸の退去、住み替え | 1jo-_WdoUQPqi1YCS5nH8bYnRAEqsdUZq |
 
 上の4枚は EXIF を削除、長辺1280px、顔・表札・宛名・ナンバープレートなしを目視確認済み。Drive 側は、この接続からはファイルを動かせない設定のため「99_取り込み済み」へ移せていない（02_作業の様子・03_買取品 に残っている。fileId で重複を防ぐ）。
+hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央に残っている（記事の代替テキストとキャプションでは触れていない）。
+
+記事に使用済み（再取り込みしない）：Drive の fileId 1dzX90eIdmj8oROhcXh59b64sZKe8yHoM は yokohama-nishi-ku-jikka-katazuke/hiyake-curtain-hakidashi-mado.jpg として使用。
