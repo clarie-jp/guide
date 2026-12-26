@@ -208,7 +208,6 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
 | chawan-horimon.jpg | 彫り文様のある茶碗（机の上で横から撮影） | 骨董・茶道具の買取、遺品の中の焼き物の見分け方、買取で費用を差し引く | 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO |
-| gin-no-utsuwa.jpg | 槌目のある銀の器（黒い布の上） | 貴金属・銀製品の買取、査定の様子、買取相談会、買取で費用を差し引く | 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu |
 | ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
 
 ぼかし・切り抜き：chawan-horimon.jpg は左右（背景のポスターと机の上の物）を切り落とした。iroe-oozara.jpg は皿の下の包み紙の文字をぼかし、上下（壁のコンセントなど）を切り落とした。camera-sony-lens-hako.jpg はレンズの製造番号と、背景の壁タイル（キャラクターの形の模様）をぼかした。electric-guitar.jpg は下側（Drive の写真にもともと入っていたぼかしの部分）を切り落とした。ichimatsu-ningyo.jpg は左側（奥の部屋の様子）を切り落とした。kinen-ginka-hoshosho.jpg は保証書の番号4か所をぼかした。
@@ -238,3 +237,4 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央に残っている（記事の代替テキストとキャプションでは触れていない）。
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1dzX90eIdmj8oROhcXh59b64sZKe8yHoM は yokohama-nishi-ku-jikka-katazuke/hiyake-curtain-hakidashi-mado.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu は yokohama-naka-ku-seizen-seiri-guide/gin-no-utsuwa.jpg として使用。
