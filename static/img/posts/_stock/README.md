@@ -124,7 +124,6 @@ EXIF（位置情報など）は削除済み、長辺1600px、顔・表札・宛�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| senmendai-shita-senzai.jpg | 洗面台と、扉を開けた下の収納に残った洗剤類 | 洗面所・水回りの整理、洗剤など中身の残った物の処分、賃貸の退去 | 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW |
 | fumidai-floor-wiper.jpg | 壁に立てかけた2段の踏み台とフロアワイパー | 掃除道具・日用品の処分、片付け後の清掃、住み替え | 12XLcP9x8_OfccdIlq7kKhxP12_Oq9h_t |
 
 上の表の写真と、記事に使った eakon-kabekake.jpg（取り込みは計7枚）は、Drive の権限（canMoveItemWithinDrive が false）のため「99_取り込み済み」へ移せていない。「02_作業の様子」に残っているが、fileId を記録済みなので再取り込みしない。
@@ -229,7 +228,6 @@ camera-sony-lens-hako.jpg・electric-guitar.jpg は商品のブランド名が�
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| led-ceiling-light.jpg | 天井のLEDシーリングライトと火災警報器 | 照明器具の取り外し・処分、賃貸の退去、残していく設備の確認 | 17FdJQO4ROMKqaGnd5-zCHgI8bK_Hx5jf |
 | kawa-sofa-brand-label.jpg | 革張りソファの裏側に付いたメーカーのラベル（管理番号のシールはぼかし済み） | 家具の買取、メーカー名の確認、買取で費用を差し引く | 1ZArpoFoughtVU8bGLVn_nRBeCv7VMmZR |
 | koshimado-kon-curtain.jpg | 腰窓に掛かった紺色のカーテン（窓はすりガラス） | カーテンの処分、賃貸の退去、住み替え | 1jo-_WdoUQPqi1YCS5nH8bYnRAEqsdUZq |
 
@@ -238,3 +236,5 @@ hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央�
 
 記事に使用済み（再取り込みしない）：Drive の fileId 1dzX90eIdmj8oROhcXh59b64sZKe8yHoM は yokohama-nishi-ku-jikka-katazuke/hiyake-curtain-hakidashi-mado.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu は yokohama-naka-ku-seizen-seiri-guide/gin-no-utsuwa.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 17FdJQO4ROMKqaGnd5-zCHgI8bK_Hx5jf は yokohama-naka-ku-jikka-katazuke/led-ceiling-light.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW は yokohama-naka-ku-jikka-katazuke/senmendai-shita-senzai.jpg として使用。
