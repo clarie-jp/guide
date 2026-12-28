@@ -206,7 +206,6 @@ eakon-kabekake-curtain.jpg は、使用済みの ihin-seiri-chintai-taikyo-kigen
 
 | ファイル | 写っている内容 | 合いそうな記事 | Drive の fileId |
 |---|---|---|---|
-| chawan-horimon.jpg | 彫り文様のある茶碗（机の上で横から撮影） | 骨董・茶道具の買取、遺品の中の焼き物の見分け方、買取で費用を差し引く | 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO |
 | ichimatsu-ningyo.jpg | 赤い着物の市松人形と木の立札 | 人形の買取と供養、処分に迷う物、遺品整理・生前整理 | 1iQsuAU_qDHXgErp72P1E_NB8FpT6I9Ue |
 
 ぼかし・切り抜き：chawan-horimon.jpg は左右（背景のポスターと机の上の物）を切り落とした。iroe-oozara.jpg は皿の下の包み紙の文字をぼかし、上下（壁のコンセントなど）を切り落とした。camera-sony-lens-hako.jpg はレンズの製造番号と、背景の壁タイル（キャラクターの形の模様）をぼかした。electric-guitar.jpg は下側（Drive の写真にもともと入っていたぼかしの部分）を切り落とした。ichimatsu-ningyo.jpg は左側（奥の部屋の様子）を切り落とした。kinen-ginka-hoshosho.jpg は保証書の番号4か所をぼかした。
@@ -238,3 +237,4 @@ hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央�
 記事に使用済み（再取り込みしない）：Drive の fileId 1VNOEJeK1fabiiJCnXdh0OllbHa1Hqgqu は yokohama-naka-ku-seizen-seiri-guide/gin-no-utsuwa.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 17FdJQO4ROMKqaGnd5-zCHgI8bK_Hx5jf は yokohama-naka-ku-jikka-katazuke/led-ceiling-light.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1BG0v-Un7vMvkrI7oVtHolmxnBiCNtfJW は yokohama-naka-ku-jikka-katazuke/senmendai-shita-senzai.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO は yokohama-minami-ku-seizen-seiri-guide/chawan-horimon.jpg として使用。
