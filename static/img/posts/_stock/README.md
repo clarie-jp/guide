@@ -238,6 +238,8 @@ hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央�
 記事に使用済み（再取り込みしない）：Drive の fileId 1xR1v6XpzwdMFRsYvtu0mz25rmT6kHkfO は yokohama-minami-ku-seizen-seiri-guide/chawan-horimon.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1zrGIq5-Ch-w0aRXqFKb2sZJzpt25QkCY は yokohama-minami-ku-jikka-katazuke/washitsu-furoisu-senmenki.jpg として使用。
 記事に使用済み（再取り込みしない）：Drive の fileId 1jo-_WdoUQPqi1YCS5nH8bYnRAEqsdUZq は yokohama-minami-ku-jikka-katazuke/koshimado-kon-curtain.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1h4JvnETzjC4jra2ml5Oqu96hGulEHQm8 は yokohama-hodogaya-ku-seizen-seiri-guide/reizouko-3door-bunbetsu-gomibako.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1GOmSQ4EavW-rn1xWEmfKfEc8Tspiur_8 は yokohama-hodogaya-ku-seizen-seiri-guide/genkan-kutsubako-ue-komono.jpg として使用。
 
 ## Googleドライブから取り込んだ写真（2026-12-30 取り込み。在庫が7枚になったため補充）
 
@@ -249,9 +251,7 @@ hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央�
 | audio-kiki-shiwake-speaker.jpg | 床に並べて仕分け中のオーディオ機器（大型スピーカー、アンプ、デッキ、ケーブル、CD）と引き出しラック | オーディオ・家電の買取、買取で整理費用を差し引く、仕分けの進め方 | 16wRVvO2Uh58R6ge3xPUk5-fb7iDHX3EP |
 | touyu-polytank.jpg | 壁際に置かれた赤い灯油用ポリタンク2個（片方に給油ポンプ） | 灯油・危険物の処分、処分に困る物、実家の片付け | 1pEeWdM3eouGHqUaImrPoKP6Oku-ZIQIf |
 | mattress-kakebuton.jpg | 洋室の床に置かれたマットレスと掛け布団、窓際のカーテン | 寝具・マットレスの処分、粗大ごみ、賃貸の退去 | 1LDqU5_DYVjnPNISd9LDGnsIDaqJ95mAu |
-| reizouko-3door-bunbetsu-gomibako.jpg | キッチンの3ドア冷蔵庫と、ふた付きの分別ごみ箱3つ、ちりとり | 冷蔵庫の処分（家電リサイクル）、キッチンの片付け、ごみの分別 | 1h4JvnETzjC4jra2ml5Oqu96hGulEHQm8 |
 | yokushitsu-shower-tana.jpg | 浴室のシャワーと、シャンプー類が残る備え付けの棚、洗い場 | 浴室・水回りの片付け、液体の入った容器の処分、空き家の片付け | 1rpbdsGYiTRFgXOZnr4xlzKQkYwxW0Rfg |
 | genkan-door-uchigawa-rack.jpg | 玄関ドアの内側（郵便受け、ドアに付けた白い小物ラック2つ、ドアガード） | マンションの搬出、賃貸の退去と原状回復、玄関まわりの片付け | 1mhebXzIeVqmJHtmZW5oTkHJaD4pj7jNX |
-| genkan-kutsubako-ue-komono.jpg | 玄関の白い靴箱と、その上に積まれた小物（傘、ひも、ペン、衣類、箱） | 玄関・靴箱の片付け、整理前の様子、貴重品の探し方 | 1GOmSQ4EavW-rn1xWEmfKfEc8Tspiur_8 |
 
 取り込まなかったもの（2026-12-30）：Drive の fileId 14shcUudeWRsq3wZyB84ySYQ1l5EYpMWd（革ソファ背面のロゴ）は kawa-sofa-brand-label.jpg と同じソファ。1nmW3a36COxLBLRUYZxF8-EDplTLaLgWN（物が残る整理前のキッチン）は yokohama-kanagawa-ku-jikka-katazuke/kitchen-seiri-mae.jpg と同じキッチン。
