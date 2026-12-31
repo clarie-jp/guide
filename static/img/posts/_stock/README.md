@@ -247,11 +247,11 @@ hiyake-curtain-hakidashi-mado.jpg は、窓の外のぼかしが写真の中央�
 |---|---|---|---|
 | mado-surigarasu-shiro-curtain.jpg | すりガラス（網入り）の窓と白いカーテン、右端にスティック掃除機 | カーテンの処分、賃貸・マンションの退去、住み替え | 1ms-TU4OmtlkIU5z82AmeVW1EvbMeoAmZ |
 | washitsu-tenjo-ceiling-light.jpg | 和室の木目の天井に付いた丸いシーリングライト | 照明器具の処分、退去時に外す物・残す物、実家の片付け | 1_7uXXFxPJZd8eCc5dl-Byx71PiEjRDN_ |
-| youshitsu-ceiling-light-eakon.jpg | 洋室の天井の丸いシーリングライトと、左下に壁掛けエアコン | 照明・エアコンの取り外し、マンションの残置物、売却前の片付け | 1FD-b3ms1wYWVzW6nx2tftUbfjYT_yoTi |
 | audio-kiki-shiwake-speaker.jpg | 床に並べて仕分け中のオーディオ機器（大型スピーカー、アンプ、デッキ、ケーブル、CD）と引き出しラック | オーディオ・家電の買取、買取で整理費用を差し引く、仕分けの進め方 | 16wRVvO2Uh58R6ge3xPUk5-fb7iDHX3EP |
 | touyu-polytank.jpg | 壁際に置かれた赤い灯油用ポリタンク2個（片方に給油ポンプ） | 灯油・危険物の処分、処分に困る物、実家の片付け | 1pEeWdM3eouGHqUaImrPoKP6Oku-ZIQIf |
-| mattress-kakebuton.jpg | 洋室の床に置かれたマットレスと掛け布団、窓際のカーテン | 寝具・マットレスの処分、粗大ごみ、賃貸の退去 | 1LDqU5_DYVjnPNISd9LDGnsIDaqJ95mAu |
 | yokushitsu-shower-tana.jpg | 浴室のシャワーと、シャンプー類が残る備え付けの棚、洗い場 | 浴室・水回りの片付け、液体の入った容器の処分、空き家の片付け | 1rpbdsGYiTRFgXOZnr4xlzKQkYwxW0Rfg |
 | genkan-door-uchigawa-rack.jpg | 玄関ドアの内側（郵便受け、ドアに付けた白い小物ラック2つ、ドアガード） | マンションの搬出、賃貸の退去と原状回復、玄関まわりの片付け | 1mhebXzIeVqmJHtmZW5oTkHJaD4pj7jNX |
 
 取り込まなかったもの（2026-12-30）：Drive の fileId 14shcUudeWRsq3wZyB84ySYQ1l5EYpMWd（革ソファ背面のロゴ）は kawa-sofa-brand-label.jpg と同じソファ。1nmW3a36COxLBLRUYZxF8-EDplTLaLgWN（物が残る整理前のキッチン）は yokohama-kanagawa-ku-jikka-katazuke/kitchen-seiri-mae.jpg と同じキッチン。
+記事に使用済み（再取り込みしない）：Drive の fileId 1FD-b3ms1wYWVzW6nx2tftUbfjYT_yoTi は yokohama-hodogaya-ku-jikka-katazuke/youshitsu-ceiling-light-eakon.jpg として使用。
+記事に使用済み（再取り込みしない）：Drive の fileId 1LDqU5_DYVjnPNISd9LDGnsIDaqJ95mAu は yokohama-hodogaya-ku-jikka-katazuke/mattress-kakebuton.jpg として使用。
